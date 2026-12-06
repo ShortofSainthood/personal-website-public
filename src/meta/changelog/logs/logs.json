@@ -1,0 +1,6 @@
+{   "tags": ["changelog", "feed"],
+    "permalink": false,
+    "eleventyComputed": {
+        "title": "Changelog: {{ date | readableDate }}"
+    }
+}

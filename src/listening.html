@@ -1,0 +1,60 @@
+---
+title: Listening To
+layout: base.njk
+permalink: "/listening/index.html"
+wide: true
+eleventyNavigation:
+    key: Listening To
+---
+{% css %}
+h2, p {text-align: center; }
+
+.post-list time {
+  background: var(--text);
+  border-radius: 8px;
+  padding-inline: 0.25rem;
+  color: var(--bg);
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 120%;
+  word-spacing: -0.25em;
+}
+.post-list time {
+  background: none;
+  color: var(--text);
+  border: 0.075em solid currentColor;
+} 
+.post-list {
+  list-style: none;
+  line-height: 1.6 !important;
+}
+{% endcss %}
+
+<div class="flexcontainer">
+    <section class="third currentsong" style="text-align: center;">
+        <h2>Song of the Now</h2>
+        {% for song in songsofthenow | reverse %}
+        {% if loop.index0 < 1 %}
+            <img style="width:225px; height:auto;" src="{{ song.image }}" alt="">
+            <p><a href="{{ song.link }}">{{ song.artist | safe }} - <span style="font-weight: bold;">{{ song.songname | safe }}</span></a></p>
+            {% if song.comment %}
+            <p style="font-size: 0.9em; color: var(--color-translucent); text-align: center;">{{ song.comment | safe }}</p>
+            {% endif %}
+        {% endif %}
+        {% endfor %}
+    </section>
+    <section class="twothird oldsongs">
+        <h2>Songs of the Then</h2>
+        <p>Previous "Songs of the Now"</p>
+        <ul class="post-list">
+        {% for song in songsofthenow | reverse %}
+        {% if loop.index0 > 0 %}
+            <li>
+                <time datetime="{{ song.date }}">{{ song.date | niceDateShort2D }}</time><span class="visually-hidden">:</span> <a href="{{ song.link }}">{{ song.artist | safe }} - <span style="font-weight: bold;">{{ song.songname | safe }}</span></a>
+            </li>
+        {% endif %}
+        {% endfor %}
+        </ul>
+        <div id="listbottom"></div>
+    </section>
+</div>

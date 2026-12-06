@@ -1,0 +1,61 @@
+---
+layout: blog.njk
+---
+{% css %}
+.status {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+{% endcss %}
+
+<article class="clearfix">
+    {% include "partials/post-header.html" %}
+    {% if TOC %}
+        <details>
+            <summary id="toc">Table of Contents</summary>
+            {{ content | toc | safe }}
+        </details>
+    {% endif %}
+    {{ content | safe }}
+    {% block content %}{% endblock %}
+</article>
+
+{%- if status %}
+<aside class="box" aria-labelledby="status" style="margin-top: 0;">
+    <h2 class="visually-hidden" id="status">Status</h2>
+    <ul class="status">
+    {%- if status.mood %}
+        <li>{% lucide "heart", { "size": "16", "stroke-width": "2" } %} <b>Mood:</b> {{ status.mood }}</li>
+    {%- endif %}
+    {%- if status.listening %}
+        <li>{% lucide "eighth-notes", { "size": "16", "stroke-width": "2" } %} <b>Listening to:</b> 
+        {%- if status.listening.link %}
+            <a href="{{ status.listening.link }}">{{ status.listening.song }}</a>
+        {%- else %}
+            {{ status.listening.song }}
+        {%- endif %}
+        </li>
+    {%- endif %}
+    {%- if status.reading %}
+        <li>{% lucide "book-text", { "size": "16", "stroke-width": "2" } %} <b>Reading:</b> {{ status.reading }}</li>
+    {%- endif %}
+    {% if status.watching %}
+        <li> {% lucide "eye", { "size": "16", "stroke-width": "2" } %} <b>Watching:</b> {{ status.watching }}</li>
+    {% endif %}
+    {% if status.playing %}
+        <li>{% lucide "dices", { "size": "16", "stroke-width": "2" } %} <b>Playing:</b> {{ status.playing }}</li>
+    {% endif %}
+    {% if status.eating %}
+        <li>{% lucide "utensils", { "size": "16", "stroke-width": "2" } %} <b>Eating:</b> {{ status.eating }}</li>
+    {% endif %}
+    {% if status.drinking %}
+        <li>{% lucide "glass-water", { "size": "16", "stroke-width": "2" } %} <b>Drinking:</b> {{ status.drinking }}</li>
+    {% endif %}
+    </ul>
+</aside>
+{%- endif %}
+{% set previousThing = collections.posts | getPreviousCollectionItem(page) %}
+{% set nextThing = collections.posts | getNextCollectionItem(page) %}
+{% include "partials/nextprev.html" %}
+{%- if commentsDisabled -%}<div id="c_widget_closed"></div>{%- else -%}<div id="c_widget"></div>{%- endif -%}

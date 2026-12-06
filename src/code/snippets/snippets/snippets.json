@@ -1,0 +1,15 @@
+{
+    "layout": "snippet.njk",
+    "tags": ["snippets", "feed"],
+    "permalink": "/code/snippets/{{ title | slugify }}/",
+    "GPL": "true",
+    "thingType": "snippet",
+    "thingIndex": "snippets index",
+    "indexLink": "/code/snippets/",
+    "eleventyComputed": {
+        "eleventyNavigation": {
+            "parent": "Snippets",
+            "key": "{{ title | safe }}"
+        }
+    }
+}

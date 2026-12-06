@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>40 Questions for 2025 | sainthood.xyz</title>
+    <meta name="og:title" content="40 Questions for 2025 | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    
+    
+    <!-- META TAGS: DATES -->
+    <meta name="search_date" content="2025-12-30">
+    
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>.status {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+.postmetadata svg { vertical-align: -2px; }
+.postmetadata .half + .half { text-align: right; }
+.post-dates { flex: 0 1 auto; }
+.post-tags { flex: 1 1 calc(60% - var(--flex-gap)) }
+
+div.postmetadata {
+    font-size: 95%;
+}
+@media screen and (min-width: 1025px) {
+    div.postmetadata {
+        gap: calc(var(--flex-gap) * 2.5);
+    }
+}
+
+div.postmetadata > div {
+    line-height: 1.3;
+}
+
+article header :is(h1, h2, h3, h4) {
+    margin-bottom: 0.75rem;
+}
+
+article header { margin-bottom: 1em; }
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */
+[aria-labelledby="recent-posts"] ol,
+[aria-labelledby="edited-posts"] ol {
+  list-style: disc;
+}
+
+[aria-labelledby="recent-posts"] ol li,
+[aria-labelledby="edited-posts"] ol li {
+    margin: 0.25em 0;
+}
+
+article + article {
+    border-top: 1px solid var(--color-translucent);
+}</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == null) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/blog/">Blog</a>
+          </li>
+          
+          <li>
+            <a href="/blog/archive/">Post Archive</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/blog/2025-12-30-40-questions/">40 Questions for 2025</a>-->
+            <span aria-current="page">40 Questions for 2025</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <main id="content">
+        
+          
+
+<article class="clearfix">
+    
+
+<header>
+    <h1>40 Questions for 2025</h1>
+    <div class="postmetadata flexcontainer">
+        <div class="third post-dates">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg> Posted <time datetime="2025-12-30">Dec 30, 2025</time>
+            
+        </div>
+        
+        <div class="twothird post-tags">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg> Tagged:
+            <span class="blogtags post-tags">
+                 <a href="/blog/tagged/prompts/">#prompts</a>, <a href="/blog/tagged/personal/">#personal</a>, <a href="/blog/tagged/politics/">#politics</a></span>
+            
+        </div>
+        
+    </div>
+</header>
+    
+    <p>A little while ago I read Ava’s <a href="https://blog.avas.space/40-questions-2025/">answering the 40 questions for 2025</a>, where she answers Steph Ango’s <a href="https://stephango.com/40-questions">40 questions to ask yourself every year</a>. I thought it looked interesting, so this is my attempt at answering those same questions. Maybe this’ll become a yearly tradition on my blog? Guess we’ll just have to wait and see.</p>
+<!-- excerpt -->
+<div class="qna">
+<dl>
+<dt>1. What did you do this year that you’d never done before?</dt>
+<dd>I visited my state's capital for the first time. I crocheted a whole, adult-sized cardigan! I also experienced a lot of "firsts" at my job this year, which I'll probably talk about more in the later questions.</dd>
+<dt>2. Did you keep your new year’s resolutions?</dt>
+<dd>No. I made the mistake of making a bunch of small resolutions instead of one big resolution, but I found having so many goals at once to be overwhelming. Next year I'll definitely try keeping things simple.</dd>
+<dt>3. Did anyone close to you give birth?</dt>
+<dd>No.</dd>
+<dt>4. Did anyone close to you die?</dt>
+<dd>Fortunately, no.</dd>
+<dt>5. What cities/states/countries did you visit?</dt>
+<dd>I visited some family out of state over the summer, and visited my state's capital earlier this year.</dd>
+<dt>6. What would you like to have next year that you lacked this year?</dt>
+<dd>I'd like to get out more and generally have better social skills.</dd>
+<dt>7. What date(s) from this year will remain etched upon your memory, and why?</dt>
+<dd>I remember the exact date I started my new job, for some reason. Also, the date Charlie Kirk was shot, but that's just the day before 9/11, so I don't know if that really counts.</dd>
+<dt>8. What was your biggest achievement of the year?</dt>
+<dd>I got a new job! :)</dd>
+<dt>9. What was your biggest failure?</dt>
+<dd>I think there've been times at work that I could've done better, but I'm choosing to view those as learning opportunities, since now I know what <em>not</em> to do. Sometimes, you just have to learn from your mistakes.</dd>
+<dt>10. What other hardships did you face?</dt>
+<dd>I live in the US, so the political climate has been very stressful to deal with, to say the least. Me and my family have also been struggling with managing healthcare and insurance. Adjusting to my new job was also very difficult for me at first, I considered quitting after my first week, but I pulled through and that was 100% for the better.</dd>
+<dt>11. Did you suffer illness or injury?</dt>
+<dd>I had a few colds, but thankfully nothing serious and no major injuries.</dd>
+<dt>12. What was the best thing you bought?</dt>
+<dd>I'm having trouble coming up with something practical, but as far as just "things that made me stupidly happy"; I bought a couple OuiOui plushies from itemLabel a while back. I put them on my shelf and every time I see them I can't help but smile the biggest goofiest smile.</dd>
+<dt>13. Whose behavior merited celebration?</dt>
+<dd>Considering how US politics are currently going, I'm really proud of how my town has generally handled it. A lot of regular, everyday citizens have donated their time, money, and resources to protecting each other in a way I haven't really seen before. I feel very lucky to have the community that I do.</dd>
+<dt>14. Whose behavior made you appalled?</dt>
+<dd>The vast majority of US politicians. Also, some of my coworkers 😒.</dd>
+<dt>15. Where did most of your money go?</dt>
+<dd>A lot of it went into savings this year. Of the money I actually had access to, I was able to donate some money to charity, which I wasn't really able to do previously. As far as fun things go, I probably spent a more than I should've on crafting supplies and fidget toys (I bought a mini nice cube just the other day).</dd> 
+<dt>16. What did you get really, really, really excited about?</dt>
+<dd>To be honest, I had trouble feeling as excited as I should've been about certain things. It's not like I wasn't excited, it was more like I just thought the words "I'm excited" in my head without any of the bodily reactions (heartbeat racing, etc.). I'm not really sure what to make of that.
+Here's a handful of things I told myself I was excited about, though:
+<ul>
+<li>Deltarune Chapters 3 and 4</li>
+<li>Rhythm Heaven in the Nintendo Direct</li>
+<li>The premiere of Pluribus <span style="font-size:smaller;color:var(--color-translucent);">(Rhea Seehorn my beloved &lt;3)</span></li>
+<li>Wake Up Dead Man coming out</li>
+<li>My OuiOui blind bags coming in the mail</li></ul></dd>
+
+<dt>17. What song will always remind you of this year?</dt>
+<dd>
+<strong>In terms of stuff that come out this year:</strong> The Subway by Chappell Roan and anything of off Don't Tap the Glass by Tyler, the Creator.
+<p><strong>In terms of old stuff I listened to this year:</strong> I guess you could consider You Lose! by Magdalena Bay and I Got My Tooth Removed by 100 Gecs my “anthems” for the year. They certainly bring me back to certain periods of my life, even if those periods were just a couple months ago.</p>
+</dd>
+<dt>18. Compared to this time last year, are you: happier or sadder? Richer or poorer? Healthier or unhealthier?</dt>
+<dd>I'm definitely happier and better off financially. I don't know if I'm really "healthier" or not. I think in some ways I am and in some ways I'm worse, so probably a lateral move overall.</dd><dd>
+</dd><dt>19. What do you wish you’d done more of?</dt>
+<dd> Engaging more in my hobbies (especially art), socializing more outside of work, being more active in my community, eating better, having better time management skills.</dd>
+<dt>20. What do you wish you’d done less of?</dt>
+<dd> Lurking social media (especially visiting pages that I <em>knew</em> would just make me angry), constantly starting and restarting projects that I never actually finish, being so critical of myself.</dd>
+<dt>21. How are you spending the holidays?</dt>
+<dd>
+I spent Chrismukkah with my parents and siblings. My dad's family is Christian and my mom's family is Jewish, so we celebrate both Christmas and Hannukah. Both holidays went pretty well this year, I think. I helped my parents with some baking/cooking and I got everyone to play Jackbox on Christmas, which they seemed to enjoy.
+<p>For New Year’s, we’re staying up till midnight, probably going to watch whatever countdown they have on TV, have some champagne. On New Year’s Day we’re planning on having brunch with some family friends.</p>
+</dd>
+<dt>22. Did you fall in love this year?</dt>
+<dd> I become infatuated pretty easily, don't know if you'd really call that "love", though.
+<p>In a more figurative sense, I’ve realized I’m more passionate about certain things than I thought I was. I’d consider that a form of falling in love.</p></dd><p></p>
+<dt>23. Do you hate anyone now that you didn’t hate this time last year?</dt>
+<dd> I don't know, probably. It's hard to keep track nowadays.</dd>
+<dt>24. What was your favorite show?</dt>
+<dd> <span style="font-size:smaller;">(I'm assuming the questions about media refer to stuff that came out/became popular in 2025.)</span>
+<p>I don’t keep up with TV/streaming. The only new show I watched this year was Pluribus, but I did thoroughly enjoy it, very much looking forward to season 2!</p></dd><p></p>
+<dt>25. What was the best book you read?</dt>
+<dd> I don't think I finished a single book this year. It's funny because I'm pretty sure one of my mini-resolutions was to read more, lol.</dd>
+<dt>26. What was your greatest musical discovery of the year?</dt>
+<dd>I'm not that adventurous when it comes to music. I'm not really sure there's anyone I'm consistently listening to this year who I wasn't listening to last year.</dd>
+<dt>27. What was your favorite film?</dt>
+<dd>I really enjoyed Wake Up Dead Man! Big fan of the Knives Out series in general.</dd>
+<dt>28. What was your favorite meal?</dt>
+<dd>I've really been enjoying scrambled eggs, recently. You throw in a bunch of spinach and whatever other vegetables you have laying around, you got all the vitamins you need for your whole day right there.
+<p>My mom’s also been making a lot of pastries lately. She’s got a sourdough starter and has been nice enough to share what she makes with the rest of us. She made these wonderful peanut butter cookies over the holidays.</p>
+</dd>
+<dt>29. What did you want and get?</dt>
+<dd>A new job, more direction in my life, more offline connections.</dd>
+<dt>30. What did you want and not get?</dt>
+<dd>Better health insurance...</dd>
+<dt>31. What did you do on your birthday?</dt>
+<dd>Got lunch with some relatives, fed the ducks at a local pond (birdseed, not bread!), and got some very thoughtful gifts from my siblings.</dd>
+<dt>32. What one thing would have made your year immeasurably more satisfying?</dt>
+<dd>Being able to be more open with people, and having more things within walking distance/distance of public transportation.</dd>
+<dt>33. How would you describe your personal fashion this year?</dt>
+<dd>Most days I just wore my work clothes. When I'm not working I'm pretty casual, maybe with a couple low-key accessories to keep things fun.</dd>
+<dt>34. What kept you sane?</dt>
+<dd>Remembering that there are people worth fighting for, people worth protecting. If you can't do it for yourself, then at least try to do it for them.</dd>
+<dt>35. Which celebrity/public figure did you admire the most?</dt>
+<dd>I don't know if this is weird, or "cringe", or a "hot take", or whatever, but I genuinely admire Chappell Roan <em>so</em> much.</dd>
+<p>She’s a great artist who seems like a decent person and has based politics. Every time I worry about being “too dykey” or too annoying I just think about Chappell Roan and all the misogynistic, homophobic weirdos on the internet who keep telling her to shut up and I’m like “you know what, I should be even <em>dykier</em> and even <em>more annoying</em>!”. Why should I bother making myself more palatable to people who were never going to like me in the first place?</p>
+<dt>36. What political issue stirred you the most?</dt>
+<dd>Oh god, there's a lot. The genocide in Gaza, ICE raids, and trans healthcare, especially for trans youth, have been at the top of mind for me lately.</dd>
+<dt>37. Who did you miss?</dt>
+<dd>My paternal grandmother. This was our second Christmas since she passed. She used to come to visit us every year for the holidays, it feels very empty without her around.</dd>
+<dt>38. Who was the best new person you met?</dt>
+<dd>One of my new friends/coworkers! I've gotten along with my coworkers at previous jobs, but I was never really friends with any of them. It's nice to have someone who actually wants to talk to you outside of work, and about non-work/non-small-talk topics.</dd>
+<dt>39. What valuable life lesson did you learn this year?</dt>
+<dd>That I can trust my own judgement a lot more than I thought I could. To have more confidence in myself.</dd>
+<dt>40. What is a quote that sums up your year?</dt>
+<dd>The first two quotes that comes to mind are <q>Life's a bitch and you keep on living</q> and <q>Be the person you needed when you were young</q>
+<p>I know the first one probably sounds negative to most people, but I don’t really see it that way. I think of it being more about resiliency. Life’s a bitch, but it won’t kill you. If we all just gave up every time life was a bitch, the human species would have gone extinct by now. You have to find a reason to keep living in spite of it all.</p>
+<p>The second one is probably self explanatory. I interpret it as being for the benefit of both your current self <em>and</em> other people, but most people I see mostly interpret it as being for the benefit of others.</p>
+</dd>
+</dl>
+</div>
+    
+</article>
+<aside class="box" aria-labelledby="status" style="margin-top: 0;">
+    <h2 class="visually-hidden" id="status">Status</h2>
+    <ul class="status">
+        <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path></svg> <b>Mood:</b> thoughtful</li>
+    
+        <li> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <b>Watching:</b> Josh Johnson standup</li>
+    
+    
+    
+        <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg> <b>Eating:</b> mac &#39;n&#39; cheese</li>
+    
+    
+    </ul>
+</aside>
+
+
+
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude="" class="visually-hidden" id="thingNav">Post Navigation</h2>
+    <ol class="nextprev">
+        <div class="next"><li class="next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M6 8L2 12L6 16"></path><path d="M2 12H22"></path></svg> <b class="break">Newer Post:</b>
+        <a href="/blog/2026-01-31-ICE-resources/" lang="en">Anti-ICE Resources</a>
+        </li></div>
+        <div class="prev"><li class="prev"><b class="break">Older Post:</b> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M18 8L22 12L18 16"></path><path d="M2 12H22"></path></svg>
+        <a href="/blog/2025-12-24-latkes/" lang="en">Ranking Latke Condiments</a>
+        </li></div>
+        
+            <li class="indexlink"><a href="/blog/"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> <b>Back to Blog Index</b></a></li>
+        
+    </ol>
+    
+    <p>
+        <a id="reply-via-email" class="btn alt" href="mailto:contact@sainthood.xyz?subject=Re:%2040%20Questions%20for%202025">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg> Reply via email
+        </a>
+        <a class="btn alt" href="/blog.xml">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg> Subscribe to Blog RSS
+        </a>
+    </p>
+    
+</nav>
+
+
+<div id="c_widget"></div>
+          
+          
+      </main>
+      
+<div id="sidebarRight">
+    <aside aria-labelledby="recent-posts">
+        <h2 id="recent-posts"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg>Latest Posts</h2>
+        <ol><li>
+                <a href="/blog/2026-11-08-sprained-ankle/">I&#39;m Almost Glad I Sprained my Ankle</a>
+            </li><li>
+                <a href="/blog/2026-09-14-little-victories/">Some Recent Little Victories</a>
+            </li><li>
+                <a href="/blog/2026-08-24-ICE-resource/">Another Anti-ICE Resource</a>
+            </li></ol>
+        <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>Recently Edited Posts</h3>
+        <ol><li>
+                <a href="/blog/2025-11-20-illusion-of-free-choice/">Generative AI and the Illusion of Free Choice</a>
+            </li><li>
+                <a href="/blog/2024-12-11-accessible-zonelets/">Making Your Zonelets Blog More Accessible</a>
+            </li></ol>
+        <p><a class="btn" href="/blog/archive/">Post Archive</a></p>
+    </aside>
+    <aside aria-labelledby="popular-tags">
+        <h2 id="popular-tags"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Popular Tags</h2>
+        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/site-updates/">site updates (3)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
+        <p><a class="btn" href="/blog/tags/">All Tags</a></p>
+    </aside>
+</div>
+
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/feeds/"><span>RSS Feeds</span><picture><source type="image/avif" srcset="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=avif&via=transform"><source type="image/webp" srcset="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=webp&via=transform"><img loading="lazy" decoding="async" class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=png&via=transform" alt="" width="40" height="40"></picture></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>

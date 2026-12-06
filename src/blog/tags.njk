@@ -1,0 +1,68 @@
+---
+title: Tags
+eleventyNavigation:
+  key: Tags
+  parent: Blog
+  excerpt: All of the tags on my blog, sorted alphabetically, so you can browse by topic.
+---
+
+{% css %}
+.alphabet-links {
+  background: var(--bg-secondary);
+  border-radius: var(--border-radius);
+  margin: 1em 0;
+}
+.alphabet-link, .alphabet-link:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--fg);
+  text-decoration: none;
+  font-weight: 700;
+}
+.alphabet-link:hover, .alphabet-link:focus {
+  background: var(--accent-primary);
+  color: var(--bg);
+  transform: translateY(-1px);
+}
+/*.alphabet-nav {
+  padding: 0.25em 1em;
+}*/
+ul.inline-list { justify-content: start; }
+.tag-count { color: var(--text); }
+ul.tag-cloud { gap: 0.25em; }
+{% endcss %}
+
+<!-- https://brennan.day/creating-an-alphabetical-tag-page-feat-nunjucks-pitfalls/ -->
+
+<p>{{ eleventyNavigation.excerpt }}</p>
+
+{% set groupedTags = collections.tagList | groupTagsByLetter %}
+<nav aria-labelledby="jump-to-letter" class="alphabet-nav box">
+  <h2 id="jump-to-letter">Jump to letter:</h2>
+  <div class="alphabet-links">
+    {% for group in groupedTags %}
+      <a href="#letter-{{ group.letter }}" class="alphabet-link">{{ group.letter }}</a>
+    {% endfor %}
+  </div>
+</nav>
+
+<div class="tags-alphabetical">
+  {% for group in groupedTags %}
+    <h2 class="letter-header" id="letter-{{ group.letter }}">{{ group.letter }}</h2>
+    <ul class="tag-cloud inline-list blogtags">
+    {% for tag in group.tags %}
+        {% set tagUrl %}/blog/tagged/{{ tag | slugify }}/{% endset %}
+        {% set postsWithTag = collections.posts | filterByTag(tag) %}
+        <li><a href="{{ tagUrl }}" class="tag-link">{{ tag }} <span class="tag-count">({{ postsWithTag.length }})</span></a></li>
+    {% endfor %}
+    </ul>
+  {% endfor %}
+</div>
+
+<p><a class="btn" href="/blog/">Back to Blog Index</a></p>

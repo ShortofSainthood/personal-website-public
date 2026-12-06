@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>test | sainthood.xyz</title>
+    <meta name="og:title" content="test | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    
+    
+    <!-- META TAGS: DATES -->
+    <meta name="search_date" content="2026-12-01">
+    
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>.rainbow-divider {
+        background-image: url("rainbow-divider.png") !important;
+        height: 45px;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        border: none;
+        margin: 0;
+    }
+main li { margin: calc(var(--content-padding) / 2) 0; }
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == null) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/code/">Coding</a>
+          </li>
+          
+          <li>
+            <a href="/code/snippets/">Snippets</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/code/snippets/test/">test</a>-->
+            <span aria-current="page">test</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <div id="sidebarLeft">
+        <nav aria-labelledby="toc">
+          <details open="true">
+            <summary id="toc">Table of Contents</summary>
+            
+          </details>
+        </nav>
+      </div>
+      
+      <main id="content">
+        
+          
+          
+          <h1>test</h1>
+          
+          
+          
+        
+          
+
+
+
+
+<p>test blah blah</p>
+<div class="box">
+    <hr class="rainbow-divider">
+    <img src="src\code\snippets\snippets\test\rainbow-divider.png">
+</div>
+<p>test blah blah</p>
+
+
+
+
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude="" class="visually-hidden" id="thingNav">Snippet Navigation</h2>
+    <ol class="nextprev">
+        <div class="next"></div>
+        <div class="prev"><li class="prev"><b class="break">Older Snippet:</b> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M18 8L22 12L18 16"></path><path d="M2 12H22"></path></svg>
+        <a href="/code/snippets/focus-outlines-on-image-links/" lang="en">Focus Outlines on Image Links</a>
+        </li></div>
+        
+            <li class="indexlink"><a href="/code/snippets/"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> <b>Back to Snippets Index</b></a></li>
+        
+    </ol>
+    
+</nav>
+
+
+
+          
+          
+      </main>
+      
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/rss.xml"><span>RSS Feed</span><picture><source type="image/avif" srcset="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=avif&via=transform"><source type="image/webp" srcset="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=webp&via=transform"><img loading="lazy" decoding="async" class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=png&via=transform" alt="" width="40" height="40"></picture></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>

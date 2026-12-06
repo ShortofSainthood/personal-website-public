@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>Who Invited This Guy? | sainthood.xyz</title>
+    <meta name="og:title" content="Who Invited This Guy? | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    
+    
+    <!-- META TAGS: DATES -->
+    <meta name="search_date" content="2024-11-13">
+    
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>.status {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+.postmetadata svg { vertical-align: -2px; }
+.postmetadata .half + .half { text-align: right; }
+.post-dates { flex: 0 1 auto; }
+.post-tags { flex: 1 1 calc(60% - var(--flex-gap)) }
+
+div.postmetadata {
+    font-size: 95%;
+}
+@media screen and (min-width: 1025px) {
+    div.postmetadata {
+        gap: calc(var(--flex-gap) * 2.5);
+    }
+}
+
+div.postmetadata > div {
+    line-height: 1.3;
+}
+
+article header :is(h1, h2, h3, h4) {
+    margin-bottom: 0.75rem;
+}
+
+article header { margin-bottom: 1em; }
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */
+[aria-labelledby="recent-posts"] ol,
+[aria-labelledby="edited-posts"] ol {
+  list-style: disc;
+}
+
+[aria-labelledby="recent-posts"] ol li,
+[aria-labelledby="edited-posts"] ol li {
+    margin: 0.25em 0;
+}
+
+article + article {
+    border-top: 1px solid var(--color-translucent);
+}</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == null) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/blog/">Blog</a>
+          </li>
+          
+          <li>
+            <a href="/blog/archive/">Post Archive</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/blog/2024-11-13-who-invited-this-guy/">Who Invited This Guy?</a>-->
+            <span aria-current="page">Who Invited This Guy?</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <main id="content">
+        
+          
+
+<article class="clearfix">
+    
+
+<header>
+    <h1>Who Invited This Guy?</h1>
+    <div class="postmetadata flexcontainer">
+        <div class="third post-dates">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg> Posted <time datetime="2024-11-13">Nov 13, 2024</time>
+            
+        </div>
+        
+        <div class="twothird post-tags">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg> Tagged:
+            <span class="blogtags post-tags">
+                 <a href="/blog/tagged/personal/">#personal</a>, <a href="/blog/tagged/site-updates/">#site updates</a></span>
+            
+        </div>
+        
+    </div>
+</header>
+    
+    <p>I've tried to write and rewrite this blog post at least three times by now. Every time it ended up going off topic or becoming way too personal for my comfort. I have a few other blog drafts I'm working on, mostly about tech stuff. I could've just finished and posted one of those, but I guess I felt weird just jumping in without introducing myself or my site a little bit first.</p>
+<p>So, who the hell invited this guy?</p>
+<!-- excerpt -->
+<p>Hi, I'm that guy! You can call me Saint!</p>
+<p>I started this site back in April, but I've been in general indieweb spaces for about a year and a half. Depending on what you count as "indieweb" you might say I've been here for several years, actually. But it was only about a couple years ago that I started taking it seriously and actually knew what I was doing. Before 2022, I couldn't tell you what the hell a "flexbox" or a "webring" was.</p>
+<p>I'd consider myself to be more on the creative side than the techie side, to be honest. Most of my old sites where used to show off art, <abbr title="Original Characters">OCs</abbr>, and other artsy-type projects. Even my technical knowledge leans more towards making things look nice with CSS than understanding complicated scripting languages. I'd like to think I know more about basic web development than the average person on the street, but <em>definitely</em> less than a professional full stack webdev. I mostly keep myself in hobbyist spaces for a reason.</p>
+<p>So, if this site's been around since April, why did I wait till November to make my first blog post? Lame answer, but I've been pretty busy with offline stuff. Just know that this last year has been very hectic for me in multiple ways, and I don't always have the time or energy to work on my site. I'm hoping that should change soon, but I can't make any promises.</p>
+<p>Another small part of it was that I wanted to use a big fancy blog framework with a tag cloud and comment section and all that fun stuff! I couldn't find an existing framework that I liked, so I over-confidently attempted to code it all myself using my <em>extremely</em> limited PHP knowledge. I eventually realized this was all pointless if I didn't actually have any blog posts that were worth reading, though. Generally, I think it's better to focus on the actual content of my website, than the extra stuff surrounding it. You can have a site with the coolest looking layout and the most robust back-end and whatever other features you think may matter, but no ones going to actually visit it if the core content is shallow or non-existent. Maybe one day I'll go back to that project, but for now I don't think people will have a very hard time sifting through all <em>one</em> of my blog posts.</p>
+<h2>Site Changes</h2>
+<p>On the off-chance anyone is actually regularly visiting my site, you may have noticed some changes. I've redone basically everything, most notably I've updated the homepage and changed the CSS to <a href="https://lissomware.github.io/css/" class="external">Lissom.CSS</a>.</p>
+<p>As much as I love hand-coding all my stuff, it can take a lot of time and effort to test. I was <em>so</em> lazy with my old CSS and it showed. Every time I added a new type of element that wasn't already defined in the stylesheet, I had to add it, which was a hassle. All because I was just too lazy to define all the basic HTML elements the first time around. Half of the CSS rules where set inline for some reason, I think my past self thought it saved storage/loading time, somehow? Anyway, Lissom comes with everything I need right out of the box, I just made a couple small adjustments to make it fit the needs of my site better. Hopefully, everything should be functional, responsive, and accessible. Eventually I'd like to go back and redo my layout from scratch to give it a more personalized feel, but this will do for now.</p>
+<p>I also switched everything back from PHP to static HTML. I just figured with how few pages I have so far, it's really not that tedious just copying and pasting the header and footer to most of the pages, and not worth making your computer fetch extra files. I'm not one of those people who's super minimalist about scripts and thinks any use of them whatsoever is "bloat", but I do try to only use them when I think they're completely necessary. I'm also looking into various static site generators, so hopefully that'll make things easier for both of us down the line.</p>
+<p>I've also added an <a href="/rss.xml">RSS feed</a> to my site! This blog post is the only thing there now, but I'll be updating it as time goes on.</p>
+<h2>Future Plans</h2>
+<p>I have <a href="/wips">a whole separate page</a> dedicated to stuff I'm working on. My highest priorities are my <a href="https://zonelets.net/" class="external">zonelets</a>-related projects and redoing my link directory. The latter has grown especially big and I might have to separate it into multiple pages or something if I actually want it to be readable.</p>
+<p>I'm still brainstorming what exactly I want this website to be. I'm sure I'll figure it out eventually.</p>
+    
+</article>
+
+
+
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude="" class="visually-hidden" id="thingNav">Post Navigation</h2>
+    <ol class="nextprev">
+        <div class="next"><li class="next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M6 8L2 12L6 16"></path><path d="M2 12H22"></path></svg> <b class="break">Newer Post:</b>
+        <a href="/blog/2024-12-11-accessible-zonelets/" lang="en">Making Your Zonelets Blog More Accessible</a>
+        </li></div>
+        <div class="prev"></div>
+        
+            <li class="indexlink"><a href="/blog/"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> <b>Back to Blog Index</b></a></li>
+        
+    </ol>
+    
+    <p>
+        <a id="reply-via-email" class="btn alt" href="mailto:contact@sainthood.xyz?subject=Re:%20Who%20Invited%20This%20Guy%3F">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg> Reply via email
+        </a>
+        <a class="btn alt" href="/blog.xml">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg> Subscribe to Blog RSS
+        </a>
+    </p>
+    
+</nav>
+
+
+<div id="c_widget"></div>
+          
+          
+      </main>
+      
+<div id="sidebarRight">
+    <aside aria-labelledby="recent-posts">
+        <h2 id="recent-posts"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg>Latest Posts</h2>
+        <ol><li>
+                <a href="/blog/2026-11-08-sprained-ankle/">I&#39;m Almost Glad I Sprained my Ankle</a>
+            </li><li>
+                <a href="/blog/2026-09-14-little-victories/">Some Recent Little Victories</a>
+            </li><li>
+                <a href="/blog/2026-08-24-ICE-resource/">Another Anti-ICE Resource</a>
+            </li></ol>
+        <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>Recently Edited Posts</h3>
+        <ol><li>
+                <a href="/blog/2025-11-20-illusion-of-free-choice/">Generative AI and the Illusion of Free Choice</a>
+            </li><li>
+                <a href="/blog/2024-12-11-accessible-zonelets/">Making Your Zonelets Blog More Accessible</a>
+            </li></ol>
+        <p><a class="btn" href="/blog/archive/">Post Archive</a></p>
+    </aside>
+    <aside aria-labelledby="popular-tags">
+        <h2 id="popular-tags"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Popular Tags</h2>
+        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/site-updates/">site updates (3)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
+        <p><a class="btn" href="/blog/tags/">All Tags</a></p>
+    </aside>
+</div>
+
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/feeds/"><span>RSS Feeds</span><picture><source type="image/avif" srcset="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=avif&via=transform"><source type="image/webp" srcset="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=webp&via=transform"><img loading="lazy" decoding="async" class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/.11ty/image/?src=src%5Cassets%5Cgraphics%5Cfeed.png&width=40&format=png&via=transform" alt="" width="40" height="40"></picture></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>

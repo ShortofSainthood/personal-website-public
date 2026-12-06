@@ -1,0 +1,25 @@
+---
+title: Coding
+layout: base.njk
+eleventyNavigation:
+  key: Coding
+  order: 3
+  excerpt: Stuff I've made with my (very limited) coding knowledge
+GPL: true
+---
+
+{% css %}
+    h2 {border-bottom: none; margin-top: 0; margin-bottom: 0;}
+{% endcss %}
+
+<p>{{ eleventyNavigation.excerpt }}</p>
+
+{% set navPages = collections.all | eleventyNavigation("Coding") %}
+<div class="flexcontainer">
+{%- for entry in navPages %}
+    <section class="half">
+        <h2><a href="{{ entry.url }}">{{ entry.title | safe }}</a></h2>
+        <p>{{ entry.excerpt | safe }}</p>
+    </section>
+{%- endfor -%}
+</div>

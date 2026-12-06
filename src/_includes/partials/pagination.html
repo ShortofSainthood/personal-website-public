@@ -1,0 +1,14 @@
+<nav class="pagination alt" aria-labelledby="pagination">
+  <h2 id="pagination" class="visually-hidden">Pagination</h2>
+  <ol>
+    <li>{% if page.url != pagination.href.first %}<a href="{{ pagination.href.first }}">{% lucide "chevron-first" %} Newest</a>{% else %}<span>{% lucide "chevron-first" %} Newest</span>{% endif %}</li>
+    <li>{% if pagination.href.previous %}<a href="{{ pagination.href.previous }}">{% lucide "chevron-left" %} Newer</a>{% else %}<span>{% lucide "chevron-left" %} Newer</span>{% endif %}</li>
+    {%- if showPages %}
+    {%- for pageEntry in pagination.pages %}
+        <li class="hidden-small">{% if page.url == pagination.hrefs[ loop.index0 ] %}<span aria-current="page"><span class="hidden">Page </span>{{ loop.index }}</span>{% else %}<a href="{{ pagination.hrefs[ loop.index0 ] }}"><span class="hidden">Page </span>{{ loop.index }}</a>{% endif %}</li>
+    {%- endfor %}
+    {%- endif %}
+    <li>{% if pagination.href.next %}<a href="{{ pagination.href.next }}">Older {% lucide "chevron-right" %}</a>{% else %}<span>Older {% lucide "chevron-right" %}</span>{% endif %}</li>
+    <li>{% if page.url != pagination.href.last %}<a href="{{ pagination.href.last }}">Oldest {% lucide "chevron-last" %}</a>{% else %}<span>Oldest {% lucide "chevron-last" %}</span>{% endif %}</li>
+  </ol>
+</nav>

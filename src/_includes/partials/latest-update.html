@@ -1,0 +1,9 @@
+{%- for change in collections.changelog | reverse -%}
+{% if loop.index0 < 1 %}
+<h3><time datetime="{{ change.data.date | isoDate }}">{{ change.data.date | readableDate }}</time></h3>
+{{ change.content | safe }}
+{% endif %}
+{%- endfor -%}
+<p>
+    <a class="btn" href="/meta/changelog/">View Full Changelog</a>
+</p>

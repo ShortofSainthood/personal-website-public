@@ -1,0 +1,223 @@
+/* --- NUNITO FAMILY --- */
+
+/* Nunito Black */
+@font-face {
+  font-display: swap;
+  font-family: "Nunito Black";
+  font-style: normal;
+  font-weight: 900;
+  src: local("Nunito"), url('/assets/fonts/Nunito-Black.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 900;
+  src: local("Nunito Black"),
+  url('/assets/fonts/Nunito-Black.woff2') format('woff2');
+}
+/* Nunito Black italic */
+@font-face {
+  font-display: swap;
+  font-family: "Nunito Black";
+  font-style: italic;
+  font-weight: 900;
+  src: local("Nunito"), url('/assets/fonts/Nunito-BlackItalic.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Nunito';
+  font-style: italic;
+  font-weight: 900;
+  src: local("Nunito Black Italic"),
+  url('/assets/fonts/Nunito-BlackItalic.woff2') format('woff2');
+}
+
+/* Nunito Sans regular */
+@font-face {
+  font-display: swap;
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: local("Nunito Sans"), url('/assets/fonts/nunito-sans-v15-latin-regular.woff2') format('woff2');
+}
+/* Nunito Sans italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: local("Nunito Sans"), url('/assets/fonts/nunito-sans-v15-latin-italic.woff2') format('woff2');
+}
+/* Nunito Sans bold */
+@font-face {
+  font-display: swap;
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: local("Nunito Sans"), url('/assets/fonts/nunito-sans-v15-latin-700.woff2') format('woff2');
+}
+/* Nunito Sans bold italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Nunito Sans';
+  font-style: italic;
+  font-weight: 700;
+  src: local("Nunito Sans"), url('/assets/fonts/nunito-sans-v15-latin-700italic.woff2') format('woff2');
+}
+
+/* --- ATKINSON HYPERLEGIBLE FAMILY--- */
+/* Atkinson Hyperlegible regular */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  src: local("Atkinson Hyperlegible Regular"), url('/assets/fonts/AtkinsonHyperlegible-Regular.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-weight: 400;
+  src: local("Atkinson Hyperlegible Italic"), url('/assets/fonts/AtkinsonHyperlegible-Italic.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible bold */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  src: local("Atkinson Hyperlegible Bold"), url('/assets/fonts/AtkinsonHyperlegible-Bold.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible bold italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-weight: 700;
+  src: local("Atkinson Hyperlegible BoldItalic"), url('/assets/fonts/AtkinsonHyperlegible-BoldItalic.woff2') format('woff2');
+}
+
+/* --- ATKINSON HYPERLEGIBLE NEXT FAMILY--- */
+/* Atkinson Hyperlegible Next regular */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: normal;
+  font-weight: 400;
+  src: local("Atkinson Hyperlegible Next Regular"), url('/assets/fonts/AtkinsonHyperlegibleNext-Regular.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Next italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: italic;
+  font-weight: 400;
+  src: local("Atkinson Hyperlegible Next Italic"), url('/assets/fonts/AtkinsonHyperlegibleNext-Italic.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Next bold */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: normal;
+  font-weight: 700;
+  src: local("Atkinson Hyperlegible Next Bold"), url('/assets/fonts/AtkinsonHyperlegibleNext-Bold.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Next bold italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: italic;
+  font-weight: 700;
+  src: local("Atkinson Hyperlegible Next BoldItalic"), url('/assets/fonts/AtkinsonHyperlegibleNext-BoldItalic.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Next extrabold */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: normal;
+  font-weight: 900;
+  src: local("Atkinson Hyperlegible Next ExtraBold"), url('/assets/fonts/AtkinsonHyperlegibleNext-ExtraBold.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Next extrabold italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Next';
+  font-style: italic;
+  font-weight: 900;
+  src: local("Atkinson Hyperlegible Next ExtraBoldItalic"), url('/assets/fonts/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+}
+
+/* --- ATKINSON HYPERLEGIBLE MONO FAMILY--- */
+/* Atkinson Hyperlegible Mono regular */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: local("Atkinson Hyperlegible Mono Regular"), url('/assets/fonts/AtkinsonHyperlegibleMono-Regular.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Mono italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Mono';
+  font-style: italic;
+  font-weight: 400;
+  src: local("Atkinson Hyperlegible Mono Italic"), url('/assets/fonts/AtkinsonHyperlegibleMono-Italic.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Mono bold */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: local("Atkinson Hyperlegible Mono Bold"), url('/assets/fonts/AtkinsonHyperlegibleMono-Bold.woff2') format('woff2');
+}
+/* Atkinson Hyperlegible Mono bold italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Atkinson Hyperlegible Mono';
+  font-style: italic;
+  font-weight: 700;
+  src: local("Atkinson Hyperlegible Mono BoldItalic"), url('/assets/fonts/AtkinsonHyperlegibleMono-BoldItalic.woff2') format('woff2');
+}
+
+/* --- OPENDYSLEXIC FAMILY--- */
+/* OpenDyslexic regular */
+@font-face {
+  font-display: swap;
+  font-family: 'OpenDyslexic';
+  font-style: normal;
+  font-weight: 400;
+  src: local("OpenDyslexic"),
+  url('/assets/fonts/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+}
+/* OpenDyslexic italic */
+@font-face {
+  font-display: swap;
+  font-family: 'OpenDyslexic';
+  font-style: italic;
+  font-weight: 400;
+  src: local("OpenDyslexic Italic"),
+  url('/assets/fonts/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+}
+/* OpenDyslexic bold */
+@font-face {
+  font-display: swap;
+  font-family: 'OpenDyslexic';
+  font-style: normal;
+  font-weight: 700;
+  src: local("OpenDyslexic Bold"),
+  url('/assets/fonts/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+}
+/* OpenDyslexic bold italic */
+@font-face {
+  font-display: swap;
+  font-family: 'OpenDyslexic';
+  font-style: italic;
+  font-weight: 700;
+  src: local("OpenDyslexic Bold Italic"),
+  url('/assets/fonts/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+}

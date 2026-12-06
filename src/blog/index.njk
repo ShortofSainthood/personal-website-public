@@ -1,0 +1,22 @@
+---
+title: "Blog"
+desc: Welcome to my blog! It's about as inconsistent as the rest of my site, but I hope you enjoy it anyway.
+pagination:
+  data: collections.posts
+  size: 10
+  reverse: true
+permalink: "{% if pagination.pageNumber == 0 %}/blog/index.html{% endif %}{% if pagination.pageNumber > 0 %}/blog/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
+showPages: true
+eleventyNavigation:
+  key: Blog
+  order: 2
+eleventyComputed:
+  tabTitle: "{% if pagination.pageNumber == 0 %}Blog{% endif %}{% if pagination.pageNumber > 0 %}Blog - Page {{ pagination.pageNumber + 1 }}{% endif %}"
+  subtitle: "Page {{ pagination.pageNumber + 1 }} of {{ pagination.pages.length }}."
+---
+
+{% for post in pagination.items %}
+  {% include "partials/post.html" %}
+{% endfor %}
+
+{% include "partials/pagination.html" %}

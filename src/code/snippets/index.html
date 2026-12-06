@@ -1,0 +1,17 @@
+---
+title: Snippets
+layout: base.njk
+eleventyNavigation:
+  key: Snippets
+  parent: Coding
+  excerpt: Tips, tricks, and tiny bits of code that you can incorporate into your bigger coding projects.
+# GPL: true
+---
+
+<p>{{ eleventyNavigation.excerpt }}</p>
+
+<ul>
+    {% for snippet in collections.snippets | reverse %}
+    <li><a href="{{ snippet.url }}">{{ snippet.data.title }}</a></li>
+    {% endfor %}
+</ul>

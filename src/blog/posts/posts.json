@@ -1,0 +1,16 @@
+{
+    "title": "(untitled)",
+    "layout": "blog-post.njk",
+    "tags": ["posts", "feed", "feedposts"],
+    "thingType": "post",
+    "thingIndex": "blog index",
+    "indexLink": "/blog/",
+    "eleventyComputed": {
+        "permalink": "/blog/{{ ISODate }}-{{ page.fileSlug }}/index.html",
+        "eleventyNavigation": {
+            "parent": "Post Archive",
+            "key": "{{ title }}",
+            "hide": "true"
+        }
+    }
+}

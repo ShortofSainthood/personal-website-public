@@ -1,0 +1,23 @@
+{% css %}
+.postmetadata svg { vertical-align: top; }
+.postmetadata .half + .half { text-align: right; }
+.post-dates { flex: 0 1 auto; }
+.post-tags { flex: 1 1 calc(60% - var(--flex-gap)) }
+
+div.postmetadata {
+    gap: calc(var(--flex-gap) * 2.5);
+    margin: 1em 0;
+}
+{% endcss %}
+
+{%- for post in collections.posts | reverse -%}
+{%- if loop.index0 < 1 -%}
+{% include "partials/post-header.html" %}
+{{ post.templateContent | safe | excerpt }}
+<p>
+    <a class="btn" href="{{post.url}}">
+        Keep Reading<span class="visually-hidden"> "{{ post.data.title }}"</span>
+    </a>
+</p>
+{%- endif -%}
+{%- endfor -%}

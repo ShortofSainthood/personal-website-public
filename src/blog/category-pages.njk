@@ -1,0 +1,22 @@
+---
+desc: Welcome to my blog! It's about as inconsistent as the rest of my site, but I hope you enjoy it anyway.
+pagination:
+  data: collections.categoryList
+  size: 1
+  alias: tag
+  addAllPagesToCollections: true
+tags: "tagPages"
+permalink: "blog/tagged/{{ tag | slugify }}/"
+eleventyComputed:
+  title: "Posts Tagged \"{{ tag | title }}\""
+  eleventyNavigation:
+    key: "Posts Tagged \"{{ tag | title }}\""
+    parent: "Tags"
+    hide: true
+---
+
+<h1>{{ title }}</h1>
+<p>There {% if collections.categoryList[tag].length == 1 %}is 1 post{% else %}are {{ collections.categoryList[tag].length }} posts{% endif %} tagged "{{ tag }}".</p>
+{%- for post in collections.categoryList[tag] | reverse -%}
+    {% include "partials/post.html" %}
+{% endfor %}

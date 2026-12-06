@@ -1,0 +1,56 @@
+{% extends "layouts/base.njk" %}
+
+{% css %}
+[aria-labelledby="recent-posts"] ol,
+[aria-labelledby="edited-posts"] ol {
+  list-style: disc;
+}
+
+[aria-labelledby="recent-posts"] ol li,
+[aria-labelledby="edited-posts"] ol li {
+    margin: 0.25em 0;
+}
+
+article + article {
+    border-top: 1px solid var(--color-translucent);
+}
+{% endcss %}
+
+{% block sidebarRight %}
+<div id="sidebarRight">
+    <aside aria-labelledby="recent-posts">
+        <h2 id="recent-posts">{% lucide "newspaper" %}Latest Posts</h2>
+        <ol>
+            {%- for post in collections.posts | reverse -%}
+            {%- if loop.index0 < 3 -%}
+            <li>
+                <a href="{{ post.url }}">{{ post.data.title }}</a>
+            </li>
+            {%- endif -%}
+            {%- endfor -%}
+        </ol>
+        <h3>{% lucide "pen" %}Recently Edited Posts</h3>
+        <ol>
+            {%- for post in collections.updatedPosts | sort(true, true, "data.lastUpdated") -%}
+            {%- if loop.index0 < 3 -%}
+            <li>
+                <a href="{{ post.url }}">{{ post.data.title }}</a>
+            </li>
+            {%- endif -%}
+            {%- endfor -%}
+        </ol>
+        <p><a class="btn" href="{{ "/blog/archive.njk" | inputPathToUrl }}">Post Archive</a></p>
+    </aside>
+    <aside aria-labelledby="popular-tags">
+        <h2 id="popular-tags">{% lucide "tags" %}Popular Tags</h2>
+        <ol class="blogtags">
+        {%- for tagName in collections.tagNames -%}
+        {%- if loop.index0 < 15 -%}
+            <li><a href="/blog/tagged/{{tagName.tagName | slugify}}/">{{tagName.tagName}} ({{tagName.tagCount}})</a></li>
+        {%- endif -%}
+        {%- endfor -%}
+        </ol>
+        <p><a class="btn" href="{{ "/blog/tags.njk" | inputPathToUrl }}">All Tags</a></p>
+    </aside>
+</div>
+{% endblock %}

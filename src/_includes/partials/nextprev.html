@@ -1,0 +1,147 @@
+{% css %}
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */
+
+{% endcss %}
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude class="visually-hidden" id="thingNav">{{ thingType | capitalize }} Navigation</h2>
+    <ol class="nextprev">
+        <div class="next">{%- if nextThing -%}<li class="next">{% lucide "move-left", { "size": "16", "stroke-width": "3" } %} <b class="break">Newer {{ thingType | title }}:</b>
+        <a href="{{ nextThing.url }}" lang={% if nextThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ nextThing.data.title }}</a>
+        </li>{%- endif -%}</div>
+        <div class="prev">{%- if previousThing -%}<li class="prev"><b class="break">Older {{ thingType | title }}:</b> {% lucide "move-right", { "size": "16", "stroke-width": "3" } %}
+        <a href="{{ previousThing.url }}" lang={% if previousThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ previousThing.data.title }}</a>
+        </li>{%- endif -%}</div>
+        {% if isGallery == "true" %}
+            <li class="indexlink">
+                {% if ((pagination.pageNumber + 1)/gallerySize) | round(0, "ceil") == 1 %}
+                {% if image.title %}
+                    <a href="{{ parentFolder }}/index.html#{{ image.title | slugify }}">{% lucide "images", { "size": "20", "stroke-width": "2.5" } %} <b>Back to Gallery</b></a>
+                {% else %}
+                    <a href="{{ parentFolder }}/index.html#{{ pagination.pageNumber + 1 }}">{% lucide "images", { "size": "20", "stroke-width": "2.5" } %} <b>Back to Gallery</b></a>
+                {% endif%}
+                {% else %}
+                {% if image.title %}
+                    <a href="{{ parentFolder }}/page/{{ ((pagination.pageNumber + 1)/gallerySize) | round(0, "ceil") }}/#{{ image.title | slugify }}">{% lucide "images", { "size": "20", "stroke-width": "2.5" } %} <b>Back to Gallery</b></a>
+                {% else %}
+                    <a href="{{ parentFolder }}/page/{{ ((pagination.pageNumber + 1)/gallerySize) | round(0, "ceil") }}/#{{ pagination.pageNumber + 1 }}">{% lucide "images", { "size": "20", "stroke-width": "2.5" } %} <b>Back to Gallery</b></a>
+                {% endif%}
+                {% endif %}
+            </li>
+        {% else %}
+            <li class="indexlink"><a href="{{ indexLink }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a></li>
+        {% endif %}
+    </ol>
+    {% if layout == "blog-post.njk" %}
+    <p>
+        <a id="reply-via-email" class="btn alt" href="mailto:contact@sainthood.xyz?subject=Re:%20{{ title | urlencode }}">
+            {% lucide "mail", { "width": "20", "height": "20", "stroke-width": "2.5" } %} Reply via email
+        </a>
+        <a class="btn alt" href="/blog.xml">
+            {% lucide "rss", { "width": "20", "height": "20", "stroke-width": "2.5" } %} Subscribe to Blog RSS
+        </a>
+    </p>
+    {% endif %}
+</nav>
+
+
+{#
+<div class="nextprev">
+    <div class="prev">
+        {% if previousThing %}
+        <div class="btn">
+            {% lucide "move-left", { "size": "16", "stroke-width": "3" } %} <b>Older {{ thingType | title }}:</b>
+            <br><a href="{{ previousThing.url }}" lang={% if previousThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ previousThing.data.title }}</a>
+        </div>
+        {% endif %}
+    </div>
+    <div class="next">
+        {% if nextThing %}
+        <div class="btn">
+            <b>Newer {{ thingType | title }}:</b> {% lucide "move-right", { "size": "16", "stroke-width": "3" } %}
+            <br><a href="{{ nextThing.url }}" lang={% if nextThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ nextThing.data.title }}</a>
+        </div>
+        {% endif %}
+    </div>
+    <div class="indexlink">
+        <a class="btn" href="{{ indexLink }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a>
+    </div>
+</div>
+#}

@@ -1,0 +1,178 @@
+---
+title: "Web Directory \"Masterlist\""
+layout: base.njk
+eleventyNavigation:
+  parent: Webmastery Links
+  key: Web Directory "Masterlist"
+TOC: true
+TOCsidebar: true
+lastUpdated: "2025-07-12"
+showLastUpdated: true
+---
+
+{% css %}
+    table { width: 100%;}
+    main details li { margin: 1em 0; }
+{% endcss %}
+
+{% callout "info" %}
+<p><strong>As of <time dateime="2026-11-28">Nov 28th 2026</time>, this list is no longer being updated.</strong> Please use <a href="https://brisray.com/web/webring-list.htm">Ray's Webring List</a> and <a href="https://brisray.com/web/indiedirs.htm">Ray's Indie Web Directories</a> if you are looking for an up-to-date, comprehensive list of webrings/directories.</p>
+{% endcallout %}
+
+<p>This page currently lists <strong>{{ webrings.length }}</strong> different directories!</p>
+
+<details>
+    <summary>Clarification and Disclaimers</summary>
+    <ul>
+        <li>
+            All of the directories listed here focus on small, personal, and/or independent sites/blogs. No corporate sites, no site builders (squarespace, carrd, etc), and no social media accounts.
+        </li>
+        <li>
+            I've excluded directories that are centered around bigotry, illegal content, blatant misinformation, etc. I've also decided not to link to directories focused on explicit content since my site is SFW. If any of the sites mentioned fall under that and it just went over my head, please let me know so I can remove them.
+        </li>
+        <li>
+            That being said, <strong>I do not like or agree with every directory linked here</strong>. This page is supposed to be a <em>comprehensive</em> list, not a list of my favorites.
+        </li>
+        <li>
+            Keep in mind that some of these directories are more actively maintained than others. Maintaining a directory may include stuff like accepting new members, removing dead/broken sites, fixing technical problems, and enforcing any rules they have set up.
+        </li>
+        <li>
+            Directories marked as "general" are directories without any specific theme. They are/were open to any and all personal websites.
+        </li>
+    </ul>
+</details>
+
+{% for status, webrings in webrings | groupby("status") %}
+{%- if status == "active" %}
+<h2 id="active">Active Directories</h2>
+<p>Webrings/directories/etc that are <em>currently</em> accepting new members and are being actively maintained by their ringmasters.</p>
+{%- endif %}
+{%- if status == "inactive" %}
+<h2 id="inactive">Inactive Directories</h2>
+<p>Webrings/directories/etc that are no longer accepting new members and receive no/limited maintenance, or webrings/directories/etc haven't been updated in a long time and are seemingly abandoned. However, the member lists are still up and those sites may still be active.</p>
+{%- endif %}
+{%- if status == "hiatus" %}
+<h2 id="hiatus">Directories on Hiatus</h2>
+<p>Webrings/directories/etc that are reportedly on hiatus, but not abandoned. These directories are still being actively maintained, have been updated recently, or have a set end date for their hiatus.</p>
+{%- endif %}
+{%- if status == "unknown" %}
+<h2 id="unknown">Directories of Unknown Status</h2>
+<p>Webrings/directories/etc where it's not clear if they're still active or not.</p>
+{%- endif %}
+<table class="zebra-odd">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Theme</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in webrings | sort(false, false, 'title') %}
+        <tr>
+            <td><a href="{{ item.link }}">{{ item.title | safe }}</a></td>
+            <td>{{ item.theme | safe }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endfor %}
+
+<h2 id="changelog">Changelog</h2>
+
+{% css %}
+    .changelog li {padding-bottom: 1rem; border-bottom: var(--text) solid 1px;}
+    .changelog > li { list-style-type: disc; }
+    .changelog li + li { padding-top: 1rem; }
+    .changelog li ul li { padding: unset; border-bottom: none; }
+    .changelog li:last-of-type {border-bottom: none; padding-bottom: 0;}
+    .changelog {padding-left: 0 /*1em*/;}
+    .changelog time {/*color: var(--accent-primary);*/ font-weight: bold;}
+    .tabwrap section {display:block;}
+    .tabwrap section:has(~ section:target), .tabwrap section:target ~ section {display:none;}
+    .changelog li:target {
+      background-color: var(--bg-secondary);
+      outline: 0.1em dashed var(--color-translucent);
+      outline-offset: 0.2em;
+      border-radius: 5px;
+    }
+    .changelog li {list-style-position: inside;}
+    .changelog li { border-color: var(--color-translucent); }
+{% endcss %}
+
+<ol class="changelog">
+    <li id="2026-03-29"><time datetime="2026-03-29">Mar 29, 2026</time>
+        <ul>
+            <li>Changed the status of the <a href="https://pinkvampyr.leprd.space/accessiblenet/">Accessible Net Directory</a> from “active” to “inactive”.</li>
+            <li>Changed the status of <a href="https://juuyondaime.net/webring/">Autists Online</a> from “active” to “hiatus”.</li>
+            <li>Added a whole bunch of webrings to the list! The following have all been added:
+                <ul>
+                    <li><a href="https://purplehello98.neocities.org/kpopring/">K-Pop Webring</a></li>
+                    <li><a href="https://strawberrynose.neocities.org/webring/TRRing">TRRing</a></li>
+                    <li><a href="https://tapeykatt.neocities.org/furnix/">Furnix Webring</a></li>
+                    <li><a href="https://roselilyqueen.nekoweb.org/pages/therianthropy">Therian Webring</a></li>
+                    <li><a href="https://liminalring.neocities.org/">LiminalRing</a></li>
+                    <li><a href="https://void.shroom.ink/">Void.Shrooms</a></li>
+                    <li><a href="https://evanescencering.nekoweb.org/">EvRing</a></li>
+                    <li><a href="https://huroncelestial.neocities.org/littleplanet">Little Planet Webring</a></li>
+                    <li><a href="https://www.milkyway.moe/onlinewire/">OnlineWire</a></li>
+                    <li><a href="https://kerchunkleknoughts.github.io/mainblog/rimring">Rim Ring</a></li>
+                    <li><a href="https://xpace.nekoweb.org/webringpage.html">Indie Webring</a></li>
+                    <li><a href="https://wasteland.wtf/">Wild Wastelander webring</a></li>
+                    <li><a href="https://dove.town/house/house-md">House MD Webring</a></li>
+                    <li><a href="https://hudsonsring.surge.sh/">Hudson's Ring</a></li>
+                    <li><a href="https://p-u-n-k.nekoweb.org/">P * U * N * K</a></li>
+                    <li><a href="https://dumbiee.neocities.org/webring/art/">NEONET Arts Collective</a></li>
+                    <li><a href="https://roring.neocities.org/">RORing Virtual Playworld</a></li>
+                    <li><a href="https://prophetesque.gay/hellisreal">HELL IS REAL</a></li>
+                    <li><a href="https://mechagic.pages.gay/extras/gitgudring/">Git Gud Ring</a></li>
+                    <li><a href="https://thepersonever.net/webring/flash/">Flashfans Webring</a></li>
+                    <li><a href="https://fgc-webring.nekoweb.org/">FGC Webring</a></li>
+                    <li><a href="https://dumb.trestrestr.es/">DUMB Webring</a></li>
+                    <li><a href="https://2danimatorwebring.neocities.org/">2D Animator Webring</a></li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+    <li id="2026-03-06"><time datetime="2026-03-06">Mar 06, 2026</time>
+        <ul>
+        <li>Added the <a href="https://pfwebring.neocities.org/">Pillowfort Webring</a> and <a href="https://qtbeans.neocities.org/artistsonline">Artists Online</a>.</li>
+        </ul>
+    </li>
+    <li id="2026-02-28"><time datetime="2026-02-28">Feb 28, 2026</time>
+        <ul>
+            <li>Added the <a href="https://petrapixel.neocities.org/webring">Code Collective</a> and the <a href="https://zatzhing.me/webring">Enclave Webring</a>.</li>
+        </ul>
+    </li>
+    <li id="2026-02-02"><time datetime="2026-02-02">Feb 02, 2026</time>
+        <ul>
+            <li>Added the <a href="https://crygorcrisis.neocities.org/retro/onionring/">WarioRing</a>, <a href="https://webring.ghostk.id/online/">Online Webring</a>, <a href="https://webring.fun/">Webring.Fun</a>, and <a href="https://gdt.fireye.coffee/">Game Devs Together</a>.</li>
+        </ul>
+    </li>
+    <li><time datetime="2026-01-29">Jan 29, 2026</time>
+        <ul>
+            <li>Added the <a href="https://wafring.jbc.lol/">Wafring</a> and <a href="https://static.quest/">Static.Quest</a>.</li>
+        </ul>
+    </li>
+    <li><time datetime="2026-01-23">Jan 23, 2026</time>
+        <ul>
+            <li>Added the <a href="https://sakk.ie/off-platform/">Off-Platform Webring</a>, <a href="https://github.com/whitep4nth3r/the-claw-webring">Claw Webring</a>, <a href="https://homebrew.cresentri.com/">Homebrew Webring</a>, <a href="https://www.gabriel-export.earth/html-energy-webring/">HTML Energy Webring</a>, and <a href="https://webring.htmlhobbyist.com/">HTML Hobbyist Webring</a> to the list.</li>
+            <li>Removed a bunch of webrings for having dead links/404 errors.</li>
+        </ul>
+    </li>
+    <li><time datetime="2025-11-30">Nov 30, 2025</time>
+        <ul>
+            <li>Added the <a href="https://polyring.club/">Polyring</a> and <a href="https://ourfavoritevoid.club/">Our Favorite Void</a>.</li>
+        </ul>
+    </li>
+    <li><time datetime="2025-11-23">Nov 23, 2025</time>
+        <ul>
+            <li>Added the <a href="https://arackniss.neocities.org/webring">Hazbin Webring</a>, <a href="https://juneish.neocities.org/ring/beepbox/">Beepbox Webring</a>, <a href="https://controlcoreangel.neocities.org/webrings/carebears/cb">Care Bears Webring</a>, <a href="https://controlcoreangel.neocities.org/webrings/deepseametro/metro">Deepsea Metro</a>, <a href="https://sitesforpalestine.neocities.org/">Sites for a Free Palestine</a>, <a href="https://pixelbill.neocities.org/WebInTheRound/">Web in the Round</a>, and <a href="https://sidecar.neocities.org/">bulltown.sidecar</a>.</li>
+        </ul>
+    </li>
+    <li><time datetime="2025-11-20">Nov 20, 2025</time>
+        <ul>
+            <li>Added the <a href="https://aberwebr.ing/">aberWebRing</a>, <a href="https://webring.hackclub.com/index.html">Hack Club Webring</a>, and <a href="https://ctp-webr.ing/">Catppuccin Webring</a> to the list.</li>
+            <li>Changed the statuses of the <a href="https://goooby.neocities.org/webring_index">Transmasculine Webring</a>, <a href="https://silly-beanz.neocities.org/personaring/home">PersonaRing</a>, and <a href="https://fabstarotcorner.neocities.org/webring/">GFDKWTFAW Webring</a> from "hiatus" to "active"."</li>
+        </ul>
+    </li>
+</ol>

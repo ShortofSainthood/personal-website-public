@@ -1,0 +1,13 @@
+<article id="{{ post.data.title | slugify }}" class="postpreview clearfix">
+    {% include "partials/post-header.html" %}
+    {% if post.data.readmore %}
+    <p>{% excerpt post %}</p>
+    <p>
+        <a class="btn" href="{{post.url}}">
+            Keep Reading<span class="visually-hidden"> "{{ post.data.title }}"</span>
+        </a>
+    </p>
+    {% else %}
+    {{ post.content | safe }}
+    {% endif %}
+</article>

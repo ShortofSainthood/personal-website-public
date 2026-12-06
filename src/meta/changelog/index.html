@@ -1,0 +1,47 @@
+---
+layout: base.njk
+eleventyNavigation:
+  key: Changelog
+  parent: Website Meta
+eleventyComputed:
+  title: "{{ year }} Changelog"
+---
+{% css %}
+    .changelog li {padding-bottom: 1rem; border-bottom: var(--text) solid 1px;}
+    .changelog > li { list-style-type: disc; }
+    .changelog li+li {padding-top: 1rem;}
+    .changelog li ul li {padding: unset; border-bottom: none;}
+    .changelog li:last-of-type {border-bottom: none; padding-bottom: 0;}
+    .changelog {padding-left: 0 /*1em*/;}
+    .changelog time {/*color: var(--accent-primary);*/ font-weight: bold;}
+    .tabwrap section {display:block;}
+    .tabwrap section:has(~ section:target), .tabwrap section:target ~ section {display:none;}
+    .changelog li:target {
+      background-color: var(--bg-secondary);
+      outline: 0.1em dashed var(--color-translucent);
+      outline-offset: 0.2em;
+      border-radius: 5px;
+    }
+    li {list-style-position: inside;}
+    .changelog li { border-color: var(--color-translucent); }
+{% endcss %}
+
+<p style="text-align:center; font-weight: bold;">Jump To:</p>
+<p class="speciallink" style="margin: 0.75em;">
+{% for year, changes in changelog.changes | computeYears | groupby("year") | dictsort | reverse %}
+    <a class="btn" href="#{{ year }}">{{ year }}</a>
+{% endfor %}
+</p>
+<!-- do something so it's inline when css is disabled -->
+
+{%- for year, changes in collections.changelog | computeYears | groupby("year") | dictsort | reverse -%}
+<h2 id="{{ year }}">{{ year }}</h2>
+<ol class="changelog">
+{%- for change in changes | sort() | reverse -%}
+  <li id="{{ change.data.date | isoDate }}">
+    <time datetime="{{ change.data.date | isoDate }}">{{ change.data.date | readableDate }}</time>
+    {{ change.content | safe }}
+  </li>
+{%- endfor -%}
+</ol>
+{%- endfor -%}

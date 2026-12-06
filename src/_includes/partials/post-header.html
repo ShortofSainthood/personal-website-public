@@ -1,0 +1,49 @@
+{% css %}
+.postmetadata svg { vertical-align: -2px; }
+.postmetadata .half + .half { text-align: right; }
+.post-dates { flex: 0 1 auto; }
+.post-tags { flex: 1 1 calc(60% - var(--flex-gap)) }
+
+div.postmetadata {
+    font-size: 95%;
+}
+@media screen and (min-width: 1025px) {
+    div.postmetadata {
+        gap: calc(var(--flex-gap) * 2.5);
+    }
+}
+
+div.postmetadata > div {
+    line-height: 1.3;
+}
+
+article header :is(h1, h2, h3, h4) {
+    margin-bottom: 0.75rem;
+}
+
+article header { margin-bottom: 1em; }
+
+{% endcss %}
+
+<header>
+    {% if layout == "blog-post.njk" %}<h1>{{ title }}</h1>{% elseif page.url == "/" %}<h3><a href="{{post.url}}">{{ post.data.title }}</a></h3>{% else %}<h2><a href="{{post.url}}">{{ post.data.title }}</a></h2>{% endif %}
+    <div class="postmetadata flexcontainer">
+        <div class="third post-dates">
+            {% lucide "calendar", { "size": "16", "stroke-width": "2" } %} Posted {% if layout != "blog-post.njk" %}<time datetime="{{ post.data.date | isoDate }}">{{ post.data.date | readableDate }}{% else %}<time datetime="{{ date | isoDate }}">{{ date | readableDate }}</time>{% endif %}
+            {% if (lastUpdated or post.data.lastUpdated) and page.url != "/" %}<br>{% lucide "square-pen", { "size": "16", "stroke-width": "2" } %} Updated {% if layout != "blog-post.njk" %}<time datetime="{{ post.data.lastUpdated | isoDate }}">{{ post.data.lastUpdated | readableDate }}</time>{% else %}<time datetime="{{ lastUpdated | isoDate }}">{{ lastUpdated | readableDate }}</time>{% endif %}{% endif %}
+        </div>
+        {% if page.url != "/" %}
+        <div class="twothird post-tags">
+            {% if categories or post.data.categories %}
+            {% lucide "tags", { "size": "16", "stroke-width": "2" } %} Tagged:
+            <span class="blogtags post-tags">
+                {% set comma = joiner() %}
+                {%- for category in categories or post.data.categories -%}
+                {{ comma() }} <a href="/blog/tagged/{{ category | slugify}}/">#{{ category }}</a>
+                {%- endfor -%}
+            </span>
+            {% endif %}
+        </div>
+        {% endif %}
+    </div>
+</header>

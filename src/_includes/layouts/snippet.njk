@@ -1,0 +1,16 @@
+---
+layout: base.njk
+TOC: true
+TOCsidebar: true
+---
+
+{% css %}
+main li { margin: calc(var(--content-padding) / 2) 0; }
+{% endcss %}
+
+{# {{ date | readableDate }} {{ lastUpdated | readableDate }} #}
+
+{{ content | safe }}
+{% set previousThing = collections.snippets | getPreviousCollectionItem(page) %}
+{% set nextThing = collections.snippets | getNextCollectionItem(page) %}
+{% include "partials/nextprev.html" %}
