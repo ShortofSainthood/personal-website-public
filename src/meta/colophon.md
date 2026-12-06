@@ -13,6 +13,7 @@ eleventyNavigation:
 
 - Coded with [Visual Studio Code](https://code.visualstudio.com/).
 - Built with [Eleventy/11ty](https://www.11ty.dev/).
+- Deployed using [Michael W. Delaney's eleventy-github-deployment](https://github.com/MWDelaney/eleventy-github-deployment)
 - I do most of my writing in [Obsidian](https://obsidian.md/).
 - Previously hosted on [Web Host Most](https://www.webhostmost.com/) and currently hosted on [Leprd](https://leprd.space/).
 - Domain registered with [Porkbun](https://porkbun.com/).
