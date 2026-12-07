@@ -66,16 +66,6 @@ article + article {
 }</style>
     <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
     <script>
-      function changeStyle(style) {
-          if (style == null)
-              style = localStorage.getItem("style");
-              if (style == (null || "automatic" || "light" || "dark") ) 
-                  style = "catppuccin";
-          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
-          localStorage.setItem("style", style);
-      }
-      changeStyle();
-
       function changeScheme(scheme) {
             if (scheme == null)
                 scheme = localStorage.getItem("scheme");
@@ -148,6 +138,43 @@ article + article {
           
         
           
+
+  <article id="sainthood-xyz-gets-an-overhaul" class="postpreview clearfix">
+    
+
+<header>
+    <h2><a href="/blog/2026-12-06-site-overhaul/">Sainthood.xyz Gets an Overhaul!</a></h2>
+    <div class="postmetadata flexcontainer">
+        <div class="third post-dates">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg> Posted <time datetime="2026-12-06">Dec 06, 2026
+            
+        </time></div>
+        
+        <div class="twothird post-tags">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg> Tagged:
+            <span class="blogtags post-tags">
+                 <a href="/blog/tagged/site-updates/">#site updates</a></span>
+            
+        </div>
+        
+    </div>
+</header>
+    
+    <p>After several months (almost a year, jeez!), the website overhaul I’ve been working on behind the scenes is finally ready for public release!</p>
+<p>It’s far from perfect, still needs some tweaks, but I think it’s a major improvement from how it was before. I’ve also gotten really tired of staring at code for hours a day and missed actually blogging and whatnot. I need to stop being such a perfectionist, but that’s a rant for another day.</p>
+<p>Anyway, here’re the highlights:</p>
+<ul>
+<li>Rebuilt <a href="https://github.com/ShortofSainthood/personal-website-public">the repository</a> from scratch! Cleaned out/organized all my plugins and configurations.</li>
+<li>Created a new, easier to read layout.</li>
+<li>Created separate <a href="/feeds/">RSS feeds</a> for different types of content and added <a href="https://github.com/genmon/aboutfeeds/blob/main/tools/pretty-feed-v3.xsl">Pretty Feed</a>.</li>
+<li>New URL structure for pages. Pages like <code>sainthood.xyz/example.html</code> will now be at <code>sainthood.xyz/example/</code>.</li>
+<li>Changed how the changelog works so it’s easier to make updates.</li>
+<li>Added a <a href="/meta/colophon/">colophon</a> page.</li>
+</ul>
+
+    
+</article>
 
   <article id="i-m-almost-glad-i-sprained-my-ankle" class="postpreview clearfix">
     
@@ -439,38 +466,6 @@ article + article {
     
 </article>
 
-  <article id="february-2026-recap" class="postpreview clearfix">
-    
-
-<header>
-    <h2><a href="/blog/2026-02-28-febuary-recap/">February 2026 Recap</a></h2>
-    <div class="postmetadata flexcontainer">
-        <div class="third post-dates">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg> Posted <time datetime="2026-02-28">Feb 28, 2026
-            
-        </time></div>
-        
-        <div class="twothird post-tags">
-            
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg> Tagged:
-            <span class="blogtags post-tags">
-                 <a href="/blog/tagged/monthly-recap/">#monthly recap</a>, <a href="/blog/tagged/personal/">#personal</a>, <a href="/blog/tagged/health/">#health</a>, <a href="/blog/tagged/mental-health/">#mental health</a>, <a href="/blog/tagged/disability/">#disability</a>, <a href="/blog/tagged/site-meta/">#site meta</a>, <a href="/blog/tagged/web-development/">#web development</a>, <a href="/blog/tagged/going-places/">#going places</a>, <a href="/blog/tagged/plushies/">#plushies</a>, <a href="/blog/tagged/itemlabel/">#itemLabel</a>, <a href="/blog/tagged/plants/">#plants</a>, <a href="/blog/tagged/art/">#art</a>, <a href="/blog/tagged/gaming/">#gaming</a>, <a href="/blog/tagged/tomodachi-life/">#Tomodachi Life</a></span>
-            
-        </div>
-        
-    </div>
-</header>
-    
-    <p></p><p>I’ll be honest, February wasn’t nearly as productive as I would have liked it to be. My mind was mostly focused on just “making it through the day/week/month”. I had a whole list of things I was supposed to get done in my bullet journal (which I was too burnt out to use for most of the month) and I think I only crossed out two or three.</p>
-<p></p>
-    <p>
-        <a class="btn" href="/blog/2026-02-28-febuary-recap/">
-            Keep Reading<span class="visually-hidden"> "February 2026 Recap"</span>
-        </a>
-    </p>
-    
-</article>
-
 
 <nav class="pagination alt" aria-labelledby="pagination">
   <h2 id="pagination" class="visually-hidden">Pagination</h2>
@@ -493,11 +488,11 @@ article + article {
     <aside aria-labelledby="recent-posts">
         <h2 id="recent-posts"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg>Latest Posts</h2>
         <ol><li>
+                <a href="/blog/2026-12-06-site-overhaul/">Sainthood.xyz Gets an Overhaul!</a>
+            </li><li>
                 <a href="/blog/2026-11-08-sprained-ankle/">I&#39;m Almost Glad I Sprained my Ankle</a>
             </li><li>
                 <a href="/blog/2026-09-14-little-victories/">Some Recent Little Victories</a>
-            </li><li>
-                <a href="/blog/2026-08-24-ICE-resource/">Another Anti-ICE Resource</a>
             </li></ol>
         <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>Recently Edited Posts</h3>
         <ol><li>
@@ -509,7 +504,7 @@ article + article {
     </aside>
     <aside aria-labelledby="popular-tags">
         <h2 id="popular-tags"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Popular Tags</h2>
-        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/site-updates/">site updates (3)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
+        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/site-updates/">site updates (4)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
         <p><a class="btn" href="/blog/tags/">All Tags</a></p>
     </aside>
 </div>

@@ -65,16 +65,6 @@ article + article {
 }</style>
     <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
     <script>
-      function changeStyle(style) {
-          if (style == null)
-              style = localStorage.getItem("style");
-              if (style == (null || "automatic" || "light" || "dark") ) 
-                  style = "catppuccin";
-          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
-          localStorage.setItem("style", style);
-      }
-      changeStyle();
-
       function changeScheme(scheme) {
             if (scheme == null)
                 scheme = localStorage.getItem("scheme");
@@ -192,11 +182,11 @@ article + article {
     <aside aria-labelledby="recent-posts">
         <h2 id="recent-posts"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg>Latest Posts</h2>
         <ol><li>
+                <a href="/blog/2026-12-06-site-overhaul/">Sainthood.xyz Gets an Overhaul!</a>
+            </li><li>
                 <a href="/blog/2026-11-08-sprained-ankle/">I&#39;m Almost Glad I Sprained my Ankle</a>
             </li><li>
                 <a href="/blog/2026-09-14-little-victories/">Some Recent Little Victories</a>
-            </li><li>
-                <a href="/blog/2026-08-24-ICE-resource/">Another Anti-ICE Resource</a>
             </li></ol>
         <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>Recently Edited Posts</h3>
         <ol><li>
@@ -208,7 +198,7 @@ article + article {
     </aside>
     <aside aria-labelledby="popular-tags">
         <h2 id="popular-tags"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Popular Tags</h2>
-        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/site-updates/">site updates (3)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
+        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/site-updates/">site updates (4)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
         <p><a class="btn" href="/blog/tags/">All Tags</a></p>
     </aside>
 </div>

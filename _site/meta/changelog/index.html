@@ -46,16 +46,6 @@
     .changelog li { border-color: var(--color-translucent); }</style>
     <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
     <script>
-      function changeStyle(style) {
-          if (style == null)
-              style = localStorage.getItem("style");
-              if (style == (null || "automatic" || "light" || "dark") ) 
-                  style = "catppuccin";
-          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
-          localStorage.setItem("style", style);
-      }
-      changeStyle();
-
       function changeScheme(scheme) {
             if (scheme == null)
                 scheme = localStorage.getItem("scheme");
@@ -141,7 +131,13 @@
 
 </p>
 <!-- do something so it's inline when css is disabled --><h2 id="2026">2026</h2>
-<ol class="changelog"><li id="2026-11-28">
+<ol class="changelog"><li id="2026-12-06">
+    <time datetime="2026-12-06">Dec 06, 2026</time>
+    <ul>
+<li>Completely revamped the site! You can read about the details in <a href="/blog/2026-12-06-site-overhaul/">my latest blog post</a>!</li>
+</ul>
+
+  </li><li id="2026-11-28">
     <time datetime="2026-11-28">Nov 28, 2026</time>
     <ul>
 <li>Launched a <a href="http://fan.sainthood.xyz/magdalenabay/">fanlisting for Magdalena Bay</a>!</li>

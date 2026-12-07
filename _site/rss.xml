@@ -7,6 +7,34 @@
     <atom:link href="https://sainthood.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <description>Your guess is as good as mine.</description>
     <language>en</language><item>
+      <title>Sainthood.xyz Gets an Overhaul!</title>
+      <link>https://sainthood.xyz/blog/2026-12-06-site-overhaul/</link>
+      <description>&lt;p&gt;After several months (almost a year, jeez!), the website overhaul I’ve been working on behind the scenes is finally ready for public release!&lt;/p&gt;
+&lt;p&gt;It’s far from perfect, still needs some tweaks, but I think it’s a major improvement from how it was before. I’ve also gotten really tired of staring at code for hours a day and missed actually blogging and whatnot. I need to stop being such a perfectionist, but that’s a rant for another day.&lt;/p&gt;
+&lt;p&gt;Anyway, here’re the highlights:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Rebuilt &lt;a href=&quot;https://github.com/ShortofSainthood/personal-website-public&quot;&gt;the repository&lt;/a&gt; from scratch! Cleaned out/organized all my plugins and configurations.&lt;/li&gt;
+&lt;li&gt;Created a new, easier to read layout.&lt;/li&gt;
+&lt;li&gt;Created separate &lt;a href=&quot;https://sainthood.xyz/feeds/&quot;&gt;RSS feeds&lt;/a&gt; for different types of content and added &lt;a href=&quot;https://github.com/genmon/aboutfeeds/blob/main/tools/pretty-feed-v3.xsl&quot;&gt;Pretty Feed&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;New URL structure for pages. Pages like &lt;code&gt;sainthood.xyz/example.html&lt;/code&gt; will now be at &lt;code&gt;sainthood.xyz/example/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Changed how the changelog works so it’s easier to make updates.&lt;/li&gt;
+&lt;li&gt;Added a &lt;a href=&quot;https://sainthood.xyz/meta/colophon/&quot;&gt;colophon&lt;/a&gt; page.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 -0600</pubDate>
+      <dc:creator>Saint</dc:creator>
+      <guid>https://sainthood.xyz/blog/2026-12-06-site-overhaul/</guid>
+    </item><item>
+      <title>Changelog: Dec 06, 2026</title>
+      <link>https://sainthood.xyz/meta/changelog/#2026-12-06</link>
+      <description>&lt;ul&gt;
+&lt;li&gt;Completely revamped the site! You can read about the details in &lt;a href=&quot;/blog/posts/2026-12-06-site-overhaul.md&quot;&gt;my latest blog post&lt;/a&gt;!&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 -0600</pubDate>
+      <dc:creator>Saint</dc:creator>
+      <guid>https://sainthood.xyz/meta/changelog/#2026-12-06</guid>
+    </item><item>
       <title>Changelog: Nov 28, 2026</title>
       <link>https://sainthood.xyz/meta/changelog/#2026-11-28</link>
       <description>&lt;ul&gt;
