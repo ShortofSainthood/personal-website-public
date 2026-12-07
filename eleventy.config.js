@@ -5,7 +5,7 @@ import eleventyNavigationPlugin from "@11ty/eleventy-navigation"
 import { InputPathToUrlTransformPlugin } from "@11ty/eleventy";
 //import { HtmlBasePlugin } from "@11ty/eleventy"; // ?????
 import pluginTOC from "eleventy-plugin-nesting-toc"
-import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+// import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import blogTools from "eleventy-plugin-blog-tools"
 import embedEverything from "eleventy-plugin-embed-everything"
 import eleventyLucideicons from "@grimlink/eleventy-plugin-lucide-icons"
@@ -43,7 +43,7 @@ export default function(eleventyConfig) {
 		headingText: '',      // Optional text to show in heading above the wrapper element
 		headingTag: 'h2'      // Heading tag when showing heading above the wrapper element
 	});
-	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+	/*eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
 		// Output formats for each image.
 		formats: ["avif", "webp", "auto"],
 	 	widths: ["auto"],
@@ -58,7 +58,7 @@ export default function(eleventyConfig) {
 		sharpOptions: {
 			animated: true,
 		},
-	});
+	});*/
 	eleventyConfig.addPlugin(blogTools);
 	eleventyConfig.addPlugin(embedEverything, {
 		add: ['bluesky', 'soundcloud']

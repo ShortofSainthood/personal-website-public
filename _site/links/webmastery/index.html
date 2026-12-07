@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>Webmastery Links | sainthood.xyz</title>
+    <meta name="og:title" content="Webmastery Links | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    
+    
+    <!-- META TAGS: DATES -->
+    
+    <meta name="revised" content="Invalid DateTime">
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>li.fave { list-style-type: "⭐ ";}
+
+h3, h3 + p, h3 + ul, h3 + p + ul, h3 + p + ul + p {
+    margin-left: 1.5rem
+}</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == (null || "automatic" || "light" || "dark") ) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/links/">Link Directory</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/links/webmastery/">Webmastery Links</a>-->
+            <span aria-current="page">Webmastery Links</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <div id="sidebarLeft">
+        <nav aria-labelledby="toc">
+          <details open="true">
+            <summary id="toc">Table of Contents</summary>
+            <div class="toc">
+                <ol>
+                    
+                    <li><a href="#general">General Resources</a>
+            		</li>
+
+                    <li><a href="#css">CSS</a>
+            		</li>
+
+                    <li><a href="#js">Javascript</a>
+            		</li>
+
+                    <li><a href="#fonts">Fonts</a>
+            		</li>
+
+                    <li><a href="#frameworks">Frameworks</a>
+            
+                <ol>
+                    
+                    <li><a href="#blogging">Blogging Engines</a>
+            		</li>
+
+                    <li><a href="#galleries">Image Galleries</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#a11y">Accessibility</a>
+            
+                <ol>
+                    
+                    <li><a href="#evaluationtools">Evaluation Tools</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#layouts">Layouts & Templates</a>
+            
+                <ol>
+                    
+                    <li><a href="#cssframeworks">CSS Frameworks</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#snippets">Snippets</a>
+            		</li>
+
+                    <li><a href="#directories">Web Directories</a>
+            
+                <ol>
+                    
+                    <li><a href="#fanlistings">Fanlistings</a>
+            		</li>
+
+                    <li><a href="#cliques">Cliques</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#graphics">Web Graphics</a>
+            
+                <ol>
+                    
+                    <li><a href="#88x31">88x31 Buttons</a>
+            		</li>
+
+                    <li><a href="#blinkies">Blinkies</a>
+            		</li>
+
+                    <li><a href="#smilies">Smilies</a>
+            		</li>
+
+                    <li><a href="#miscgraphics">Misc Graphics</a>
+            		</li>
+                </ol>
+            		</li>
+                </ol>
+            </div>
+          </details>
+        </nav>
+      </div>
+      
+      <main id="content">
+        
+          
+          
+          <h1>Webmastery Links</h1>
+          
+          
+          
+        
+          <h2 id="general">General Resources</h2>
+<ul>
+<li><a href="https://github.com/sindresorhus/awesome">Awesome Lists</a> - Tech resource directory. Here are some awesome lists that are specifically relevant to basic web development:
+<ul>
+<li><a href="https://github.com/diegocard/awesome-html5">Awesome HTML</a></li>
+<li><a href="https://github.com/awesome-css-group/awesome-css">Awesome CSS</a></li>
+<li><a href="https://github.com/sorrycc/awesome-javascript">Awesome JavaScript</a></li>
+<li><a href="https://github.com/ziadoz/awesome-php">Awesome PHP</a></li>
+<li><a href="https://awesome-selfhosted.net/">Awesome Selfhosted</a></li>
+</ul>
+</li>
+<li><a href="https://kalechips.net/stuff/hosting">Comparison of Different Web Hosts</a></li>
+<li><a href="https://htmlcheatsheet.com/">HTML Cheat Sheet</a></li>
+<li><a href="https://htmlforpeople.com/">HTML for People</a> - A more practical, people-oriented guide to HTML.</li>
+<li class="fave"><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a> - Comprehensive, in-depth documentation for all things web development! (HTML, CSS, Javascript, HTTP, common web APIs).</li>
+<li class="fave"><a href="https://www.w3schools.com/">W3Schools</a> - <em>The</em> absolute best place to learn web development for beginners <em>and</em> its totally free! 100% recommend for anyone just getting started!</li>
+</ul>
+<h2 id="css">CSS</h2>
+<ul>
+<li><a href="https://www.magicpattern.design/tools/css-backgrounds">CSS Background Patterns</a></li>
+<li><a href="https://maxbittker.github.io/broider/">CSS Pixel Border Maker</a> - Also includes a bunch of pre-made borders you can use.</li>
+<li><a href="https://ianlunn.github.io/Hover/">Hover.css</a> - CSS hover/focus effects.</li>
+<li><a href="https://bitsofco.de/styling-broken-images/">How to Style Broken Images in CSS</a></li>
+<li><a href="https://www.realtimecolors.com">Realtime Colors</a> - Preview color palettes for your website.</li>
+</ul>
+<h2 id="js">Javascript</h2>
+<ul>
+<li><a href="https://zebzhao.github.io/indent.js/">Indent.js</a> - Indents your JavaScript for you.</li>
+<li><a href="https://javascript.info/">The Modern JavaScript Tutorial</a></li>
+<li><a href="https://momentjs.com/">Moment.js</a> - JavaScript library for parsing and formatting dates/times.</li>
+<li><a href="https://vanillalist.top/">Vanilla JavaScript Repository</a> - Lightweight Javascript that doesn’t use JQuery or other external libraries.</li>
+</ul>
+<h2 id="fonts">Fonts</h2>
+<ul>
+<li><a href="https://www.beepbird.net/css-basics/2027-07-21-4.-fonts.html">CSS 101: Fonts</a> - A guide to styling and using custom fonts.</li>
+<li><a href="https://gwfh.mranftl.com/fonts">Google Webfont Helper</a> - Resources to help you self-host google fonts.</li>
+<li><a href="https://systemfontstack.com/">System Font Stack</a> - A guide to pre-installed system fonts.</li>
+</ul>
+<h2 id="frameworks">Frameworks</h2>
+<h3 id="blogging">Blogging Engines</h3>
+<ul>
+<li><a href="https://chyrplite.net/">Chyrp Lite</a></li>
+<li><a href="https://github.com/petabyt/tinyblog">TinyBlog</a></li>
+<li><a href="https://zonelets.net/">Zonelets</a>
+<ul>
+<li><a href="/code/projects/accessible-zonelets/">Accessible Zonelets</a></li>
+<li><a href="https://ryantrawick.itch.io/zoner">Zoner</a> - A static site generator for building Zonelets-style blogs.</li>
+<li><a href="https://adamledoux.net/zoneRSS/">ZoneRSS</a> - A Zonelets-compatible RSS feed and posting tool.</li>
+</ul>
+</li>
+</ul>
+<h3 id="galleries">Image Galleries</h3>
+<ul>
+<li class="fave"><a href="https://kalechips.net/projects/code/static-gallery/info">Kale’s Static Accessible Gallery Generator</a>
+<ul>
+<li><a href="/code/projects/accessible-eleventy-gallery/">Accessible Eleventy Gallery</a></li>
+</ul>
+</li>
+<li><a href="https://melonking.itch.io/melons-gallery-maker">Melons Gallery Maker</a></li>
+</ul>
+<h2 id="a11y">Accessibility</h2>
+<ul>
+<li><a href="https://www.a11yproject.com/checklist/">A11Y Project Checklist</a></li>
+<li><a href="https://github.com/ericwbailey/a11y-syntax-highlighting/tree/main">A11y Syntax Highlighting</a></li>
+<li><a href="https://www.toptal.com/designers/colorfilter">Colorblind Web Page Simulator</a></li>
+<li class="fave"><a href="https://medienbaecker.com/articles/focus-outlines">How to Style Focus Outlines</a></li>
+<li><a href="https://owly.fans/accessibility/">Owly’s Accessibility Tips</a></li>
+<li class="fave"><a href="https://randoma11y.com/">Randoma11y</a> - Randomly generates color combinations with high color contrast.</li>
+<li class="fave"><a href="https://webaim.org/">WebAIM</a> - My go-to source for web accessibility info. Here are some pages that I think are especially helpful:
+<ul>
+<li><a href="https://webaim.org/resources/contrastchecker/">Color Contrast Checker</a></li>
+<li><a href="https://webaim.org/techniques/css/invisiblecontent/">Creating Screen Reader-Only Content</a></li>
+<li><a href="https://webaim.org/resources/htmlcheatsheet/">HTML Semantics and Accessibility Cheat Sheet</a></li>
+<li><a href="https://webaim.org/techniques/skipnav/">Implementing “Skip Navigation” Links</a></li>
+</ul>
+</li>
+</ul>
+<h3 id="evaluationtools">Evaluation Tools</h3>
+<p>These tools scan your page and automatically detect possible accessibility issues. These aren’t foolproof, but can still be extremely helpful for finding problems you might not have ever noticed otherwise.</p>
+<ul>
+<li><a href="https://www.deque.com/axe/devtools/">Axe DevTools</a> - The wording on the official website would make you think you have to sign up or that it’s only a free trial, but the full free version is still available for browsers:
+<ul>
+<li><a href="https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?pli=1" aria-label="axe DevTools at the Google Web Store">For Chrome</a></li>
+<li><a href="https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/" aria-label="axe DevTools at Mozilla Add-ons">For Firefox</a></li>
+<li><a href="https://microsoftedge.microsoft.com/addons/detail/axe-devtools-web-access/kcenlimkmjjkdfcaleembgmldmnnlfkn" aria-label="axe DevTools at Edge Add-ons">For Edge</a></li>
+</ul>
+</li>
+<li><a href="https://www.ibm.com/able/toolkit/tools/#develop" class="fave">IBM accessibility checker</a></li>
+<li><a href="https://wave.webaim.org/">WAVE Web Accessibility Evaluation Tools</a></li>
+</ul>
+<p>See also: <a href="https://www.w3.org/WAI/test-evaluate/tools/list/">Web Accessibility Evaluation Tools List </a></p>
+<h2 id="layouts">Layouts &amp; Templates</h2>
+<ul>
+<li><a href="https://almostsweet.neocities.org/design">Almostsweet’s Layouts</a></li>
+<li><a href="https://eggramen.neocities.org/code/css_testpages">Eggramen’s CSS Test Pages</a></li>
+<li><a href="https://kalechips.net/projects/layouts/">Kalechip’s Layouts</a></li>
+<li><a href="http://lilaclynx.net/layouts.html">Lilaclynx’s Layouts</a></li>
+<li><a href="https://neothemes.neocities.org/">Neothemes</a></li>
+<li><a href="https://www.beepbird.net/freebies/site-templates/website-templates.html">Beepbird’s Templates</a></li>
+<li><a href="https://goblin-heart.net/sadgrl/webmastery/layouts/">Sadgrl’s Layouts</a></li>
+<li><a href="https://templaterr.neocities.org/">Templaterr</a></li>
+<li><a href="https://codesharing.neocities.org/directory/layouts">Tentacool’s Layouts</a></li>
+</ul>
+<!-- and of course, my layouts -->
+<h3 id="cssframeworks">CSS Frameworks</h3>
+<p>These aren’t full layouts. These are stylesheets that have very few or no classes, and can be applied to <em>any</em> HTML file right out of the box.</p>
+<ul>
+<li><a href="https://groundfloor.neocities.org/">Ground Floor</a></li>
+<li><a href="https://lissomware.github.io/css/">Lissom.CSS</a></li>
+<li><a href="https://edwardtufte.github.io/tufte-css/">Tufte.CSS</a></li>
+<li><a href="https://watercss.kognise.dev/">Water.CSS</a></li>
+</ul>
+<h2 id="snippets">Snippets</h2>
+<p>Bits and pieces of code that can be incorporated into larger projects.</p>
+<ul>
+<li><a href="https://codemyui.com/">Codemyui.com</a><!-- - HTML, CSS, JavaScript--></li>
+<li><a href="https://kalechips.net/projects/snippets">Kalechip’s Code Snippets</a><!-- - HTML, CSS, JavaScript, PHP--></li>
+<li><a href="https://phuoc.ng/">Phuoc.ng</a><!-- - HTML, CSS, JavaScript--></li>
+<li><a href="https://goblin-heart.net/sadgrl/learn/sections/snippets">Sadgrl’s Code Snippets</a><!-- - HTML, CSS, JavaScript--></li>
+<li><a href="https://web.archive.org/web/20231205090044/https://patchworkofshadows.neocities.org/eng/other/design/theme_bits">Shadow’s Theme Bits</a><!-- - HTML, CSS--></li>
+<li class="fave"><a href="https://www.w3.org/WAI/ARIA/apg/patterns/">W3 ARIA Design Patterns</a><!-- - HTML, CSS, JavaScript--></li>
+</ul>
+<h2 id="directories">Web Directories</h2>
+<p>Lists of websites that you can browse to find cool new sites, or join so that more people visit your site. This section also includes webrings, fanlistings, cliques, etc.</p>
+<ul>
+<li class="fave"><a href="https://brisray.com/web/webring-list.htm">Ray’s Webring List</a></li>
+<li class="fave"><a href="https://brisray.com/web/indiedirs.htm">Ray’s Indie Web Directories</a></li>
+<li><a href="https://webri.ng/">Webri.ng</a></li>
+<li><a href="https://neocities.org/browse?sort_by=followers&amp;tag=webring">Neocites sites tagged “webring”</a></li>
+<li><a href="/links/webmastery/directories">My (not so good) web directory/webring list</a></li>
+</ul>
+<h3 id="fanlistings">Fanlistings</h3>
+<ul>
+<li><a href="https://thefanlistings.org/">The Fanlistings Network</a></li>
+<li><a href="https://animefanlistings.com/">The Anime Fanlistings Network</a></li>
+<li><a href="https://themovielistings.org/">The Movielistings Network</a></li>
+<li><a href="https://alterlistings.wordpress.com/">Alter Listings Network</a></li>
+<li><a href="https://fansfansfans.net/">Fans Fans Fans</a></li>
+</ul>
+<h3 id="cliques">Cliques</h3>
+<ul>
+<li><a href="https://cliqued.wings.nu">Cliqued!</a></li>
+<li><a href="https://project.shadow-lord.com/">Project CLIQUE</a></li>
+<li><a href="https://ballonlea.net/trickyfox/">Tricky Fox Cliques</a></li>
+</ul>
+<h2 id="graphics">Web Graphics</h2>
+<div role="note" class="callout-frame warning">
+<div class="callout-icon"></div>
+<div class="callout-text"> <p><strong>Some of these sites contain fast/flashing GIFs.</strong> Please proceed with caution if you have photosensitivity.</p>
+ </div>
+</div>
+<h3 id="88x31">88x31 Buttons</h3>
+<p>The classic gray buttons that you’ll see on a lot of older sites.</p>
+<ul>
+<li><a href="https://88x31db.com/">88x31 Database</a></li>
+<li><a href="https://88by31.neocities.org/">88by31.neocities.org</a></li>
+<li><a href="https://cyber.dabamos.de/88x31/">The 88x31 GIF Collection</a></li>
+<li><a href="https://anlucas.neocities.org/88x31Buttons">Lucas’s button collection</a></li>
+<li><a href="https://hekate2.github.io/buttonmaker/">Hekate’s button maker</a></li>
+<li><a href="https://goblin-heart.net/sadgrl/projects/88x31-button-maker">Sadgrl’s button maker</a></li>
+</ul>
+<h3 id="blinkies">Blinkies</h3>
+<ul>
+<li><a href="https://blinkies.cafe/">blinkies.cafe</a> - A site that lets you make and share blinkies online!</li>
+<li><a href="https://blinkies.cafe/blog/2022-05-14-how-to-make-blinkies">How to make a blinkie in any image editor</a></li>
+<li><a href="https://www.tumblr.com/transbro/703092811459952640">How to add a crossfade effect to your blinkie</a></li>
+</ul>
+<h3 id="smilies">Smilies</h3>
+<ul>
+<li><a href="https://mazeguy.net/smilies.html">Mazeguy Smilies</a></li>
+<li><a href="https://yoursmiles.org/">YourSmileys.org</a></li>
+</ul>
+<h3 id="miscgraphics">Misc Graphics</h3>
+<ul>
+<li><a href="https://drive.google.com/drive/folders/1wWwTMS9LxWI1etYJGxDQIhjtuR895si3">22,000 Animated GIFs</a></li>
+<li><a href="https://idbuttons.neocities.org/">86x15 Buttons</a></li>
+<li><a href="https://www.sunnyneo.com/tutorial/blinkiepainttutorial.php">Animated Graphics Tutorial</a></li>
+<li><a href="http://diabellalovescats.com/">Diabella Loves Cats</a> - Animal graphics</li>
+<li><a href="https://www.glitter-graphics.com/">Glitter-Graphics.com</a></li>
+<li><a href="https://mooeena.site/honeycomb">Honeycomb Stamps</a></li>
+<li><a href="http://www.patswebgraphics.com/">Pats Web Graphics</a></li>
+<li><a href="https://www.yerich.net/userbox/">Userbox Generator</a></li>
+<li><a href="https://web.badges.world">Web Badges</a></li>
+</ul>
+
+          
+          
+            
+            <p>
+              <a class="btn" href="..">Back to Link Directory Index</a>
+            </p>
+            
+          
+      </main>
+      
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/feeds/"><span>RSS Feeds</span><img class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/assets/graphics/feed.png" alt=""></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>

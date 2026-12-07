@@ -34,7 +34,7 @@
       function changeStyle(style) {
           if (style == null)
               style = localStorage.getItem("style");
-              if (style == null) 
+              if (style == (null || "automatic" || "light" || "dark") ) 
                   style = "catppuccin";
           document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
           localStorage.setItem("style", style);

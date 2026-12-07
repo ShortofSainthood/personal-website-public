@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>My Deltarune Theories | sainthood.xyz</title>
+    <meta name="og:title" content="My Deltarune Theories | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    
+    
+    <!-- META TAGS: DATES -->
+    <meta name="search_date" content="2025-05-31">
+    
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>.status {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+.postmetadata svg { vertical-align: -2px; }
+.postmetadata .half + .half { text-align: right; }
+.post-dates { flex: 0 1 auto; }
+.post-tags { flex: 1 1 calc(60% - var(--flex-gap)) }
+
+div.postmetadata {
+    font-size: 95%;
+}
+@media screen and (min-width: 1025px) {
+    div.postmetadata {
+        gap: calc(var(--flex-gap) * 2.5);
+    }
+}
+
+div.postmetadata > div {
+    line-height: 1.3;
+}
+
+article header :is(h1, h2, h3, h4) {
+    margin-bottom: 0.75rem;
+}
+
+article header { margin-bottom: 1em; }
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */
+[aria-labelledby="recent-posts"] ol,
+[aria-labelledby="edited-posts"] ol {
+  list-style: disc;
+}
+
+[aria-labelledby="recent-posts"] ol li,
+[aria-labelledby="edited-posts"] ol li {
+    margin: 0.25em 0;
+}
+
+article + article {
+    border-top: 1px solid var(--color-translucent);
+}</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == (null || "automatic" || "light" || "dark") ) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/blog/">Blog</a>
+          </li>
+          
+          <li>
+            <a href="/blog/archive/">Post Archive</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/blog/2025-05-31-deltarune-theories/">My Deltarune Theories</a>-->
+            <span aria-current="page">My Deltarune Theories</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <main id="content">
+        
+          
+
+<article class="clearfix">
+    
+
+<header>
+    <h1>My Deltarune Theories</h1>
+    <div class="postmetadata flexcontainer">
+        <div class="third post-dates">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M8 2v3"></path><path d="M16 2v3"></path><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18"></path></svg> Posted <time datetime="2025-05-31">May 31, 2025</time>
+            
+        </div>
+        
+        <div class="twothird post-tags">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg> Tagged:
+            <span class="blogtags post-tags">
+                 <a href="/blog/tagged/gaming/">#gaming</a>, <a href="/blog/tagged/deltarune/">#Deltarune</a></span>
+            
+        </div>
+        
+    </div>
+</header>
+    
+    <div role="note" class="callout-frame warning">
+<div class="callout-icon"></div>
+<div class="callout-text"> <p>This post contains spoilers for Undertale and the first two chapters of Deltarune.</p>
+ </div>
+</div>
+<p>Chapters 3 and 4 of Deltarune are right around the corner! I’ve been working on a Deltarune shrine/fan site for a while now. I had a page dedicated to fan theories, both mine and others, that I thought were cool. Unfortunately, I don’t think I’ll be able to get the whole thing out before chapters 3 and 4 release on June 4th, so I figured I’d just share them on my blog instead.</p>
+<!-- excerpt -->
+<p>For the sake of brevity I’m going to try to focus on ones that I came up with. At least I <em>think</em> I’m the first one to come up with them. Maybe these are really obvious to other people, but whatever.</p>
+<h2 id="blood">What’s the Deal With Blood?</h2>
+<figure class="small right">
+    <img src="everybody_bleeds.png" alt="Everybody bleeds, right? Don't worry about it.">
+    <img src="does_it_hurt.png" alt="Does it hurt to be made of blood???">
+    <figcaption>
+        <p>Some mentions of blood in chapter 1 of Deltarune.</p>
+    </figcaption>
+</figure>
+<p>I guess this one is less of a theory and more of an observation. I know I’m not the first person to notice this, it’s pretty blatant, but it’s still interesting enough to talk about in my opinion.</p>
+<p>We’ve received conflicting information about wether or not monsters in the Deltarune universe bleed. In chapter 1, Susie says that <q>Everybody bleeds, right?</q> which would suggest that they do. However, <a href="https://www.reddit.com/r/Deltarune/comments/wlwad3/blood_mystery_susie_actually_made_no_mention_of/">the Japanese localization makes no mention of blood</a>, leading some fans to think she was just talking figuratively. Toby Fox works very closely on both versions, and has gone out of his way to preserve certain metaphors in both languages, so if he didn’t preserve this one, maybe its not meant to be taken literally.</p>
+<p>A little later in the chapter, Lancer also makes references to buckets full of blood, which suggest that blood isn’t a strange/foreign concept to the Darkners.</p>
+<p>During the segment in Hometown, things are made more muddy by a monster NPC who asks <q>Ooo, are you the human that lives at the top of the town? Wow, my mommy told me about you… <strong>Does it hurt to be made of blood???</strong></q></p>
+<p>So, being “made of blood” is something associated with humans, but is it exclusive to them?</p>
+<figure class="small right">
+    <img style="width: 74px;height: auto;image-rendering: pixelated;" src="susiebleeding.gif" alt="Susie using healing magic">
+    <figcaption>
+        <p>One of the unused sprites, showing Susie bleeding and then healing herself with magic. More unused sprites can be found on <a href="https://tcrf.net/Proto:Deltarune/Chapter_1_%26_2_Demo_(2021)/Unused_Graphics/Party_Members#Susie">The Cutting Room Floor</a>.</p>
+    </figcaption>
+</figure>
+<p>In chapter 2, there’s an unused sprite of Susie bleeding, but since these aren’t used in the final game I don’t know if I should be taking them at face value.</p>
+<p>In the developer intended way of playing the Snowgrave/weird route, we technically don’t see any characters besides Berdly die, they just get frozen. But there are exploits you can do to power up Noelle early and see her use Snowgrave on regular enemies. The defeat animation in this situation is eerily similar to <a href="https://youtu.be/WKT__Hkpkt4?si=VLAswKbEHD6rI5hL&amp;t=18">the death animation in Undertale</a>. Maybe the Darkners are the ones that turn to dust? I was going to say that maybe it’s just a placeholder animation at first, but if that was the case wouldn’t they just use the same non-lethal defeat animation that they use in the rest of the game? This feels very intentional to me.</p>
+<p>So, a lot of conflicting information, I’m not really sure what to make of it. I’m just curious to know how they’re going to thread this crazy needle in Chapter 3.</p>
+<h2 id="eyes">Eyes, Darkness, and Ignorance</h2>
+<figure class="small right">
+    <img src="eyepuzzle.png" alt="the Dark World eye puzzle.">
+    <figcaption>
+        <p><q>In this world, only eyes blinded by Darkness can see the way…</q></p>
+    </figcaption>
+</figure>
+<p>The games eye’s motif is pretty blatant. One of the first puzzles in the entire game is the eye puzzle, the first section of the closet dark world has eyes carved into the walls, and the creatures shown when Ralsei is describing the roaring are cyclopes with similar looking eyes on them. Some fans have even pointed out how certain characters covering their eyes, like Susie in chapter 1 and Kris, could possibly symbolize various things. Lightness and darkness are also very obvious themes of Deltarune. We have the Light World and the Dark Worlds, with their Lightner and Darkner inhabitants, respectively.</p>
+<p>Something I don’t think I’ve seen anyone talk about though is the possibly related motif of ignorance and how it connects to those other themes. I’m not really sure how to fully explain my thoughts. I guess they’re based more so on “vibes” than actual dialog from the game. Bare with me a little bit here.</p>
+<p>We have a lot of phrases in English that equate lightness with knowledge and darkness with lack of knowledge. When someone doesn’t share important information with you, you’re “left in the dark”. When people learn, they become “enlightened”. These figures of speech are often related to sight-based idioms, because people need light to see. For example, we say someone is “blinded by rage” when they’re so angry that they can’t think rationally</p>
+<figure class="center">
+<div class="flexcontainer">
+    <img class="half" src="ralseisroom1.png" alt="The nameplate reads Asriel's Room. Peek inside?">
+    <img class="half" src="ralseisroom2.png" alt="You opened the door with your eyes closed. You saw nothing.">
+</div>
+</figure>
+<p>There’s this one part of the game that I think about a lot, and I haven’t seen a <em>single</em> other person talk about it. In Chapter 2, the Queen makes different, personalized rooms for several characters, based off of their internet searches. All of the narration when interacting with these rooms is lighthearted, until Kris reaches Asriel’s room. The player can make Kris open the door, but Kris will just close their eyes.</p>
+<p>Trying to read up on Deltarune fan theories can be so annoying sometimes. “oooooh… is this a reference to Gaster? Is ICE-E the knight??? Is Kris evil???” <span class="caps">Shut up!!! I don’t care about any of that!!! What I really wanna know is why Kris opened the door with their eyes closed!!!</span></p>
+<p>Anyway, a similar thing also happens in the chapters Light World segment. Kris can go to the second floor of the library and pick up the book “How To Care For A Human”. If you make them read it, they’ll notice the pictures of “unfamiliar humans” and shut it closed.</p>
+<p>I guess a simpler interpretation of that second scene would be centered around Kris being uncomfortable with their humanity. That’s probably the intended reading, but a part of me wants to connect these two sections of the game to the idea of being willfully ignorant. Kris is shown information, possibly even <em>new</em> information, but they avoid it. They <em>want</em> to remain in the dark. Ignorance is bliss, after all.</p>
+<p>But I don’t know, maybe I’m just looking too deep into it.</p>
+<h2 id="asriel">Asriel Is Not the Same Asriel From Undertale</h2>
+<p>This is maybe a tin foil hat theory, but it’s something I genuinely think could happen and I haven’t seen anyone else bring it up yet so I will. I think it’s possible that Asriel in Deltarune is not the same character as Asriel in Undertale. Not just a different <em>version</em> of the character, like we’ve seen before with other characters that appear in both games, I mean a <em>totally different</em> character.</p>
+<p>Why do I think this? For one, the game seems to be hyping up his appearance <strong>a lot</strong>. More than any of the other returning characters. Imagine how crazy it would be if Toby subverted our exceptions and just made him a totally different guy.</p>
+<p>Secondly, remember <a href="https://nochocolate.tumblr.com/post/135286005625/undertale-spoilers-at-first-glance-the-two">how bad Asgore is at naming things</a>. I mean, Asriel is literally just a mash up of Asgore and Toriel. The name “Asriel” isn’t inherently connected to this one individual character if that makes sense. He wasn’t named after any specific traits he has, he was named that because he’s Asgore and Toriel’s son. Following that logic, Asgore and Toriel would have probably named <em>any</em> child of their’s Asriel, even if it’s not the Asriel we know in Deltarune.</p>
+<p>If it’s not the same Asriel as in Undertale, maybe this Asriel isn’t a boss monster. Maybe he’s not even Asgore and Toriel’s biological son. The only thing we know about him visually is that he has horns. We find this out when talking to Toriel in hometown in Chapter 1, when she tells the story of Asriel’s horns coming in and Kris getting jealous. But a lot of monsters have horns, not just boss monsters. Maybe he’s some other kind of monster.</p>
+<h2 id="notreindeer">Dess and Mayor Holiday Are Not Reindeer</h2>
+<p>In a similar vain, I wonder if Dess and Mayor Holiday are reindeer monsters. Again, another tinfoil hat theory, but I feel like it’s more likely than the Asriel one, since Dess and Mayor Holiday (technically) aren’t returning characters.</p>
+<p>In the Xbox One version of Undertale, Sans describes Noelle and Dess as “the antlered girl and her big sis”. This strongly implies that Dess <em>doesn’t</em> have horns. This is maybe a stretch, but what if the two are totally different species of monster? Maybe Dess’s species just doesn’t have horns, while Noelle’s does.</p>
+<p>We see a lot of cross-species couples in Undertale and Deltarune, but I don’t think we’ve ever seen a “mixed species” family. With the obvious exception of Toriel and Asgore adopting the fallen child/Kris, every family we see in the games are of a single species. I don’t think there’s any major lore implications of this, it’s just easier to convey that two random NPCs are related by giving them similar designs, but it would be interesting to see it subverted.</p>
+<p>The more I think about it, maybe it would add some interesting parallels to Noelle and Kris’s relationship. Not only are they childhood friends who both have older siblings, but those older siblings are completely different species from them. Kris is very insecure about not being a monster, but maybe Noelle handles it differently? Obviously, she’s still a monster, but you know what I mean. Maybe the game could compare and contrast the two’s experiences, that’d lead to some interesting character moments, I feel.</p>
+
+    
+</article>
+
+
+
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude="" class="visually-hidden" id="thingNav">Post Navigation</h2>
+    <ol class="nextprev">
+        <div class="next"><li class="next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M6 8L2 12L6 16"></path><path d="M2 12H22"></path></svg> <b class="break">Newer Post:</b>
+        <a href="/blog/2025-06-23-bookmarks/" lang="en">My Terrible Bookmarks Workflow</a>
+        </li></div>
+        <div class="prev"><li class="prev"><b class="break">Older Post:</b> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M18 8L22 12L18 16"></path><path d="M2 12H22"></path></svg>
+        <a href="/blog/2025-04-03-rhythm-heaven-groove/" lang="en">My Hopes for Rhythm Heaven Groove</a>
+        </li></div>
+        
+            <li class="indexlink"><a href="/blog/"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> <b>Back to Blog Index</b></a></li>
+        
+    </ol>
+    
+    <p>
+        <a id="reply-via-email" class="btn alt" href="mailto:contact@sainthood.xyz?subject=Re:%20My%20Deltarune%20Theories">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg> Reply via email
+        </a>
+        <a class="btn alt" href="/blog.xml">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg> Subscribe to Blog RSS
+        </a>
+    </p>
+    
+</nav>
+
+
+<div id="c_widget"></div>
+          
+          
+      </main>
+      
+<div id="sidebarRight">
+    <aside aria-labelledby="recent-posts">
+        <h2 id="recent-posts"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg>Latest Posts</h2>
+        <ol><li>
+                <a href="/blog/2026-11-08-sprained-ankle/">I&#39;m Almost Glad I Sprained my Ankle</a>
+            </li><li>
+                <a href="/blog/2026-09-14-little-victories/">Some Recent Little Victories</a>
+            </li><li>
+                <a href="/blog/2026-08-24-ICE-resource/">Another Anti-ICE Resource</a>
+            </li></ol>
+        <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>Recently Edited Posts</h3>
+        <ol><li>
+                <a href="/blog/2025-11-20-illusion-of-free-choice/">Generative AI and the Illusion of Free Choice</a>
+            </li><li>
+                <a href="/blog/2024-12-11-accessible-zonelets/">Making Your Zonelets Blog More Accessible</a>
+            </li></ol>
+        <p><a class="btn" href="/blog/archive/">Post Archive</a></p>
+    </aside>
+    <aside aria-labelledby="popular-tags">
+        <h2 id="popular-tags"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Popular Tags</h2>
+        <ol class="blogtags"><li><a href="/blog/tagged/personal/">personal (16)</a></li><li><a href="/blog/tagged/tech/">tech (7)</a></li><li><a href="/blog/tagged/gaming/">gaming (6)</a></li><li><a href="/blog/tagged/rant/">rant (6)</a></li><li><a href="/blog/tagged/politics/">politics (4)</a></li><li><a href="/blog/tagged/links/">links (4)</a></li><li><a href="/blog/tagged/monthly-recap/">monthly recap (4)</a></li><li><a href="/blog/tagged/site-meta/">site meta (4)</a></li><li><a href="/blog/tagged/site-updates/">site updates (3)</a></li><li><a href="/blog/tagged/internet/">internet (3)</a></li><li><a href="/blog/tagged/mental-health/">mental health (3)</a></li><li><a href="/blog/tagged/photodump/">photodump (3)</a></li><li><a href="/blog/tagged/plants/">plants (3)</a></li><li><a href="/blog/tagged/indieweb/">indieweb (2)</a></li><li><a href="/blog/tagged/pawborough/">PawBorough (2)</a></li></ol>
+        <p><a class="btn" href="/blog/tags/">All Tags</a></p>
+    </aside>
+</div>
+
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/feeds/"><span>RSS Feeds</span><img class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/assets/graphics/feed.png" alt=""></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>

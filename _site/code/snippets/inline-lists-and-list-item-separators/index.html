@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>Inline Lists and List Item Separators | sainthood.xyz</title>
+    <meta name="og:title" content="Inline Lists and List Item Separators | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    <meta name="description" content="How to display a list horizontally using HTML and CSS">
+    <meta name="og:description" content="How to display a list horizontally using HTML and CSS" "="">
+    <!-- META TAGS: DATES -->
+    <meta name="search_date" content="2024-12-27">
+    <meta name="revised" content="2026-11-30">
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>.box .inline-list-demo {
+        display: flex;
+        flex-wrap: wrap;
+        list-style-type: none;
+        padding-left: 0;
+        justify-content: center;
+    }
+    .box .inline-list-demo li + li::before {content: "|"; margin: auto 0.5em;}
+    .box .fake-breadcrumbs li:first-of-type::before {content: "📁"; margin-right: 0.5em;}
+    .box .fake-breadcrumbs li:last-of-type:before {content: "\203A\00a0📂"; margin-right: 0.5em;}
+    .box .fake-breadcrumbs li + li::before {content: "\203A\00a0📁"; margin-right: 0.5em;}
+main li { margin: calc(var(--content-padding) / 2) 0; }
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == (null || "automatic" || "light" || "dark") ) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/code/">Coding</a>
+          </li>
+          
+          <li>
+            <a href="/code/snippets/">Snippets</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/code/snippets/inline-lists-and-list-item-separators/">Inline Lists and List Item Separators</a>-->
+            <span aria-current="page">Inline Lists and List Item Separators</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <div id="sidebarLeft">
+        <nav aria-labelledby="toc">
+          <details open="true">
+            <summary id="toc">Table of Contents</summary>
+            <div class="toc">
+                <ol>
+                    
+                    <li><a href="#basic-demo">Basic Demo</a>
+            
+                <ol>
+                    
+                    <li><a href="#html">HTML</a>
+            		</li>
+
+                    <li><a href="#css">CSS</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#combining-it-with-pseudo-classes">Combining It with Pseudo-Classes</a>
+            
+                <ol>
+                    
+                    <li><a href="#html-1">HTML</a>
+            		</li>
+
+                    <li><a href="#css-1">CSS</a>
+            		</li>
+                </ol>
+            		</li>
+                </ol>
+            </div>
+          </details>
+        </nav>
+      </div>
+      
+      <main id="content">
+        
+          
+          
+          <h1>Inline Lists and List Item Separators</h1>
+          
+          
+          
+        
+          
+
+
+
+
+<p>Inline/horizontal lists are especially useful for making simple, responsive navigation menus. Typically, list items in HTML are shown on their own separate line and preceded with a bullet, but using CSS, we can change it so that the list looks however we’d like!</p>
+<h2 id="basic-demo">Basic Demo</h2>
+<div class="box">
+    <ul class="inline-list-demo">
+        <li>list item 1</li>
+        <li>list item 2</li>
+        <li>list item 3</li>
+        <li>list item 4</li>
+        <li>list item 5</li>
+    </ul>
+</div>
+<h3 id="html">HTML</h3>
+<pre class="language-html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>ul</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>inline-list<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>list item 1<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>list item 2<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>list item 3<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>list item 4<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>list item 5<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>ul</span><span class="token punctuation">></span></span></code></pre>
+<h3 id="css">CSS</h3>
+<pre class="language-css"><code class="language-css"><span class="token selector">ul.inline-list</span> <span class="token punctuation">{</span>
+    <span class="token property">display</span><span class="token punctuation">:</span> flex<span class="token punctuation">;</span>
+    <span class="token property">flex-wrap</span><span class="token punctuation">:</span> wrap<span class="token punctuation">;</span>
+    <span class="token property">list-style-type</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span>
+    <span class="token property">padding-left</span><span class="token punctuation">:</span> 0<span class="token punctuation">;</span>
+    <span class="token property">justify-content</span><span class="token punctuation">:</span> center<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.inline-list li + li::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token string">"|"</span><span class="token punctuation">;</span>
+    <span class="token property">margin</span><span class="token punctuation">:</span> auto 0.5em<span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></pre>
+<p>For the list:</p>
+<ul>
+<li><code>display: flex;</code> makes it so that all of the items in the list can “flex” to fill unused space.</li>
+<li><code>flex-wrap: wrap;</code> makes it so that list items to go to the next line if the space provided isn’t wide enough.</li>
+<li><code>list-style-type: none;</code> removes the bullets before each item.</li>
+<li><code>padding-left: 0;</code> removes the default list indentation styling.</li>
+<li><code>justify-content: center;</code> is optional. It aligns our list to the center of the parent element.</li>
+<li>For the list items themselves we have <code>content: &quot;|&quot;;</code>,</li>
+</ul>
+<p>For the list items:</p>
+<ul>
+<li><code>li + li::before</code> selects all list items that come immediately after another list item.</li>
+<li><code>content: &quot;|&quot;;</code> is the decoration that goes in-between list items. This demo uses a pipe, but the decoration itself can be almost anything; a unicode character, an emoji, even an image!
+<ul>
+<li>For images, just use <code>content: url(&quot;file/path/to/image.png&quot;);</code>, similarly to how you set up a background image.</li>
+</ul>
+</li>
+<li><code>margin: auto 0.5em;</code> is optional, extra spacing so it looks nicer.</li>
+</ul>
+<h2 id="combining-it-with-pseudo-classes">Combining It with Pseudo-Classes</h2>
+<p>If you know what you’re doing, you can make a basic list look pretty advanced. Using <a href="https://www.w3schools.com/cssref/css_ref_pseudo_classes.php">CSS pseudo-classes</a>, we can select different list items and style them specifically.</p>
+<p>Below is a breadcrumbs navigation menu that I styled to look like a computer file manager. If you look into the HTML, you’ll see that it’s the exact same structure as the other example. Everything is defined in the styling.</p>
+<div class="box">
+    <ul class="inline-list-demo fake-breadcrumbs">
+        <li>Home</li>
+        <li>Blog</li>
+        <li>Posts</li>
+        <li>Post #1</li>
+    </ul>
+</div>
+<h3 id="html-1">HTML</h3>
+<pre class="language-html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>ul</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>breadcrumbs<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>Home<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>Blog<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>Posts<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span>Post #1<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>ul</span><span class="token punctuation">></span></span></code></pre>
+<h3 id="css-1">CSS</h3>
+<pre class="language-css"><code class="language-css"><span class="token selector">ul.breadcrumbs</span> <span class="token punctuation">{</span>
+    <span class="token property">display</span><span class="token punctuation">:</span> flex<span class="token punctuation">;</span>
+    <span class="token property">flex-wrap</span><span class="token punctuation">:</span> wrap<span class="token punctuation">;</span>
+    <span class="token property">list-style-type</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span>
+    <span class="token property">padding-left</span><span class="token punctuation">:</span> 0<span class="token punctuation">;</span>
+    <span class="token property">justify-content</span><span class="token punctuation">:</span> center<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.breadcrumbs li + li::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token string">"\203A\00a0📁"</span><span class="token punctuation">;</span>
+    <span class="token property">margin</span><span class="token punctuation">:</span> 0 0.5em<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.breadcrumbs li:first-of-type::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token string">"📁"</span><span class="token punctuation">;</span>
+    <span class="token property">margin-right</span><span class="token punctuation">:</span> 0.5em<span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.breadcrumbs li:last-of-type:before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token string">"\203A\00a0📂"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span></code></pre>
+<ul>
+<li><code>ul.breadcrumbs</code> is our list. The styling is exactly the same as <code>ul.inline-list</code> from the previous section. It makes sure our list is displayed horizontally instead of vertically.</li>
+<li><code>li + li::before</code> is one we’ve already used before. It selects all list items that come immediately after another list item. This is our “default” styling for most of our list items, since all but the first one come right after another.</li>
+<li>For the <code>content</code> I’ve used a mixed of <a href="https://www.w3schools.com/cssref/css_entities.php">CSS entities</a> and regular emojis. <code>&quot;\203A&quot;</code> is the entity code for the separator we’re using and <code>&quot;\00a0&quot;</code> is the code for a “no-break space”. Sometimes, CSS struggles to render spaces from just typing with your space bar in <code>content</code> correctly, so I’d suggest using CSS entities in situations like these.</li>
+<li><code>li:first-of-type</code> selects the first list item in the list. Since it’s the first element, it doesn’t follow another list item and isn’t effected by the styling set at the beginning. We have to style it separately. I didn’t want it to have the separator symbol, so I only gave it the closed file emoji.</li>
+<li><code>li:last-of-type</code> selects the last list item in the list. Because it follows another list item, by default it’ll inherit the styling we set at the beginning. We can still override that styling if we want to, though. To show that the current page is our “opened file”, I put the opened file emoji before it.</li>
+</ul>
+<p>There’s a lot more you can do. I encourage you to just tinker around and see what comes out of it!</p>
+
+
+
+
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude="" class="visually-hidden" id="thingNav">Snippet Navigation</h2>
+    <ol class="nextprev">
+        <div class="next"><li class="next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M6 8L2 12L6 16"></path><path d="M2 12H22"></path></svg> <b class="break">Newer Snippet:</b>
+        <a href="/code/snippets/link-before-effects/" lang="en">Link ::before Effects</a>
+        </li></div>
+        <div class="prev"><li class="prev"><b class="break">Older Snippet:</b> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M18 8L22 12L18 16"></path><path d="M2 12H22"></path></svg>
+        <a href="/code/snippets/using-images-as-dividers/" lang="en">Using Images as Dividers</a>
+        </li></div>
+        
+            <li class="indexlink"><a href="/code/snippets/"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> <b>Back to Snippets Index</b></a></li>
+        
+    </ol>
+    
+</nav>
+
+
+
+          
+          
+      </main>
+      
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/feeds/"><span>RSS Feeds</span><img class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/assets/graphics/feed.png" alt=""></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>

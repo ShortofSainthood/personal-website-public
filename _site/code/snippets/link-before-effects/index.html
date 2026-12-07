@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="language" content="EN">
+    <link rel="icon" type="image/x-icon" href="">
+    <!-- STYLESHEETS -->
+    <link href="/assets/css/themes/catppuccin.css" rel="stylesheet" type="text/css" id="style" media="all">
+    <link href="/assets/css/schemes/auto.css" rel="stylesheet" type="text/css" id="scheme" media="all">
+    <link href="/assets/css/base.css" rel="stylesheet" type="text/css" media="all">
+    <!-- META TAGS: SITE INFO -->
+    <meta name="og:site_name" content="">
+    <meta name="author" content="">
+    <meta name="fediverse:creator" content="@sainthood@indieweb.social">
+    <meta name="license" content="CC BY-SA 4.0" href="https://creativecommons.org/licenses/by-sa/4.0/">
+    <meta name="generator" content="Eleventy v3.1.8">
+    <!-- META TAGS: TITLE -->
+    <title>Link ::before Effects | sainthood.xyz</title>
+    <meta name="og:title" content="Link ::before Effects | sainthood.xyz" <!--="" META="" TAGS:="" DESCRIPTION="" --="">
+    <meta name="description" content="Some fun little things you can do with links using &lt;code&gt;::before&lt;/code&gt;.">
+    <meta name="og:description" content="Some fun little things you can do with links using &lt;code&gt;::before&lt;/code&gt;." "="">
+    <!-- META TAGS: DATES -->
+    <meta name="search_date" content="2024-12-28">
+    
+    <!-- META TAGS: IMAGE PREVIEW -->
+    <meta name="og:image" content="/assets/images/sitepreview.png">
+    
+    
+    <style>.box ul {
+        list-style: none;
+    }
+    .box .demoone a::before {
+        content: url("/code/snippets/graphics/heart-pixel.gif");
+        margin-right: 0.5em;
+        vertical-align: sub;
+    }
+    .box .demotwo a::before, .box .demothree a::before {
+        content: url("/code/snippets/graphics/mascot1.gif");
+        margin-right: 0.5em;
+        vertical-align: middle;
+    }
+    .box .demotwo a:hover::before, .box .demotwo a:focus::before, .box .demothree li a:hover::before, .box .demothree li a:focus::before {
+        content: url("/code/snippets/graphics/mascot1-animated.gif");
+        margin-right: 0.5em;
+    }
+    .box .demothree li:nth-of-type(3n-1) a:before {
+        content: url("/code/snippets/graphics/mascot2.gif");
+    }
+    .box .demothree li:nth-of-type(3n-1) a:hover::before, .box .demothree li:nth-of-type(3n-1) a:focus::before {
+        content: url("/code/snippets/graphics/mascot2-animated.gif");
+    }
+    .box .demothree li:nth-of-type(3n) a:before {
+        content: url("/code/snippets/graphics/mascot3.gif");
+    }
+    .box .demothree li:nth-of-type(3n) a:hover::before, .box .demothree li:nth-of-type(3n) a:focus::before {
+        content: url("/code/snippets/graphics/mascot3-animated.gif");
+    }
+    .box .demofour a::before {
+        content: url("/code/snippets/graphics/dr-heart.png");
+        margin-right: 0.4em;
+        visibility: hidden;
+    }
+    .box .demofour a:hover::before, .box .demofour a:focus::before {
+        visibility: visible;
+    }
+main li { margin: calc(var(--content-padding) / 2) 0; }
+.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+ol.nextprev {
+    padding: 0;
+    list-style: none;
+}
+
+li.prev, li.next, li.indexlink {
+    background: var(--bg-secondary);
+    color: var(--text);
+    border: 1px solid;
+    border-color: /*var(--accent-primary)*/ currentColor;
+    font-size: inherit;
+    font-family: var(--body-font);
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    position: relative;
+    line-height: 1;
+}
+
+li.prev, li.next {
+    /*white-space: pre;*/
+    white-space: pre-line;
+}
+
+.prev:empty, .next:empty {
+    background: none;
+    border: none;
+}
+
+:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+    outline: var(--focus-color) var(--focus-style);
+    outline-offset: .2rem;
+    z-index: 100;
+    position: relative;
+}
+:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+}
+:is(li.prev, li.next, li.indexlink) a {
+  outline: 0;
+  text-decoration: none;
+  color: inherit; /*maybe change to better tell difference between read and unread links*/
+  /*display: inline-block;*/
+}
+
+li.prev, li.prev a {
+    text-align: right;
+    height: 100%;
+}
+li.next, li.next a {
+    text-align: left;
+    height: 100%;
+}
+li.indexlink {
+    text-align: center;
+}
+
+/*
+b.break::after {
+    content: "\n"
+}
+*/
+
+/* add media query for super small screens?? */</style>
+    <script>0</script><!-- https://stackoverflow.com/questions/21147149 -->
+    <script>
+      function changeStyle(style) {
+          if (style == null)
+              style = localStorage.getItem("style");
+              if (style == (null || "automatic" || "light" || "dark") ) 
+                  style = "catppuccin";
+          document.querySelector("link[id='style']").setAttribute("href", "/assets/css/themes/" + style + ".css");
+          localStorage.setItem("style", style);
+      }
+      changeStyle();
+
+      function changeScheme(scheme) {
+            if (scheme == null)
+                scheme = localStorage.getItem("scheme");
+                if (scheme == null) 
+                    scheme = "auto";
+            document.querySelector("link[id='scheme']").setAttribute("href", "/assets/css/schemes/" + scheme + ".css");
+            localStorage.setItem("scheme", scheme);
+        };
+        changeScheme();
+
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script src="/assets/js/options.js" defer=""></script>
+    <script src="/assets/js/copycode.js" defer=""></script>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="container">
+
+    <header id="site-header">
+      <div id="skiptocontent"><a href="#content">Skip to Main Content</a></div>
+      <div id="header-area" class="flexcontainer">
+        <div id="titleArea" class="auto">
+          <a id="siteTitle" href="/">
+            sainthood.xyz
+          </a>
+        </div>
+
+        <nav class="test">
+          <ul>
+            <li id="blog-link"><a href="/blog/">Blog</a></li>
+            <li id="code-link"><a href="/code/">Code</a></li>
+            <li id="links-link"><a href="/links/">Outlinks</a></li>
+            <li id="fanlistings-link"><a href="https://fan.sainthood.xyz/">Fanlistings</a></li><!--put fanlisting domain in data js thingy-->
+          </ul>
+        </nav>
+      </div>
+      
+      
+      
+      <nav class="breadcrumbs" aria-labelledby="breadcrumbs">
+        <span id="breadcrumbs">You are here:</span>
+        <ol class="breadcrumbs">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          
+          <li>
+            <a href="/code/">Coding</a>
+          </li>
+          
+          <li>
+            <a href="/code/snippets/">Snippets</a>
+          </li>
+          
+          <li class="my-active-class">
+            <!--<a aria-current="page" href="/code/snippets/link-before-effects/">Link ::before Effects</a>-->
+            <span aria-current="page">Link ::before Effects</span>
+          </li>
+          
+        </ol>
+      </nav>
+      
+    </header>
+    <div id="primary">
+      
+      
+      <div id="sidebarLeft">
+        <nav aria-labelledby="toc">
+          <details open="true">
+            <summary id="toc">Table of Contents</summary>
+            <div class="toc">
+                <ol>
+                    
+                    <li><a href="#base-html">Base HTML</a>
+            		</li>
+
+                    <li><a href="#before-link">Sprite Before Link</a>
+            		</li>
+
+                    <li><a href="#animate-sprite">Animate Sprite on Hover</a>
+            
+                <ol>
+                    
+                    <li><a href="#single-sprite">Single Sprite Type</a>
+            		</li>
+
+                    <li><a href="#multiple-sprites">Multiple Sprite Types</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#show-sprite">Show Sprite on Hover</a>
+            		</li>
+                </ol>
+            </div>
+          </details>
+        </nav>
+      </div>
+      
+      <main id="content">
+        
+          
+          
+          <h1>Link ::before Effects</h1>
+          
+          
+          
+        
+          
+
+
+
+
+<p>Some fun little things you can do with links using <code>::before</code>.</p>
+<h2 id="base-html">Base HTML</h2>
+<p>I’ll be using this HTML structure for all of the examples on this page:</p>
+<pre class="language-html"><code class="language-html"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>ul</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>class-name<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>a</span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>#!<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>Link #1<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>a</span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>a</span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>#!<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>Link #2<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>a</span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>li</span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>a</span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>#!<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>Link #3<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>a</span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>li</span><span class="token punctuation">></span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>ul</span><span class="token punctuation">></span></span></code></pre>
+<h2 id="before-link">Sprite Before Link</h2>
+<div class="box">
+    <ul class="demoone">
+        <li><a href="#">Link #1</a></li>
+        <li><a href="#">Link #2</a></li>
+        <li><a href="#">Link #3</a></li>
+    </ul>
+</div>
+<pre class="language-css"><code class="language-css"><span class="token selector">ul.class-name a::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"heart-pixel.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span>
+    <span class="token property">margin-right</span><span class="token punctuation">:</span> 0.5em<span class="token punctuation">;</span> <span class="token comment">/* Optional, extra spacing */</span>
+    <span class="token property">vertical-align</span><span class="token punctuation">:</span> sub<span class="token punctuation">;</span> <span class="token comment">/* Vertically centers pixel */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name</span> <span class="token punctuation">{</span>
+    <span class="token property">list-style</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span> <span class="token comment">/* removes list bullets */</span>
+<span class="token punctuation">}</span></code></pre>
+<p>A pretty basic, but fun way to customize links. Best suited for links in simple lists or navigation menus, not in the main content.</p>
+<h2 id="animate-sprite">Animate Sprite on Hover</h2>
+<h3 id="single-sprite">Single Sprite Type</h3>
+<div class="box">
+    <ul class="demotwo">
+        <li><a href="#!">Link #1</a></li>
+        <li><a href="#!">Link #2</a></li>
+        <li><a href="#!">Link #3</a></li>
+    </ul>
+</div>
+<pre class="language-css"><code class="language-css"><span class="token selector">ul.class-name a::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* default/still sprite */</span>
+    <span class="token property">margin-right</span><span class="token punctuation">:</span> 0.5em<span class="token punctuation">;</span> <span class="token comment">/* Optional, extra spacing */</span>
+    <span class="token property">vertical-align</span><span class="token punctuation">:</span> middle<span class="token punctuation">;</span> <span class="token comment">/* Vertically centers pixel */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name a:hover::before,
+ul.class-name a:focus::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot-animated.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* animated sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name</span> <span class="token punctuation">{</span>
+    <span class="token property">list-style</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span> <span class="token comment">/* removes list bullets */</span>
+<span class="token punctuation">}</span></code></pre>
+<p>I really like this one. It gives the impression that we’ve “paused” and “played” the GIF without any fancy scripting! All you have to do is save your regular animated GIF and a still frame from that GIF separately. Set the still one as your default sprite and the animated one for when the link is hovered over or focused on.</p>
+<p>You can get the first frame of the GIF by using <a href="https://ezgif.com/split">Ezgif</a>, or any image editor that supports animation. I recommend saving the still image as a GIF. I noticed that saving it as a PNG made the colors a little off. If you want it to seamlessly transition, you’ll want the colors to match.</p>
+<h3 id="multiple-sprites">Multiple Sprite Types</h3>
+<div class="box">
+    <ul class="demothree">
+        <li><a href="#!">Link #1</a></li>
+        <li><a href="#!">Link #2</a></li>
+        <li><a href="#!">Link #3</a></li>
+    </ul>
+</div>
+<pre class="language-css"><code class="language-css"><span class="token selector">ul.class-name li a::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot1.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* First still sprite */</span>
+    <span class="token property">margin-right</span><span class="token punctuation">:</span> 0.5em<span class="token punctuation">;</span> <span class="token comment">/* Optional, extra spacing */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name li a:hover::before,
+ul.class-name li a:focus::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot1-animated.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* First animated sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name li:nth-of-type(3n-1) a::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot2.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* Second still sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name li:nth-of-type(3n-1) a:hover::before,
+ul.class-name li:nth-of-type(3n-1) a:focus::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot2-animated.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* Second animated sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name li:nth-of-type(3n) a::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot3.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* Third still sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name li:nth-of-type(3n) a:hover::before,
+ul.class-name li:nth-of-type(3n-1) a:focus::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"mascot3-animated.gif"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span> <span class="token comment">/* Third animated sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">ul.class-name</span> <span class="token punctuation">{</span>
+    <span class="token property">list-style</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span> <span class="token comment">/* removes list bullets */</span>
+<span class="token punctuation">}</span></code></pre>
+<p>Here’s a little snippet I made for myself that uses multiple images before the links. I was originally going to use it for a project I’m working on, but I didn’t like how it looked with the rest of the layout I designed. Still, I thought it was cute and some people might find it useful, so I’m sharing it with you guys now!</p>
+<p>I used the <code>:nth-of-type</code> pseudo-class to select the second and third links and define them separately from the default link. Note that the second sprite <em>doesn’t</em> use <code>:nth-of-type(2n)</code>. That would select every second link. Instead it uses <code>:nth-of-type(3n-1)</code>, which selects the link before every third link. This also creates a repeating pattern, so if I added more links it’d just repeat the pattern of the sprites before them indefinitely.</p>
+<h2 id="show-sprite">Show Sprite on Hover</h2>
+<div class="box">
+    <ul class="demofour">
+        <li><a href="#">Link #1</a></li>
+        <li><a href="#">Link #2</a></li>
+        <li><a href="#">Link #3</a></li>
+    </ul>
+</div>
+<pre class="language-css"><code class="language-css"><span class="token selector">nav ul a::before</span> <span class="token punctuation">{</span>
+    <span class="token property">content</span><span class="token punctuation">:</span> <span class="token url"><span class="token function">url</span><span class="token punctuation">(</span><span class="token string url">"heart.png"</span><span class="token punctuation">)</span></span><span class="token punctuation">;</span>
+    <span class="token property">margin-right</span><span class="token punctuation">:</span> 0.4em<span class="token punctuation">;</span> <span class="token comment">/* Optional, extra spacing */</span>
+    <span class="token property">visibility</span><span class="token punctuation">:</span> hidden<span class="token punctuation">;</span> <span class="token comment">/* Hides our sprite */</span>
+<span class="token punctuation">}</span>
+
+<span class="token selector">nav ul a:hover::before,
+nav ul a:focus::before</span> <span class="token punctuation">{</span>
+    <span class="token property">visibility</span><span class="token punctuation">:</span> visible<span class="token punctuation">;</span> <span class="token comment">/* Shows our sprite */</span>
+<span class="token punctuation">}</span></code></pre>
+<p>Take note that the <code>visibility</code> property is different from the <code>display</code> property. <code>display: none;</code> treats the element as if it’s been completely removed, removing all the space that element takes up. <code>visibility: hidden;</code> just makes the element invisible. Our sprite still takes up space, it just isn’t shown. This is done to avoid the text shifting around, which can be very annoying.</p>
+
+
+
+
+
+<!--maybe swap next and prev???-->
+
+<nav aria-labelledby="thingNav">
+    <h2 data-toc-exclude="" class="visually-hidden" id="thingNav">Snippet Navigation</h2>
+    <ol class="nextprev">
+        <div class="next"><li class="next"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M6 8L2 12L6 16"></path><path d="M2 12H22"></path></svg> <b class="break">Newer Snippet:</b>
+        <a href="/code/snippets/rendering-pixel-art/" lang="en">Rendering Pixel Art</a>
+        </li></div>
+        <div class="prev"><li class="prev"><b class="break">Older Snippet:</b> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M18 8L22 12L18 16"></path><path d="M2 12H22"></path></svg>
+        <a href="/code/snippets/inline-lists-and-list-item-separators/" lang="en">Inline Lists and List Item Separators</a>
+        </li></div>
+        
+            <li class="indexlink"><a href="/code/snippets/"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucideicon" alt="" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> <b>Back to Snippets Index</b></a></li>
+        
+    </ol>
+    
+</nav>
+
+
+
+          
+          
+      </main>
+      
+    </div>
+    <footer id="site-footer">
+      <div id="js_options"></div>
+      <p>
+          Unless stated otherwise, www.sainthood.xyz is licensed under <a class="external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+      </p>
+      <nav>
+          <ul>
+              <li><a href="/meta/info/">Site Info</a></li>
+              <li><a href="/meta/colophon/">Colophon</a></li>
+              <li><a href="/meta/sitemap/">Sitemap</a></li>
+              <li><a href="/feeds/"><span>RSS Feeds</span><img class="filtered" style="margin-left: 0.25em; width:1em; height:1em; vertical-align:middle;" src="/assets/graphics/feed.png" alt=""></a></li>
+          </ul>
+      </nav>
+      <a href="#top" class="top-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-big-up-icon lucide-arrow-big-up"><path d="M9 13a1 1 0 0 0-1-1H5.061a1 1 0 0 1-.75-1.811l6.836-6.835a1.207 1.207 0 0 1 1.707 0l6.835 6.835a1 1 0 0 1-.75 1.811H16a1 1 0 0 0-1 1v6a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1z"></path></svg><span class="visually-hidden-small"> Back to Top</span>
+      </a>
+    </footer>
+  </div>
+  <script src="/assets/js/tooltips.js"></script>
+  <script>
+    var selector = '[data-tooltip]';
+    var els = document.querySelectorAll(selector);
+
+    for ( var i = 0; i < els.length; i++ ) {
+      var dm = new ARIAtip( els[i] );
+    }
+  </script>
+  <script src="/assets/js/comment-widget.js"></script> <!-- FIGURE OUT BUNDLE THING SO THIS ONLY GOES ON PAGES WITH COMMENTS -->
+</body>
+</html>
