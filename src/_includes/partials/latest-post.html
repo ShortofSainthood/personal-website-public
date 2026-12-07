@@ -13,7 +13,7 @@ div.postmetadata {
 {%- for post in collections.posts | reverse -%}
 {%- if loop.index0 < 1 -%}
 {% include "partials/post-header.html" %}
-{{ post.templateContent | safe | excerpt }}
+<p>{{ post.templateContent | safe | excerpt }}</p>
 <p>
     <a class="btn" href="{{post.url}}">
         Keep Reading<span class="visually-hidden"> "{{ post.data.title }}"</span>
