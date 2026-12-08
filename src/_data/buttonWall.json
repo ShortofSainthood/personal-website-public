@@ -1,0 +1,165 @@
+[
+    {
+      "alt": "Made with Visual Studio Code.",
+      "img": "made-with-vsc.png",
+      "url": "https://code.visualstudio.com/",
+      "forPage": "home"
+    },
+    {
+      "alt": "CSS is Awesome!",
+      "img": "css.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Tested on Firefox.",
+      "img": "firefox.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "leprd",
+      "img": "leprd.png",
+      "url": "https://leprd.space/",
+      "forPage": "home"
+    },
+    {
+      "alt": "Made with 11ty.",
+      "img": "made-with-11ty.gif",
+      "url": "https://www.11ty.dev/",
+      "forPage": "home"
+    },
+    {
+      "alt": "This site is certified 100% cookie free!",
+      "img": "nocookie.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "No Nazi! No Fascism! No Racism!",
+      "img": "nofash.png",
+      "url": "https://geocities.restorativland.org/CapitolHill/1131/",
+      "forPage": "home"
+    },
+    {
+      "alt": "Pride NOW!",
+      "img": "pride.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Stand with Palestine.",
+      "img": "standwith.png",
+      "url": "https://decolonizepalestine.com/",
+      "forPage": "home"
+    },
+    {
+      "alt": "Made with my own two paws.",
+      "img": "twopaws.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Viewable with ANY browser.",
+      "img": "anybrowser4b.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "AI-free, 100% human!",
+      "img": "ai-free.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "This site uses alt text.",
+      "img": "AltText.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Anonymize the web NOW!",
+      "img": "anonymize.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Best viewed with a cat",
+      "img": "best-viewed-with-a-cat.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Questions or Comments? Email.",
+      "img": "email.gif",
+      "forPage": "home",
+      "url": "mailto:contact@sainthood.xyz"
+    },
+    {
+      "alt": "Completely hand-coded!",
+      "img": "handcoded.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "I dream in HTML",
+      "img": "htmldream.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Implement RSS NOW!",
+      "img": "implement_rss_now.png",
+      "forPage": "home",
+      "url": "https://aboutfeeds.com/"
+    },
+    {
+      "alt": "ISO 8601",
+      "img": "iso8601.png",
+      "forPage": "home",
+      "url": "https://en.wikipedia.org/wiki/ISO_8601"
+    },
+    {
+      "alt": "JS Optional",
+      "img": "js-optional.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Light and Dark Mode",
+      "img": "lightdark.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Link Freely",
+      "img": "link-freely.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Mobile Friendly",
+      "img": "mobilefriendly.png",
+      "forPage": "home"
+    },
+    {
+      "alt": "Parental Advisory: I say 'fuck' a lot.",
+      "img": "parental.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Piracy NOW!",
+      "img": "piracynow.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Please be patient, I have autism.",
+      "img": "please-be-patient.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Trans Rights NOW!",
+      "img": "transnow2.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Powered by testosterone.",
+      "img": "poweredbytestosterone.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "Site ALWAYS under construction.",
+      "img": "underconstruction-88w.gif",
+      "forPage": "home"
+    },
+    {
+      "alt": "View-source Now!",
+      "img": "viewsource.png",
+      "forPage": "home"
+    }
+  ]

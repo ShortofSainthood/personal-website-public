@@ -1,0 +1,68 @@
+{% css %}
+
+#listening-aside .flexcontainer {
+  align-items: center;
+}
+
+#listening-aside twothird p {
+  margin: 0;
+}
+
+.cover-art img {
+  border-radius: var(--border-radius);
+}
+
+.cover-art {
+  text-align: center;
+}
+
+@media screen and (max-width: 1024px) {
+  .cover-art img {
+    width: 50%;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  :is(#sidebarLeft, #sidebarRight) .buttons {
+    display: block;
+    columns: 2;
+    padding: 0;
+    column-gap: 0;
+  }
+}
+{% endcss %}
+
+<aside id="listening-aside" aria-labelledby="listening-to">
+    <h2 id="listening-to">{% lucide "eighth-notes" %}Listening To</h2>
+    <div class="flexcontainer">
+        <div class="third">
+            {%- for song in songsofthenow | reverse -%}
+            {%- if loop.index0 < 1 -%}
+            <div class="cover-art"><img src="{{ song.image }}" alt=""></div>
+        </div>
+        <div class="twothird">
+            <p class="center">
+                <a href="{{ song.link }}">{{ song.artist | safe }} - <span style="font-weight: bold;">{{ song.songname | safe }}</span></a>
+            </p>
+        </div>
+        {%- if song.comment -%}<p class="song-comment">{{ song.comment | safe }}</p>{%- endif -%}
+        {%- endif -%}
+        {%- endfor -%}
+    </div>
+    <p><a class="btn" href="/listening/">View Past Songs</a></p>
+</aside>
+
+<aside id="buttons-aside" aria-labelledby="buttons">
+    <h2 id="buttons">{% lucide "globe" %}Button Corner</h2>
+    <ul class="buttons freezeframe">
+    {%- for button in buttonWall | sort(false, false, 'alt') %}
+    {%- if button.forPage == "home" %}
+        <li>
+        {%- if button.url -%}<a href="{{ button.url }}">{%- endif -%}
+            <img src="/assets/graphics/buttons/88x31/{{ button.img }}" alt="{{ button.alt }}">
+        {%- if button.url -%}</a>{%- endif -%}
+        </li>
+    {%- endif -%}
+    {%- endfor -%}
+    </ul>
+</aside>
