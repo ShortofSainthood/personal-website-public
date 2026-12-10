@@ -1,0 +1,15 @@
+{
+    "gallerySize": 12,
+    "galleryData": "crafts",
+    "parentFolder": "/crafts",
+    "imageFolder": "/assets/images/crafts/",
+    "whoseCommentary": "Crafter's",
+    "subjectSingle": "craft",
+    "subjectPlural": "crafts",
+    "thingType": "craft",
+    "thingIndex": "craft gallery",
+    "isGallery": "true",
+    "eleventyComputed": {
+        "date": "{% if image.metadata.date %}{{ image.metadata.date }}{% else %}1970-01-01{% endif %}"
+    }
+}

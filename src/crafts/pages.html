@@ -1,0 +1,16 @@
+---
+layout: gallery-pages.html
+tags: ["crafts", "feed"]
+pagination:
+  data: crafts
+  size: 1
+  alias: image
+  reverse: true
+  addAllPagesToCollections: true
+eleventyComputed:
+  title: "{% if image.title %}{{ image.title }}{% else %}Image #{{ pagination.pageNumber + 1 }}{% endif %}"
+  permalink: "{{ parentFolder }}/{% if image.title %}{% if image.metadata.date %}{{ image.metadata.date }}-{% endif %}{{ image.title | slugify }}{% else %}{{ pagination.pageNumber + 1 }}{% endif %}/index.html"
+  eleventyNavigation:
+    parent: "Craft Gallery"
+    hide: true
+---

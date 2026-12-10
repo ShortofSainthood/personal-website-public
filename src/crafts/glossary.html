@@ -1,0 +1,42 @@
+---
+title: Kandi Glossary
+eleventyNavigation:
+  key: Kandi Glossary
+  parent: Craft Gallery
+---
+
+{% css %}
+dt ~ dt, figure + figure { margin-top: 1em; }
+dl { margin-top: 0; }
+#sidebarRight { background: var(--bg); padding-right: var(--content-padding); }
+
+@media screen and (max-width: 1024px) {
+    #sidebarRight { padding: var(--content-padding); }
+}
+{% endcss %}
+
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+<p>A brief overview of some of the more niche terminology I use to describe my kandi projects. This is <em>not</em> a comprehensive list of all terms used in the kandi or rave communities, just the more relevant/commonly used ones that you'll likely see while browsing <a href="/crafts/">my craft gallery</a>.
+
+<dl>
+{%- for word in kandiGlossary -%}
+    <dt>{{ word.term }}</dt>
+    <dd>{{ word.definition }}</dd>
+{%- endfor -%}
+</dl>
+{% endblock %}
+
+{% block sidebarRight %}
+<div id="sidebarRight">
+    {%- for word in kandiGlossary -%}
+    {%- if word.image -%}
+    <figure>
+        <img src="{{ word.image }}" alt="{{ word.alt }}">
+        <figcaption>{{ word.caption }}</figcaption>
+    </figure>
+    {%- endif -%}
+    {%- endfor -%}
+</div>
+{% endblock %}

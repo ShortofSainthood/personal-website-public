@@ -1,0 +1,138 @@
+{% css %}
+.gallery { grid-area: gallery; }
+.gallery br	{ display: none; }
+.gallery {
+    list-style-type: none;
+    margin: auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0.5em;
+    align-items: start;
+}
+@media only screen and (max-width: 1024px) {
+  .gallery { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media only screen and (max-width: 799px) {
+  .gallery { grid-template-columns: 1fr 1fr; }
+} 
+.gallery li	{	
+    position: relative;
+    display: flex;
+    flex-direction: column-reverse;
+    text-align: center;
+}
+.gallery li > a {
+    grid-column: 1 / span 2;
+	font-size: 90%;
+	line-height: 1.4;
+    font-weight: 700;
+    font-family: var(--heading-font);
+    margin: 0.25em 0 0.35em 0;
+}
+.gallery li span {
+    font-size: 90%;
+	grid-column: 2;
+	grid-row: 2;
+}
+.imgArea picture {
+    width: 100%;
+    height: 100%;
+}
+.gallery li img {
+    object-fit: cover;
+    min-width: 100%;
+    min-height: 100%;
+    border-radius: calc(var(--border-radius) - 1px);
+}
+.gallery li .imgArea {
+    grid-column: 1;
+	grid-row: 2; 
+    text-align: center;
+    object-position: center;
+    display: flex;
+    border-radius: var(--border-radius);
+    aspect-ratio: 1 / 1;
+    border: var(--color-translucent) 1px solid;
+}
+@supports (border-color: color-mix(in oklab, var(--text) 50%, transparent)) {
+  .gallery li .imgArea {border-color: color-mix(in oklab, var(--text) 50%, transparent);}
+}
+.gallery li .imgArea:has(.warning-icon)	{
+    flex-direction: column;
+    background-color:  color-mix(in lab, var(--bg-callout), var(--color-yellow) 5%);
+    padding: 0.5em;
+    overflow-y: auto;
+}
+.gallery li a[href]::after {
+    content: "";
+	display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+.gallery li:has(a:focus-visible) {
+    outline: var(--focus-color) solid 0.25rem;
+    outline-offset: 0;
+    background: var(--bg-secondary);
+}
+.gallery li:hover, .gallery li:has(a:focus-visible) {
+    border-radius: var(--border-radius);
+}
+@media (prefers-reduced-motion: reduce) {
+    .gallery li:hover, .gallery li:has(a:focus-visible) {
+        transition-duration: 0s!important;
+    }
+}
+.gallery li:has(a:focus-visible) img {
+    border-color: var(--accent-primary);
+}
+.gallery li a:focus {
+    outline: 0;
+}
+.warning {
+    background: var(--bg-secondary);
+    position: relative;
+}
+.warning-icon {
+    width: 100%;
+    height: 25%;
+    flex-shrink:0;
+    background-color: var(--text);
+    background-color: var(--color-yellow);
+    -webkit-mask-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>');
+    mask-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>');
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    mask-position: center;
+
+}
+.warning-text strong, .warning-text b {
+  color: var(--color-yellow);
+}
+@supports (color: color-mix(in srgb, var(--accent-primary) 50%, var(--text))) {
+    .warning-text strong, .warning-text b {color: color-mix(in oklab, var(--color-yellow) 50%, var(--text))};
+}
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+{% endcss %}
+
+<li class="galleryImg" id="{% if previewimage.title %}{{ previewimage.title | slugify}}{% else %}{{ loop.index }}{% endif %}">
+    <a href="{{ parentFolder }}/{% if previewimage.title %}{% if previewimage.metadata.date %}{{ previewimage.metadata.date }}-{% endif %}{{ previewimage.title | slugify}}{% else %}{{ (pagination.pageNumber * pagination.size) + (loop.index) }}{% endif %}/">
+    {%- if previewimage.title -%}{{ previewimage.title }}{%- else -%}(untitled){%- endif -%}
+    </a>
+    <br>
+    <div class="imgArea">
+    {%- if previewimage.warning -%}
+        <div class="warning-icon"></div>
+        <span class="warning-text"><strong class="visually-hidden">Warning:</strong> This image contains <b>{{ previewimage.warning }}</b>. Visit its gallery page to view it.</span>
+    {%- else -%}
+        <img {% if previewimage.pixelated %}class="pixelated"{% endif %} src="{%- if previewimage.thumbnail -%}{{ imageFolder }}{{ previewimage.thumbnail.src }}{%- else -%}{{ imageFolder }}{{ previewimage.img[0] }}{%- endif -%}" alt="{%- if previewimage.thumbnail.alt -%}{{ previewimage.thumbnail.alt }}{%- else -%}{{ previewimage.alt[0] }}{%- endif -%}">
+    {%- endif -%}
+    </div>
+</li>

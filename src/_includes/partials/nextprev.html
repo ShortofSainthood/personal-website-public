@@ -74,7 +74,12 @@ b.break::after {
 }
 */
 
-/* add media query for super small screens?? */
+.blog-stuff {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--flex-gap);
+    justify-content: center;
+}
 
 
 @media only screen and (max-width: 799px) {
@@ -91,10 +96,10 @@ b.break::after {
     <h2 data-toc-exclude class="visually-hidden" id="thingNav">{{ thingType | capitalize }} Navigation</h2>
     <ol class="nextprev">
         <div class="next">{%- if nextThing -%}<li class="next">{% lucide "move-left", { "size": "16", "stroke-width": "3" } %} <b class="break">Newer {{ thingType | title }}:</b>
-        <a href="{{ nextThing.url }}" lang={% if nextThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ nextThing.data.title }}</a>
+        <a href="{{ nextThing.url }}">{{ nextThing.data.title | safe }}</a>
         </li>{%- endif -%}</div>
         <div class="prev">{%- if previousThing -%}<li class="prev"><b class="break">Older {{ thingType | title }}:</b> {% lucide "move-right", { "size": "16", "stroke-width": "3" } %}
-        <a href="{{ previousThing.url }}" lang={% if previousThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ previousThing.data.title }}</a>
+        <a href="{{ previousThing.url }}">{{ previousThing.data.title | safe }}</a>
         </li>{%- endif -%}</div>
         {% if isGallery == "true" %}
             <li class="indexlink">
@@ -117,7 +122,7 @@ b.break::after {
         {% endif %}
     </ol>
     {% if layout == "blog-post.njk" %}
-    <p>
+    <p class="blog-stuff">
         <a id="reply-via-email" class="btn alt" href="mailto:contact@sainthood.xyz?subject=Re:%20{{ title | urlencode }}">
             {% lucide "mail", { "width": "20", "height": "20", "stroke-width": "2.5" } %} Reply via email
         </a>
@@ -127,28 +132,3 @@ b.break::after {
     </p>
     {% endif %}
 </nav>
-
-
-{#
-<div class="nextprev">
-    <div class="prev">
-        {% if previousThing %}
-        <div class="btn">
-            {% lucide "move-left", { "size": "16", "stroke-width": "3" } %} <b>Older {{ thingType | title }}:</b>
-            <br><a href="{{ previousThing.url }}" lang={% if previousThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ previousThing.data.title }}</a>
-        </div>
-        {% endif %}
-    </div>
-    <div class="next">
-        {% if nextThing %}
-        <div class="btn">
-            <b>Newer {{ thingType | title }}:</b> {% lucide "move-right", { "size": "16", "stroke-width": "3" } %}
-            <br><a href="{{ nextThing.url }}" lang={% if nextThing.data.lang == "tok" %}"tok"{% else %}"en"{% endif %}>{{ nextThing.data.title }}</a>
-        </div>
-        {% endif %}
-    </div>
-    <div class="indexlink">
-        <a class="btn" href="{{ indexLink }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a>
-    </div>
-</div>
-#}

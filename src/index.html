@@ -4,16 +4,57 @@ tabTitle: Home
 ---
 
 {% css %}
-  #changelog ul li ul {display: none;}
-  #changelog time { font-weight: bold; }
-  .spin {animation: 2s linear infinite record-spin; vertical-align: -3px; stroke: var(--accent-primary);}
-    @keyframes record-spin {
-      from {transform: rotate(0deg);}
-      to {transform: rotate(360deg);}
+#changelog ul li ul {display: none;}
+#changelog time { font-weight: bold; }
+
+.gallery {
+    max-width: 700px;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin: auto;
+    margin-bottom: 1em;
+	display: grid;
+	grid-template-columns: 1fr !important;
+    padding: 0.5em;    
+  }
+
+.gallery li {
+    text-align: center;
+}
+
+.gallery li img {
+    flex: 1 1 calc(100% - 10px);
+    aspect-ratio: 1 / 1;
+    border-radius: var(--border-radius);
+    text-align: center;
+    object-fit: cover;
+    object-position: center;
+    display: flex;
+    width: 100%;
+}
+
+.box .gallery {
+    width: 90%;
+}
+/*
+.spin {animation: 2s linear infinite record-spin; vertical-align: -3px; stroke: var(--accent-primary);}
+
+@keyframes record-spin {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spin {animation-duration:  0s !important;}
+}*/
+
+@media screen and (max-width: 1024px) {
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        padding: 0.5em;    
     }
-    @media (prefers-reduced-motion: reduce) {
-        .spin {animation-duration:  0s !important;}
-    }
+}
 {% endcss %}
 
 {% extends "layouts/base.njk" %}
@@ -22,6 +63,8 @@ tabTitle: Home
 {% callout "wip", "Mind the dust!" %}
 <p>Sainthood.xyz is going through a major overhaul! Some pages might be broken or a little wonky for the time being. Thanks for understanding.</p>
 {% endcallout %}
+
+<p class="center"><img src="/assets/graphics/webweaving.gif" alt="This web is still being woven. Please don't be surprised if it changes slightly from time to time..."></p>
 
 <p>This site is basically just a dumping ground for all of my projects that I feel like making public, with the occasional blog post here and there. Don't expect too much consistency from me.</p>
 
@@ -34,7 +77,22 @@ tabTitle: Home
         <h2>{% lucide "newspaper" %}latest Blog Post</h2>
         {% include "partials/latest-post.html"%}
     </div>
-    <div id="contactbox" class="full box">
+    <div class="box half">
+        <h2>{% lucide "pencil-ruler" %}Latest Craft</h2>
+        <ol class="gallery">
+        {% set parentFolder = "/crafts" %}
+        {% set imageFolder = "/assets/images/crafts/" %}
+        {%- for previewimage in crafts | reverse -%}
+        {%- if loop.index0 < 1 -%}
+        {% include "partials/gallery-img.html" %}
+        {%- endif -%}
+        {%- endfor -%}
+        </ol>
+        <p>
+            <a class="btn" href="/crafts/">View Craft Gallery</a>
+        </p>
+    </div>
+    <div id="contactbox" class="box half">
         <h2 id="contact">{% lucide "messages-square" %}Contact Me</h2>
         <ul style="list-style: none;">
             <li>{% lucide "mail", { "stroke": "var(--accent-primary)", "size": "20", "stroke-width": "2", "style": "vertical-align: sub;" } %} <b>Email:</b> contact <span class="translucent">[at]</span> sainthood <span class="translucent">[dot]</span> xyz</li>

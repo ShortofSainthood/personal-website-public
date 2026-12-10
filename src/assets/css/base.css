@@ -295,6 +295,7 @@ blockquote, details, summary, figcaption, table,
 input[type="checkbox"], input[type="radio"], label {
   line-height: 1.5;
   word-spacing: 0.05em;
+  /* change this? */
   word-wrap: break-word;
   overflow-wrap: break-word;
   hyphens: auto;
@@ -834,7 +835,7 @@ samp { font-family: var(--mono-font); font-weight: bold; }
 
 /* NEXT PREV */
 
-.nextprev {display: flex; flex-wrap: wrap;gap: var(--flex-gap); justify-content: center;}
+.nextprev {display: flex; flex-wrap: wrap;gap: calc(var(--flex-gap) * 2); justify-content: center;}
 .prev {flex: 0 1 calc(50% - 1em); /*padding-right: 5px;*/}
 .next {flex: 0 1 calc(50% - 1em); /*padding-left: 5px;*/}
 .indexlink {flex: 0 1 calc(50% - 1em);}
@@ -1213,7 +1214,10 @@ footer button svg {
   justify-content: center;
 }
 #titleArea {
-  flex: /*1 1 33%*/ 0 1 auto;
+  flex: 1 1 33%
+}
+#header-area nav {
+  flex: 0 1 66%;
 }
 /*
 .test {
@@ -1500,14 +1504,14 @@ picture img {
 #about-link::before { content: "🌈 "; }
 #blog-link::before { content: "📝 "; }
 #code-link::before { content: "🖥️ ";}
-#creative-link::before { content: "🎨 "; }
+#crafts-link::before { content: "🧶 "; }
+#art-link::before { content: "🎨 "; }
 #links-link::before { content: "🔗 "; }
 #misc-link::before { content: "❓ "; }
 #guestbook-link::before { content: "📖 "; }
-#feeds-link::before { content: "❓ "; }
 #fanlistings-link::before { content: "💖 " }
 
-    header nav ul {
+header nav ul {
   list-style-type:none;
   padding-left:0;
   display:flex;

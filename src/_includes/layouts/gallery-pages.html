@@ -1,0 +1,220 @@
+---
+eleventyComputed:
+  title: "{% if image.title %}{{ image.title }}{% else %}Image #{{ pagination.pageNumber + 1 }}{% endif %}"
+  permalink: "{{ parentFolder }}/{% if image.title and image.metadata.date %}{% image.metadata.date %}-{{ image.title | slugify }}{% else %}{{ pagination.pageNumber + 1 }}{% endif %}/index.html"
+  eleventyNavigation:
+    key: "{% if image.title %}{{ image.title }}{% else %}Image #{{ pagination.pageNumber + 1 }}{% endif %}"
+    hide: true
+---
+<!-- Whatever you have your pagination size set to in index.njk is what you need to set the gallerySize variable below to.
+Sorry, it's the only way I could get the "Back to gallery" link to work the why it does in the original -->
+<!-- ACTUAL PAGINATION SIZE SHOULD ALWAYS BE 1 !!!!!!! -->
+
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+<style>
+#warningsummary {
+  font-weight: bold;
+  font-size: 1.2rem;
+  width: fit-content;
+
+  background: var(--bg-secondary);
+  color: var(--text);
+  border: 1px solid currentColor;
+  padding: 0.5rem;
+  margin: 0.5rem auto;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+#warningdetails:first-of-type summary::marker,
+#warningdetails :is(::-webkit-details-marker) {
+    color: unset;
+}
+
+#warningsummary:hover, #warningsummary:focus {
+  color: var(--accent-primary);
+}
+
+#warningdetails[open] > summary {
+  color: var(--accent-secondary);
+}
+
+#warningdetails[open] > summary {
+  color: var(--accent-secondary);
+}
+/*
+#warningdetails[open]:first-of-type summary::marker,
+#warningdetails[open] :is(::-webkit-details-marker) {
+    color: var(--accent-secondary);
+}
+*/
+/* fix open detials arrow thing*/
+
+#warningdetails { background: unset; padding: 0; border-radius: 0; }
+
+/*
+aside[aria-labelledby="metadata"] {
+  background: var(--bg-secondary);
+  padding: 0.25rem 1rem;
+  border-radius: 1rem;
+  margin-top: 1em;
+}
+*/
+/*
+.imgArea img {
+  max-height: 95vh;
+}
+*/
+.imgArea img {
+  max-height: 90vh;
+  margin: 0.25em 0;
+  width: auto;
+  height: auto;
+}
+
+.imgArea img:first-of-type {
+  margin-top: 0;
+}
+
+.imgArea img:last-of-type {
+  margin-bottom: 0;
+}
+/* change this so that it doesn't stay the same size when zoomed in */
+
+.imgArea {
+  text-align: center;
+}
+
+/* for text-based browsers */
+.imgArea br {
+  display: none;
+}
+
+.image-link {
+  margin-top: 0;
+  font-size: 90%;
+}
+
+</style>
+
+<!--<h1>
+          {% if image.title %}{{ image.title }}{% else %}Image #{{ pagination.pageNumber + 1 }}{% endif %}
+        </h1>-->
+        
+        {% if image.warning %}
+
+        {% callout "warning" %}
+          <strong>Content Warning:</strong> {{ image.warning }}.
+        {% endcallout %}
+
+        <details id="warningdetails">
+          <summary id="warningsummary">Show/Hide Image</summary>
+        {% endif %}
+          <div class="imgArea">
+          {% for item in image.img %}
+          <img
+            style="
+              {% if image.pixelated %}
+                image-rendering: pixelated; 
+                image-rendering: -moz-crisp-edges; 
+                image-rendering: crisp-edges;
+              {% endif %}
+              {% if image.limitheight %}
+                max-height: 95vh;
+              {% endif %}
+              {% if image.scale %}
+                width: {{ image.scale }};
+                height: auto;
+              {% endif %}
+            "
+            src="{{ imageFolder }}{{ item }}" alt="{{ image.alt[loop.index0] }}"
+          >
+          <p class="image-link">[<a href="{{ imageFolder }}{{ item }}">View full size image</a>]</p>
+          {% if not loop.last %}<br>{% endif %}
+          {% endfor %}
+          </div>
+          <h2 id="image-description">Image Description</h2>
+            {% if image.longdesc %}
+              <details>
+                <summary>Image Description</summary>
+            {% endif %}
+            <p><!--<span style="font-weight: bold;">Image description:</span> -->{{ image.desc | safe }}<!-- <span style="font-weight: bold;">End ID.</span>--></p>
+            {% if image.longdesc %}
+              </details>
+            {% endif %}
+        {% if image.warning %}</details>{% endif %}
+
+        {% if image.comment %}
+        <h2 id="commentary">{#{{ whoseCommentary }} #}Commentary</h2>
+          <p>{{ image.comment | safe }}</p>
+        {% endif %}
+
+        {% set previousThing = collections[pagination.data] | getNextCollectionItem(page) %}
+        {% set nextThing = collections[pagination.data] | getPreviousCollectionItem(page) %}
+        {% include "partials/nextprev.html" %}
+
+{% endblock %}
+
+{% if image.metadata %}
+{% block sidebarRight %}
+<div id="sidebarRight">
+    <aside aria-labelledby="metadata">
+
+
+
+
+
+<h2 id="metadata">Metadata</h2>
+      <dl>
+      <!-- DATE -->
+      {%- if image.metadata.date %}
+        <dt>Date:</dt>
+        <dd><time datetime="{{ newDate | isoDate }}">{{ newDate | readableDate }}</time></dd>
+      {%- endif %}
+      <!-- TYPE (remove?) -->
+      {# {% if image.metadata.type %}
+        <dt>Type:</dt>
+        <dd>
+        {% set comma = joiner() %}
+        {%- for types in image.metadata.type -%}
+          {{ comma() }} {{ types }}
+        {%- endfor -%}
+        </dd>
+      {% endif %} #}
+      <!-- PATTERN(S) -->
+      {% if image.metadata.pattern %}
+        <dt>Pattern Used:</dt>
+        <dd><a href="{{ image.metadata.pattern.link }}">{{ image.metadata.pattern.name }}</a>{% if image.metadata.pattern.ravelry %} (<a href="{{ image.metadata.pattern.ravelry }}">Ravelry</a>){% endif %}</dd>
+      {% endif %}
+      {% if image.metadata.patterns %}
+        <dt>Patterns Used:</dt>
+        {%- for name in image.metadata.patterns.names -%}
+          <dd><a href="{{ image.metadata.patterns.links[loop.index0] }}">{{ image.metadata.patterns.names[loop.index0] }}</a></dd>
+        {%- endfor -%}
+      {% endif %}
+      <!-- PALLETTE(S) -->
+      {% if image.metadata.palette %}
+        <dt>Palette Used:</dt>
+        <dd><a href="{{ image.metadata.palette.link }}">{{ image.metadata.palette.name }}</a></dd>
+      {% endif %}
+      <!-- TAGS / KEYWORDS / FOLDERS -->
+      {% if image.metadata.tags and image.metadata.tags != "" %}
+        <dt>Keywords:</dt>
+        <dd>
+        {% set comma = joiner() %}
+        {%- for tag in image.metadata.tags -%}
+          {{ comma() }} {{ tag }}
+        {%- endfor -%}
+        </dd>
+      {% endif %}
+      </dl>
+      {% if image.metadata.tags and image.metadata.tags != "" %}
+      <p class="translucent smaller">(Keywords are currently just for <abbr title="Search Engine Optimization">SEO</abbr>, gallery tags/folders are still a work in progress.)</p>
+      {% endif %}
+        </dl>
+    </aside>
+</div>
+{% endblock %}
+{% endif %}

@@ -1,0 +1,27 @@
+---
+title: "Craft Gallery"
+layout: gallery-index.html
+pagination:
+  data: crafts
+  size: 12
+  alias: previewimage
+  reverse: true
+permalink: "{% if pagination.pageNumber == 0 %}{{ parentFolder }}/index.html{% endif %}{% if pagination.pageNumber > 0 %}{{ parentFolder }}/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
+eleventyComputed:
+  tabTitle: "{{ title }}{% if pagination.pageNumber > 0 %} - Page {{ pagination.pageNumber + 1 }}{% endif %}"
+  subtitle: "Page {{ pagination.pageNumber + 1 }} of {{ pagination.pages.length }}."
+  eleventyNavigation:
+    key: "{{ title }}"
+    order: 3
+    excerpt: Various crafts I've made. Including knitting, crochet, resin, and kandi!
+showPages: true
+---
+
+<div class="box">
+  <p>
+    {{ eleventyNavigation.excerpt }}
+  </p>
+  <p>
+    Confused about the words I use to describe my kandi projects? Check out my <a href="/crafts/glossary/">kandi glossary</a>.
+  </p>
+</div>

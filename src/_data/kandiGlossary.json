@@ -1,0 +1,75 @@
+[
+	{
+	  "term": "kandi",
+	  "definition": "An accessory (usually a bracelet) made from kandi beads."
+	},
+	{
+	  "term": "kandi beads",
+	  "definition": "Also known as \"pony beads\". Large, colorful, plastic beads often used for children's arts and crafts."
+	},
+	{
+	  "term": "perler beads",
+	  "definition": "Also known as \"fuse beads\". Very small plastic beads that can be melted together to create a larger piece. Some people use them to create custom charms for their kandi."
+	},
+	{
+	  "term": "single",
+	  "definition": "A bracelet made out of kandi beads and a single, short strand of string. A typical kandi friendship bracelet.",
+	  "image": "/assets/images/crafts/fruit_perler_singles.jpg",
+	  "alt": "Six kandi singles with fruit-themed perler charms attached to them.",
+	  "caption": "A bunch of kandi singles with perler bead charms."
+	},
+	{
+	  "term": "cuff",
+	  "definition": "An overarching term for more complex kandi bracelets. Typically used to refer to bracelets with 3 or more rows of beads."
+	},
+	{
+	  "term": "multistitch cuff",
+	  "definition": "A type of kandi cuff created by starting with a kandi single, and then layering new rows of beads on top of it by weaving a new bead into the top of every other bead. This creates an offset, brick-like pattern, with the beads poking out at the top and bottom of the cuff. This type of cuff is worked top-to-bottom, or bottom-to-top, and the holes of the beads are facing the sides.",
+      "image": "/assets/images/crafts/creeper_cuff1.jpg",
+	  "alt": "A multistitch cuff based off of a creeper from Minecraft.",
+	  "caption": "A multistitch cuff."
+	},
+	{
+	  "term": "peyote cuff",
+	  "definition": "A type of kandi cuff similar to the multistitch cuff, but with some key differences. It shares the same offset, brick-like pattern, but the tops and bottoms of a peyote cuff are flat. The beads poke out of the sides instead, which can be hidden by stitching the ends together. This type of cuff is worked left-to-right, or right-to-left, and the holes of the beads are facing the top and bottom.",
+      "image": "/assets/images/crafts/nyancat_cuff_front.jpg",
+	  "alt": "A peyote cuff based off of Nyan Cat.",
+	  "caption": "A peyote cuff."
+	},
+	{
+	  "term": "x-base cuff",
+	  "definition": "A type of kandi cuff created by starting with a kandi single, and then weaving in sections of three beads to create a triangle. When these triangles are layered on top of each other they look like the letter X. X-base cuffs are often the base for more advanced kandi cuffs. When an x-base cuff has a certain amount of X's visible, we say it's that many X's tall (ex: \"My cuff is 3 X's tall\").",
+      "image": "/assets/images/crafts/clear_rainbow_cuff.jpg",
+	  "alt": "An x-base cuff that uses transparent and rainbow beads.",
+	  "caption": "A basic x-base cuff. The beads in the center create multiple X-shaped intersections."
+	},
+	{
+	  "term": "rotating cuff",
+	  "definition": "Also known as a \"rotator\". A kandi cuff containing two parts: The thinner base cuff, and a wider bracelet or cuff that goes around it. The wider part can be freely rotated around the base, hence the name. The base cuff usually has \"bumpers\" on them, to keep the wider part from sliding off.",
+      "image": "/assets/images/crafts/barbie_cuff_exterior.jpg",
+	  "alt": "A pink and yellow rotating cuff.",
+	  "caption": "A rotating cuff. The smaller bracelet in the middle can rotate around the larger base cuff and the extra beads on the edges keep it from falling off."
+	},
+	{
+	  "term": "UFO cuff",
+	  "definition": "A type of x-base cuff that extends outwards, making it resemble a flying saucer or UFO.",
+      "image": "/assets/images/crafts/black_rainbow_ufo_cuff1.jpg",
+	  "alt": "A black and rainbow UFO cuff.",
+	  "caption": "A UFO cuff. If you look closely at the inside, you'll see that it uses an x-base cuff as a foundation."
+	},
+	{
+	  "term": "epic cuff",
+	  "definition": "An overarching term for kandi cuffs that are big, complex, or otherwise epic!"
+	},
+	{
+	  "term": "kandi charm",
+	  "definition": "A flat design made out of kandi beads. These come in many different shapes and sizes, and can be made using a variety of different techniques. These can't be worn on their own, but small charms are sometimes attached to bracelets, necklaces, or other accessories.",
+      "image": "/assets/images/crafts/misc_character_charms.jpg",
+	  "alt": "Seven kandi charms.",
+	  "caption": "A bunch of assorted kandi charms."
+	},
+	{
+	  "term": "bead buddy",
+	  "definition": "A flat kandi charm that resembles an animal or character. These are especially popular with young children and often turned into keychains or backpack clips."
+	}
+]
