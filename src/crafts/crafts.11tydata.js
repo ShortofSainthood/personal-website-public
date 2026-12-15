@@ -12,7 +12,7 @@ export default {
 	/* Some cool stuff! */
 	eleventyComputed: {
 		newDate: function (data) {
-			return new Date(data.date);
+			return new Date(data.dateCreated);
 		},
 		functionalDate: function (data) {
 			return new Date(data.date);

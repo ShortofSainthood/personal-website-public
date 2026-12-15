@@ -169,9 +169,13 @@ aside[aria-labelledby="metadata"] {
 <h2 id="metadata">Metadata</h2>
       <dl>
       <!-- DATE -->
-      {%- if image.metadata.date %}
+      {%- if image.metadata.dateCreated %}
         <dt>Date Created:</dt>
-        <dd><time datetime="{{ newDate | isoDate }}">{{ newDate | readableDate }}</time></dd>
+        <dd><time datetime="{{ newDate | isoDate }}">{{newDate | readableDate }}</time></dd>
+      {%- endif %}
+      {%- if image.metadata.date %}
+        <dt>Date Posted:</dt>
+        <dd><time datetime="{{ functionalDate | isoDate }}">{{ functionalDate | readableDate }}</time></dd>
       {%- endif %}
       <!-- TYPE (remove?) -->
       {# {% if image.metadata.type %}

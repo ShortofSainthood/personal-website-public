@@ -70,11 +70,11 @@ tabTitle: Home
 
 <div class="flexcontainer">
     <div id="changelog" class="box half">
-        <h2>{% lucide "megaphone" %}latest Site Update</h2>
+        <h2>{% lucide "megaphone" %}Latest Site Update</h2>
         {% include "partials/latest-update.html"%}
     </div>
     <div class="box half">
-        <h2>{% lucide "newspaper" %}latest Blog Post</h2>
+        <h2>{% lucide "newspaper" %}Latest Blog Post</h2>
         {% include "partials/latest-post.html"%}
     </div>
     <div class="box half">
@@ -82,7 +82,7 @@ tabTitle: Home
         <ol class="gallery">
         {% set parentFolder = "/crafts" %}
         {% set imageFolder = "/assets/images/crafts/" %}
-        {%- for previewimage in crafts | sort(true, true, "metadata.date") -%}
+        {%- for previewimage in crafts | sort(true, true, "metadata.dateCreated") -%}
         {%- if loop.index0 < 1 -%}
         {% include "partials/gallery-img.html" %}
         {%- endif -%}

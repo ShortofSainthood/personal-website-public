@@ -6,8 +6,8 @@
 		"alt": ["Mug cozy wrapped around a glass as seen from the front.","mug cozy wrapped around a glass as seen from the side.","mug cozy wrapped around a mug as seen from the right side.","mug cozy wrapped around a mug as seen from the left side.","mug cozy laid out on a table"],
 		"comment": "I talked a little bit about how I made this in my blog post <a href=\"/blog/posts/2025-03-26-knitting.md\">\"Mini Knitting Showcase\"</a>. It was my first (and so far, last) time ever cable knitting. I ended up giving it to friend who drinks a lot of tea.</p><p>For some reason I have strong memories of watching Detroiters while making this, lol. You should probably watch Detroiters too. It's a very good (and underrated) show!</p>",
 		"metadata": {
-			"date": "2025-03-17",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-03-17",
+			"date": "2026-12-09",
             "type": ["knitting", "fiber art"],
             "tags": ["knitting", "cable knitting","mug cozy"],
 			"pattern": {
@@ -23,8 +23,8 @@
 		"alt": ["My first batch of catnip bunnies.", "My second batch of catnip bunnies.", "Rejects from my second batch.", "Bonus rainbow catnip bunny.", "A black capnip bunny with a white skull embroidered on it.", "A catnip bunny before its been stuffed."],
 		"comment": "I talked a little bit about how I made these in my blog post <a href=\"/blog/posts/2025-03-26-knitting.md\">\"Mini Knitting Showcase\"</a>.",
 		"metadata": {
-			"date": "2025-03-17",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-03-17",
+			"date": "2026-12-09",
             "type": ["knitting", "fiber art"],
             "tags": ["knitting", "catnip bunny", "catnip bunnies", "cat toys", "pet toys"],
 			"pattern": {
@@ -40,8 +40,8 @@
 		"alt": ["Five red kandi singles."],
 		"comment": "Some bracelets I made last April for autism awareness/acceptance month.",
 		"metadata": {
-			"date": "2025-04-01",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-04-01",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","autism","autism awareness","autism acceptance","autism advocacy","autism pride","#RedInstead","Red Instead","disability","neurodiversity"]
 		}
@@ -52,8 +52,8 @@
 		"desc": "A photo of eight trans-pride-themed kandi singles laid out on a table. They all use a mix of opaque, shiny, and glittery beads. The colors are based off of the transgender pride flag. They all have white letter beads with black letters on them. The letter beads spell out phrases like \"ally\", \"support trans kids\", \"support trans youth\", and \"protect trans kids\".",
 		"alt": ["Eight trans-pride-themed kandi singles."],
 		"metadata": {
-			"date": "2025-04-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-04-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","pride","LGBT","LGBTQ","transgender","LGBT ally","protect trans youth","protect trans kids"]
 		}
@@ -64,8 +64,8 @@
 		"desc": "A photo of seven pride-themed kandi singles laid out on a table. They all use opaque beads and the colors are based off of variants of the rainbow pride flag. Most of them have extra black and brown beads to represent the Philadelphia pride flag. Some include extra light blue, pink and white beads to represent the trans flag. They all have white letter beads with black letters on them. The letter beads spell out phrases like \"ally\", \"protect LGBTQ kids\", and \"support LGBTQ youth\". On some of them, \"LGBTQ\" stands out from the rest of the words by using colorful letter beads instead of white ones.",
 		"alt": ["Seven pride-themed kandi singles."],
 		"metadata": {
-			"date": "2025-04-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-04-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","pride","LGBT","LGBTQ","gay","LGBT ally","protect gay kids","protect LGBT kids","protect LGBTQ kids","rainbow"]
 		}
@@ -77,8 +77,8 @@
 		"alt": ["Black crocheted penguin push."],
         "comment": "Made as a gift for a friend who was going through a tough time in her life. It didn't come out very well though, and I thought my friend deserved better, so I redid it with better yarn immediately afterwards, lol.",
 		"metadata": {
-			"date": "2025-05-18",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-05-18",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "amigurumi", "penguins", "Wobbles", "gift"],
 			"pattern": {
@@ -94,8 +94,8 @@
 		"alt": ["Blue crocheted penguin push."],
         "comment": "Another gift for my friend, and a redo of the first Wobbles penguin I made.",
 		"metadata": {
-			"date": "2025-05-18",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-05-18",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "amigurumi", "penguins", "Wobbles", "gift"],
 			"pattern": {
@@ -111,8 +111,8 @@
 		"alt": ["A tapestry crochet swatch with a penguin and the trans flag on it."],
         "comment": "Made as a gift for my friend who loves penguins. I never see people do tapestry crochet with chenille yarn, so I thought that'd be a fun thing to try out.",
 		"metadata": {
-			"date": "2025-04-28",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-04-28",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "crochet swatches", "tapestry", "tapestry crochet", "penguins", "LGBT", "LGBTQ", "transgender", "gift"]
 		}
@@ -124,8 +124,8 @@
 		"alt": ["Crocheted mesh bag on a table.", "Crocheted mesh bag next to a larger cloth shopping bag."],
         "comment": "No offense to the person who made this pattern, but to be honest I was a little disappointed with the results. I followed the instructions for the large bag and it still came out really small. Maybe I was using the wrong size hook/yarn? They <em>do</em> expand a little when they're filled, but they're still a lot smaller than typical grocery bags. Considering how much time it took and how much yarn it uses, I just don't think it's worth making/using them over a regular reusable shopping bag.",
 		"metadata": {
-			"date": "2025-05-14",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-05-14",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "mesh", "bag", "grocery bag", "produce bag"],
 			"pattern": {
@@ -141,8 +141,8 @@
 		"alt": ["Three crocheted sunflower coasters."],
         "comment": "Made for my mom as a Mother's Day gift.",
 		"metadata": {
-			"date": "2025-05-18",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-05-18",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "coasters", "flowers", "sunflowers", "gift"]
 		}
@@ -153,8 +153,8 @@
 		"desc": "A photo of three tapestry crochet swatches laid out on a table. The one on the left is based off of Mario's idle sprite from the original Super Mario Bros game over a sky blue background. The one on the top right is based off of a sprite of the Annoying Dog from Undertale. Lastly, the one on the bottom right is a crocheted version of the progress pride flag.",
 		"alt": ["Three tapestry crochet swatches."],
 		"metadata": {
-			"date": "2025-05-18",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-05-18",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "crochet swatches", "tapestry", "tapestry crochet", "Super Mario Bros", "Super Mario Brothers", "Undertale", "Annoying Dog", "LGBT", "LGBTQ", "gay"]
 		}
@@ -166,8 +166,8 @@
 		"alt": ["Front of crochet platypus plush.", "Side view of crochet platypus plush.", "three-quarter view of crochet platypus plush."],
         "comment": "One of the first amigurumi plushes I ever made. I used thread to sew the parts together instead of yarn because I didn't know how to properly assemble amigurumi yet.",
 		"metadata": {
-			"date": "2025-05-18",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-05-18",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "amigurumi", "platypus"],
 			"pattern": {
@@ -183,8 +183,8 @@
 		"alt": ["A trans-themed rotating cuff next to a rainbow-themed rotating cuff.", "Close up of the trans-themed rotating cuff.", "Close up of the rainbow-themed rotating cuff."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "kandi cuff", "x-base cuff", "UFO cuff", "rotating cuff", "rotator cuff", "pride","LGBT","LGBTQ", "gay", "transgender", "rainbow"]
 		}
@@ -196,8 +196,8 @@
 		"alt": ["Exterior/front of the rotator cuff.", "Interior of the rotator cuff."],
 		"comment": "This is one of the first rotating kandi cuffs that I ever made. I originally made it as a test. I just used whatever color beads I had the most of and had planned to take it apart when I was done with it. But my mom saw it while I was working on it and told me it was too nice to destroy. She kept calling it \"the Barbie bracelet\" because the pink reminded her of Barbie. Once you name something you get attached to it, and I didn't want to disappoint my mom, so the \"Barbie bracelet\" is here to stay!</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","x-base cuff","rotator cuff","rotating cuff","Barbie"]
 		}
@@ -209,8 +209,8 @@
 		"alt": ["Rainbow infinity cuff propped up.", "Rainbow infinity cuff laid down."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "kandi cuff", "x-base cuff", "neurodiversity", "rainbow infinity"]
 		}
@@ -222,8 +222,8 @@
 		"alt": ["Clear and rainbow x-base kandi cuff."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","x-base cuff","rainbow","transparent","clear"]
 		}
@@ -235,8 +235,8 @@
 		"alt": ["Front of the Garfield cuff.", "Back of the Garfield cuff."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi", "perler"],
             "tags": ["kandi","kandi cuff","x-base cuff","rotator cuff","rotating cuff","Garfield","perler beads","fuse beads"],
 			"pattern": {
@@ -252,8 +252,8 @@
 		"alt": ["Front of the Nyan Cat cuff.", "Back of the Nyan Cat cuff."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","peyote cuff","Nyan Cat","cats","rainbow"],
 			"pattern": {
@@ -269,8 +269,8 @@
 		"alt": ["Creeper cuff standing up.","Creeper cuff laid down."],
         "comment": "This is one of the first multi stitch cuffs I ever made. It turned out to be slightly too small for me, though, so I can't wear it without also wearing gloves or long sleeves underneath, or else it leaves impressions on my skin.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","multistitch cuff","Minecraft","creeper"],
 			"pattern": {
@@ -286,8 +286,8 @@
 		"alt": ["A black and rainbow UFO kandi cuff.", "An alternate angle of the black and rainbow UFO kandi cuff."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","x-base cuff","UFO cuff","rainbow","neon"]
 		}
@@ -299,8 +299,8 @@
 		"alt": ["Three kandi cuffs."],
         "comment": "Some miscellaneous kandi that I wanted to share, but didn't feel like taking individual photos of.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","x-base cuff","peyote cuff","flower cuff","sunflowers","rainbow"]
 		}
@@ -312,8 +312,8 @@
 		"alt": ["Patrick-themed kandi cuff propped up.", "Patrick-themed kandi cuff laid down."],
         "comment": "I tried to make a rotating single in the middle that said something like \"Is mayonnaise an instrument?\" but for whatever reason no bracelet I put in it wanted to rotate smoothly. I assume it's because of the star beads on the bumpers jutting out.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","x-base cuff","rotator cuff","rotating cuff","SpongeBob SquarePants","Patrick Star"]
 		}
@@ -325,8 +325,8 @@
 		"alt": ["Eleven pride-flag-themed kandi cuffs."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi cuff","multistitch cuff","peyote cuff","pride","LGBT","LGBTQ","gay","lesbian","bisexual","transgender","genderfluid","nonbinary","aromantic","asexual","LGBT ally","rainbow"]
 		}
@@ -338,8 +338,8 @@
 		"alt": ["Fourteen pride-flag-themed kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","pride","LGBT","LGBTQ","gay","lesbian","bisexual","transgender","nonbinary","genderfluid","agender","gay bear","bear (gay culture)","asexual","aromantic","LGBT ally","rainbow"]
 		}
@@ -351,8 +351,8 @@
 		"alt": ["Two trans-pride-themed kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","pride","transgender","trans4trans","t4t","trans joy"]
 		}
@@ -364,7 +364,8 @@
 		"alt": ["Pride kandi singles on my wrist as seen from the front.", "Pride kandi singles on my wrist as seen from the back.", "Pride kandi singles laid out on a table."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-05",
+			"dateCreated": "2025-06-05",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","pride","LGBT","LGBTQ","gay","rainbow"]
 		}
@@ -376,8 +377,8 @@
 		"alt": ["Four trans-themed, paw-shaped kandi charms."],
         "comment": "I ended up turning these into keychains.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi charm","peyote charm","paws","pawprints","transgender","nonbinary"]
 		}
@@ -389,8 +390,8 @@
 		"alt": ["Ten pride-themed kandi squares."],
         "comment": "After taking this photo I added some extra string to turn them into keychains.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi charm","kandi square","pride","LGBT","LGBTQ","gay","lesbian","bisexual","transgender","nonbinary","genderfluid","agender","asexual","aromantic","LGBT ally","rainbow"]
 		}
@@ -402,8 +403,8 @@
 		"alt": ["Seven kandi stars."],
 		"comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi charm","kandi star","pride","LGBT","LGBTQ","transgender","nonbinary"]
 		}
@@ -415,8 +416,8 @@
 		"alt": ["Front of the kandi pokéball.", "Top-down view of the kandi pokéball."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "3D kandi", "Nintendo", "Pokémon", "pokéball"],
 			"pattern": {
@@ -432,8 +433,8 @@
 		"alt": ["Seven small kandi charms."],
         "comment": "Pretty sure I used a pattern for a couple of these, will double check later. I think the penguin one might have gotten deleted?</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi charm","kandi flat charm","Garfield","SpongeBob SquarePants","Hello Kitty","Kitty White","Sanrio","penguins","aliens"]
 		}
@@ -445,8 +446,8 @@
 		"alt": ["Side view of the kandi goldfish.", "Top-down view of the kandi goldfish.", "Front of the kandi goldfish."],
         "comment": "A while back I borrowed a book from the library that included a tutorial on how to make a 3D goldfish using seed beads. I thought I could recreate it using kandi beads, since the pattern seemed very similar to peyote patterns I've followed before, but it came out very wonky looking.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "3D kandi", "fish", "goldfish"]
 		}
@@ -458,8 +459,8 @@
 		"alt": ["Pink and red lizard bead buddy."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "bead buddy", "lizard"]
 		}
@@ -471,8 +472,8 @@
 		"alt": ["Two possum bead buddies."],
 		"comment": "Could've sworn I used a tutorial to make these, but I seem to find it now. Will double check later.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","bead buddy","bead buddies","possums","opossums"]
 		}
@@ -484,8 +485,8 @@
 		"alt": ["Seven kandi flat charms"],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi charm","kandi flat charm","peyote charm","skull","Space Invaders","aliens","sharks","peeps","Garfield"],
 			"patterns": {
@@ -517,8 +518,8 @@
 		"alt": ["Three solid color kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "pink", "purple", "blue"]
 		}
@@ -530,8 +531,8 @@
 		"alt": ["Three Brat-themed kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","Charli xcx","Brat","Brat Summer"]
 		}
@@ -543,8 +544,8 @@
 		"alt": ["Three Breaking Bad/Better Call Saul-themed kandi singles."],
         "comment": "The colors were based off of the logos for the TV shows, and the outfit Jesse is wearing in the episode where he shouts \"Yeah bitch!!!\".</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi"]
 		}
@@ -556,8 +557,8 @@
 		"alt": ["Six My-Little-Pony-themed kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "My Little Pony", "My Little Pony: Friendship is Magic", "MLP:FiM", "Twilight Sparkle", "Rainbow Dash", "Pinkie Pie", "Rarity", "Fluttershy", "Applejack", "elements of harmony"]
 		}
@@ -569,8 +570,8 @@
 		"alt": ["Six fruit-themed kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi", "perler"],
             "tags": ["kandi", "kandi single", "perler beads","fruit", "oranges", "lemons", "limes", "strawberries", "watermelon", "grapes"]
 		}
@@ -582,8 +583,8 @@
 		"alt": ["Seven Undertale-themed kandi singles."],
         "comment": "Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.</p><p><strong>Edit 2026-12-09:</strong> Just wanted to point out that I made these <em>before</em> Chapter 5 of Deltarune came out, lol.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi", "perler"],
             "tags": ["kandi", "kandi single", "perler beads", "Undertale", "human souls"]
 		}
@@ -595,8 +596,8 @@
 		"alt": ["Five assorted kandi singles."],
         "comment": "A handful of random kandi singles that I couldn't fit anywhere else.</p><p>Keep in mind that the date in the metadata is based on when the photo was taken, <em>not</em> necessarily when the craft was created. The kandi in this photo may be several months to a year older than the date listed.",
 		"metadata": {
-			"date": "2025-06-06",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-06-06",
+			"date": "2026-12-09",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "100 gecs", "Dumbest Girl Alive", "Minecraft", "creeper", "Super Mario Bros", "Super Mario Brothers", "yoshi", "pizza"]
 		}
@@ -608,8 +609,8 @@
 		"alt": ["The front of the granny square cardigan.", "The back of the granny square cardigan."],
         "comment": "A birthday gift for my dad. This one took me <em>forever</em> (about two months), but I'd say it was pretty worth it in the end. It was my first time ever crocheting something this big/complex. I'm pretty proud of myself, to be honest.</p><p>Sorry these are the best photos I have of it. My bed was the only surface big enough to fit it when it's laid out, but it's kind of hard to see it when it's against my floral bedspread.",
 		"metadata": {
-			"date": "2025-09-23",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-09-23",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "granny squares", "cardigan", "sweater", "gift"],
 			"pattern": {
@@ -627,8 +628,8 @@
 	  "type": "kandi",
 	  "comment": "I passed these out to trick-or-treaters (along with candy, of course) last Halloween. I think they really liked it!",
 	  "metadata": {
-			"date": "2025-10-31",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-10-31",
+			"date": "2026-12-09",
 			"type": ["kandi"],
             "tags": ["kandi","kandi single","kandi charm","Halloween","holidays"]
 		}
@@ -640,8 +641,8 @@
 	  "alt": ["Front of the crochet Luigi plush.", "Side view of the Crochet Luigi plush.", "Back of the Crochet Luigi plush."],
 	  "comment": "A gift for my sister, who's a <em>massive</em> Luigi fan.</p><p>I screwed up on the assembly a little bit. I didn't realize that you were supposed to pull the hat down and around his head all the way when attaching it, I just placed it on the very top of his head. Since the placement of the hair and sideburns follows the placement of the hat, our Luigi has a bit of a receding hairline. That's okay, though. It just makes him even more unique <3.",
 	  "metadata": {
-			"date": "2025-11-09",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-11-09",
+			"date": "2026-12-09",
 			"type": ["crochet", "fiber art"],
             "tags": ["crochet","amigurumi","Luigi","Super Mario Bros","Super Mario Brothers","Nintendo", "gift"],
             "pattern": {
@@ -658,8 +659,8 @@
 	  "type": "crochet",
 	  "comment": "Made by request for my sister.",
 	  "metadata": {
-			"date": "2025-11-13",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-11-13",
+			"date": "2026-12-09",
 			"type": ["crochet", "fiber art"],
             "tags": ["crochet","hat","bucket hat","frogs", "requested"],
 			"pattern": {
@@ -675,8 +676,8 @@
 		"alt": ["Front of the green Labubu.", "Three-quarter view of the green Labubu."],
         "comment": "I felt left out that I was the only person at my workplace without a Labubu, but also I didn't want to spend a bunch of money on a <em>real</em> Labubu, so I made my own!",
 		"metadata": {
-			"date": "2025-11-30",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-11-30",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet","amigurumi","labubu","lafufu"],
 			"pattern": {
@@ -692,8 +693,8 @@
 		"alt": ["Front of the blue Labubu.", "Side view of the blue Labubu.", "Back of the blue Labubu."],
         "comment": "Commissioned by one of my coworkers. She saw the Labubu I made for myself and asked for one of her own.</p><p>I think I overstuffed mine, which made the assembly process annoying because my needle couldn't poke through all the stuffing, so I tried to \"understuff\" this one a little bit. The face is a little flatter than I would've liked, but other than that I think it turned out pretty well.",
 		"metadata": {
-			"date": "2025-12-08",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-12-08",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet","amigurumi","labubu","lafufu","requested"],
 			"pattern": {
@@ -709,8 +710,8 @@
 		"alt": ["Crochet penguin plush wearing hat.", "Crochet penguin plush without its hat."],
         "comment": "A holiday gift for my penguin-loving friend! I think it really shows off how far I've come at crochet, if you compare it to the other penguin pushies I've crocheted for her in the past.",
 		"metadata": {
-			"date": "2025-12-26",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2025-12-26",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "amigurumi", "penguins", "hat", "gift"],
 			"pattern": {
@@ -727,8 +728,8 @@
 		"alt": ["Closed crochet hook holder.", "Open crochet hook holder."],
         "comment": "I'm glad I took these pictures when I did, because I accidently spilt coffee on it right after and now half of the white bits are tan.",
 		"metadata": {
-			"date": "2026-01-04",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2026-01-04",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "bag", "hook case"],
 			"pattern": {
@@ -744,8 +745,8 @@
 	  "alt": ["Four crocheted, pawprint-shaped coasters."],
 	  "comment": "A little last minute holiday gift for some friends. They're supposed to be cat paws, but I guess they could belong to any animal. The ones with the color-shifting yarn remind me of cats with mottled toe beans.",
 	  "metadata": {
-			"date": "2026-01-04",
-			"datePosted": "2026-12-09",
+			"dateCreated": "2026-01-04",
+			"date": "2026-12-09",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet","coasters","pawprints","paws","cats", "gift"],
             "pattern": {
@@ -762,8 +763,8 @@
 	  "alt": ["Red and white striped scarf folded on a table."],
 	  "comment": "The pattern was one of those free ones that sometimes comes in the back of yarn wrappers. I don't think I have it saved, unfortunately. But it was <em>really</em> basic, literally just sc1 then ch1 over and over again for every row. It's probably not hard to find something similar if you need it.",
 	  "metadata": {
-			"date": "2026-01-18",
-			"datePosted": "2026-12-14",
+			"dateCreated": "2026-01-18",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "moss stitch", "scarf"]
 		}
@@ -775,8 +776,8 @@
 	  "alt": ["Sunflower granny square bag close up.", "Sunflower granny square bag from afar."],
 	  "comment": "Made as a gift for my grandma! She considers it a good luck charm and takes it with her to places where she thinks she'll need extra luck.</p><p>I didn't have any D Rings, so I kind of improvised with attaching the straps. I attached my yarn to the opening of the bag, continuing doing a round of sc, then when I reached where the two sides connected did something like ch15, skip the next 10 sc, continue sc. Then the next round I just sc into those chains I made eariler. It's not the most eligant solution, but it works!</p>WIP photos can be seen in my <a href=\"/blog/2026-02-28-febuary-recap/#going-out-and-making-things\">February 2026 recap post</a>.<p>",
 	  "metadata": {
-			"date": "2026-02-17",
-			"datePosted": "2026-12-14",
+			"dateCreated": "2026-02-17",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "bag", "crossbody bag", "purse", "sunflowers", "gift"],
 			"pattern": {
@@ -801,8 +802,8 @@
 		],
 	  "comment": "Love this yarn, wish I had more of it!</p><p>Made these some time in/around March 2026, can't remember the exact date.",
 	  "metadata": {
-			"date": "2026-03-01",
-			"datePosted": "2026-12-14",
+			"dateCreated": "2026-03-01",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "gloves", "fingerless gloves", "rainbow"],
             "pattern": {
@@ -819,8 +820,8 @@
 	  "alt": ["Yellow smiley face kandi singles.", "Silver smiley face kandi singles."],
 	  "comment": "I had a lot of these smiley face beads just laying around so I thought it'd be fun to make some kandi singles based around them. The silver ones where kind of a challenge to work with because people don't really think of neutral colors as being happy colors.",
 	  "metadata": {
-			"date": "2026-05-03",
-			"datePosted": "2026-12-14",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "smiley faces", "joy", "smile", "happiness"]
 		}
@@ -832,7 +833,8 @@
 	  "alt": ["four orange and white kandi singles."],
 	  "comment": "Wanted to do something with my surplus of orange beads and white heart beads. I don't love these, but I don't hate them either. The colors kind of remind me of orange creamsicle.",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single"]
 		}
@@ -843,7 +845,8 @@
 	  "desc": "Three photos of various pride-themed kandi singles laid out on a table.</p><p>The first one shows nine singles, each one based off of a different LGBT pride flag and letter beads that spell out \"pride\". From top to bottom, left to right: progress pride, 8-striped Gilbert Baker flag, Philadelphia pride flag, lesbian, nonbinary, pansexual, aromantic, asexual, and aroace.</p><p>The second photo shows two singles. One says \"demiboy\" and uses gray, light blue, and star-shaped beads. The other says \"demigirl\" and uses gray, light pink, and flower-shaped beads.</p><p>The third and final photo shows four singles based off of the progress pride, transgender, and nonbinary pride flags that have letter beads that spell out \"ally\".",
 	  "alt": ["Nine pride-themed kandi singles.", "Demiboy and demigirl kandi singles.", "Four LGBT ally kandi singles"],
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["kandi"],
             "tags": ["kandi","kandi single","pride","LGBT","LGBTQ","gay","lesbian","pansexual","transgender","nonbinary","asexual","aromantic","demigirl","demiboy","LGBT ally","rainbow"]
 		}
@@ -855,7 +858,8 @@
 	  "alt": ["Six trans pride-themed kandi singles.", "Three nonbinary pride-themed kandi singles."],
 	  "comment": "",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "pride", "LGBT","LGBTQ","transgender","nonbinary","protect trans kids"]
 		}
@@ -867,7 +871,8 @@
 	  "alt": ["Three transgender pride-themed kandi singles."],
 	  "comment": "",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "pride", "LGBT","LGBTQ","transgender","protect the dolls"]
 		}
@@ -889,7 +894,8 @@
 		],
 	  "comment": "I actually made these years ago, I just didn't bother doming them untill now, lol. Pretty sure some of these are some of the first resin pieces I ever made, actually.",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "candy", "candy canes", "Christmas"]
 		}
@@ -911,7 +917,8 @@
 		],
 	  "comment": "My first attempt at making resin badges/pins!</p><p>These are kind of fails, honestly. The trans pins were supposed to be the colors of the trans flag, but I guess the pink was \"eaten\" by the other colors (you can still see the pink glitters though!). Same with the gay pride one. I used all the rainbow colors but the cooler colors ended up overtaking the warmer colors, and the green and blue mixed together to make teal.",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "pride","LGBT","LGBTQ","gay","transgender"]
 		}
@@ -923,7 +930,8 @@
 	  "alt": ["Four resin pieces shaped like a rabbits bottom."],
 	  "comment": "I expected the gray paint on the feet to be <em>much</em> lighter when I was applying it to the mold. Maybe I didn't mix the colors right? I also feel like I could have done a better job making the paint look neat.</p><p>I ended up turning these into magnets.",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "rabbits", "bunnies", "spring", "Easter"]
 		}
@@ -935,7 +943,8 @@
 	  "alt": ["Six resin penguins on a table.", "Closeup of the blue resin penguin.", "Closeup of the purple resin penguin."],
 	  "comment": "I ended up turning the last two into magnets.",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "penguins"]
 		}
@@ -947,7 +956,8 @@
 	  "alt": ["Three paw-shaped resin pieces."],
 	  "comment": "These are <em>really</em> small. Like, roughly only an inch, maybe an inch and a half, tall. They're kind of hard to paint and air bubbles get stuck in them pretty easily.</p><p>I ended up turning these into magnets.",
 	  "metadata": {
-			"date": "2026-05-03",
+			"dateCreated": "2026-05-03",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin","paws","pawprints"]
 		}
@@ -959,7 +969,8 @@
 	  "alt": ["Front of the Master Gardener pin.", "Back of the Master Gardener pin."],
 	  "comment": "A Mother's Day gift for my mom, who loves gardening. I wish it didn't come out with so many air bubbles in it, especially those two really big ones by the letters, but other than that I think it came out exactly how I pictured it in my head!",
 	  "metadata": {
-			"date": "2026-05-08",
+			"dateCreated": "2026-05-08",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "pins", "gardening", "dahlias", "gift"]
 		}
@@ -981,7 +992,8 @@
 		],
 	  "comment": "I was brainstorming what to do with these square-shaped molds I bought and obviously doing something Minecraft related was a no-brainer. Minecraft is The Square Game™ after all. It also gave me an opportunity to practice placing my colors with intention, instead of just marbling them together or doing a dirty pour.",
 	  "metadata": {
-			"date": "2026-05-08",
+			"dateCreated": "2026-05-08",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "pins", "Minecraft", "chicken jockey"]
 		}
@@ -993,7 +1005,8 @@
 	  "alt": ["Three yellow resin pins on a table."],
 	  "comment": "I originally wanted to make sets like these for <em>all</em> the colors but I only ever finished this one lol.",
 	  "metadata": {
-			"date": "2026-05-08",
+			"dateCreated": "2026-05-08",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "yellow", "pins", "Lisa Frank"]
 		}
@@ -1005,7 +1018,8 @@
 	  "alt": ["Two resin pieces with holographic Grumpy Cat stickers."],
 	  "comment": "I've had these holographic Grumpy Cat stickers laying around for about a decade now and no real use for them, so I thought it'd be fun to try to use them with whatever resin I have leftover from my other projects. For some reason they looked like they cracked? Or like they're scratched? I've never had this happen to me before when using stickers with resin so I assume this is just because they're old/have been in storage for a long time. I was going to turn these into pins or magnets but now I'm not so sure.",
 	  "metadata": {
-			"date": "2026-05-08",
+			"dateCreated": "2026-05-08",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "cats", "Grumpy Cat"]
 		}
@@ -1013,11 +1027,11 @@
 	{
 	  "img": ["pineapple_resin_magnets.jpeg"],
 	  "title": "Pinapple Resin Magnets",
-	  "desc": "Nine pineapple-shaped resin magnets on a table. Each one klsdjflsdjf marbled orange, yellow, and white askldfjasldjf, glitter. The ???? green slightly transparent. glitter.",
+	  "desc": "A photo of nine pineapple-shaped resin magnets on a table. The base of each pineapple is marbled using light orange, yellow, and white resin and has circular and star-shaped gold glitter. The steam of the pineapples is green and ever so slightly transparent. No two magnets look exactly alike, each one has a slightly different proportion of colors.",
 	  "alt": ["Nine pineapple-shaped resin magnets on a table."],
-	  "comment": "A photo of nine pineapple-shaped resin magnets on a table. The base of each pineapple is marbled using light orange, yellow, and white resin and has circular and star-shaped gold glitter. The steam of the pineapples is green and ever so slightly transparent. No two magnets look exactly alike, each one has a slightly different proportion of colors.",
 	  "metadata": {
-			"date": "2026-05-08",
+			"dateCreated": "2026-05-08",
+			"date": "2026-12-14",
             "type": ["resin"],
             "tags": ["resin", "pineapples", "fruit", "magnets"]
 		}
@@ -1041,7 +1055,8 @@
 		],
 	  "comment": "Gift for my mom. Came out smaller than I was expecting.</p><p>For the life of me I can't seem to find the pattern I used, sorry.",
 	  "metadata": {
-			"date": "2026-06-29",
+			"dateCreated": "2026-06-29",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "hat", "sunhat", "gift"]
 		}
@@ -1053,7 +1068,8 @@
 	  "alt": ["crochet snail plush facing the viewer.", "left side of the crochet snail plush.", "right side of the crochet snail plush.", "crochet snail plush in front of some plants."],
 	  "comment": "Made as a gift for a friend, who has pet snails.",
 	  "metadata": {
-			"date": "2026-08-23",
+			"dateCreated": "2026-08-23",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "amigurumi", "snails", "gift"],
             "pattern": {
@@ -1070,7 +1086,8 @@
 	  "alt": ["A green and blue striped beanie."],
 	  "comment": "Made for my dad. I followed the adult sized pattern and it came out much longer than I expected.",
 	  "metadata": {
-			"date": "2026-09-23",
+			"dateCreated": "2026-09-23",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "hat", "gift"],
             "pattern": {
@@ -1087,7 +1104,8 @@
 	  "alt": ["Ten Hayley Williams-themed kandi singles."],
 	  "comment": "<p>Kandi singles I made for when I saw Hayley Williams live!!! I was hoping to trade with some other fans, but I didn't see anyone else with kandi/friendship bracelets there, so I ended up  just giving them away to some friends.</p><ul><li>\"watch me fall\", \"watch me fly\", and \"parachute\" are all a reference to <a href=\"https://www.youtube.com/watch?v=3ctZ0MuCFuk\">Parachute</a>. The colors are supposed to be based off of the sky.</li><li>\"glum\" and \"so glum\" are a reference to <a href=\"https://www.youtube.com/watch?v=iP3w2GvHNtw\">Glum</a>. The colors are inspired by the outfit she wore in the music video.</li><li>\"dead horse\" is a reference to <a href=\"https://www.youtube.com/watch?v=eIZkVaM-0K8\">Dead Horse</a>. The colors are based off those shots where she's in a white void with her hair dyed bright colors.</li><li>\"EDAABP\" is the acronym for \"Ego Death at a Bachelorette Party\". The first one is based off of the album cover art (and I guess by extension <em>all</em> the single artworks for the album) and the second one is based off <a href=\"https://www.youtube.com/watch?v=Bw72CQYfHvY\">the music video for the title track</a>, especially the part where she's at the karaoke bar with all the lights.</li><li>\"ice in my oj\" is a reference to <a href=\"https://www.youtube.com/watch?v=9mdX3OIuJrg\">Ice In My OJ</a> (duh!).</li><li>\"miss paramour\" is a reference to <a href=\"https://www.youtube.com/watch?v=YTUL3W1ociU\">Good Ol' Days</a>. Yes, she spells it \"paramour\", not \"paramore\" in the <a href=\"https://www.youtube.com/watch?v=MKtOT0E1YS8\">official lyric video</a></li></ul>",
 	  "metadata": {
-			"date": "2026-09-24",
+			"dateCreated": "2026-09-24",
+			"date": "2026-12-14",
             "type": ["kandi"],
             "tags": ["kandi", "kandi single", "Hayley Williams", "Ego Death at a Bachelorette Party", "EDAABP", "The Hayley Williams Show"]
 		}
@@ -1117,7 +1135,8 @@
 			"alt": "A crocheted, blue fingerless glove on my hand."
 		},
 	  "metadata": {
-			"date": "2026-10-23",
+			"dateCreated": "2026-10-23",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "gloves", "mittens", "gift"],
             "pattern": {
@@ -1134,7 +1153,8 @@
 	  "alt": ["crocheted fox hat close up.", "crocheted fox hat from slightly further away."],
 	  "comment": "A gift for my sister, who loves foxes and apparently doesn't have a lot of winterwear.</p><p>I used a 6.5mm hook instead of a 6mm one, and 4 wpi/worsted yarn instead of 5 wpi/bulky (didn't know people even used 5 wpi yarn, every pattern I've used up to this point has called for either 4 wpi or 6 wpi, never 5 wpi), so it's a bit looser than it's probably intended to be, but it still came out great!</p><p>I followed the adult size pattern, even with the bigger hook and it was still kind of small. If I ever make this again I'll probably add an extra round of increases, so it's a bit looser.",
 	  "metadata": {
-			"date": "2026-11-07",
+			"dateCreated": "2026-11-07",
+			"date": "2026-12-14",
             "type": ["crochet", "fiber art"],
             "tags": ["crochet", "hat", "fox", "foxes", "gift"],
             "pattern": {
