@@ -13,7 +13,7 @@
 @media only screen and (max-width: 1024px) {
   .gallery { grid-template-columns: 1fr 1fr 1fr; }
 }
-@media only screen and (max-width: 799px) {
+@media only screen and (max-width: /*799px*/ 699px) {
   .gallery { grid-template-columns: 1fr 1fr; }
 } 
 .gallery li	{	
@@ -120,6 +120,12 @@
   image-rendering: -moz-crisp-edges;
   image-rendering: crisp-edges;
 }
+
+/* For debugging, shows me which images still need alt text */
+.gallery img[alt=""], .gallery img:not([alt]) {
+    border: red solid 3px;
+}
+
 {% endcss %}
 
 <li class="galleryImg" id="{% if previewimage.title %}{{ previewimage.title | slugify}}{% else %}{{ loop.index }}{% endif %}">

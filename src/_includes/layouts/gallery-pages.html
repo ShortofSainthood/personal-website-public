@@ -170,7 +170,7 @@ aside[aria-labelledby="metadata"] {
       <dl>
       <!-- DATE -->
       {%- if image.metadata.date %}
-        <dt>Date:</dt>
+        <dt>Date Created:</dt>
         <dd><time datetime="{{ newDate | isoDate }}">{{ newDate | readableDate }}</time></dd>
       {%- endif %}
       <!-- TYPE (remove?) -->
@@ -186,7 +186,10 @@ aside[aria-labelledby="metadata"] {
       <!-- PATTERN(S) -->
       {% if image.metadata.pattern %}
         <dt>Pattern Used:</dt>
-        <dd><a href="{{ image.metadata.pattern.link }}">{{ image.metadata.pattern.name }}</a>{% if image.metadata.pattern.ravelry %} (<a href="{{ image.metadata.pattern.ravelry }}">Ravelry</a>){% endif %}</dd>
+        <dd><a href="{{ image.metadata.pattern.link }}">{{ image.metadata.pattern.name }}</a></dd>
+        {% if image.metadata.pattern.ravelry %}
+        <dd>(<a href="{{ image.metadata.pattern.ravelry }}">Ravelry</a>)</dd>
+        {% endif %}
       {% endif %}
       {% if image.metadata.patterns %}
         <dt>Patterns Used:</dt>

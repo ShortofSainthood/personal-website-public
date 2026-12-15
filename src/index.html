@@ -82,7 +82,7 @@ tabTitle: Home
         <ol class="gallery">
         {% set parentFolder = "/crafts" %}
         {% set imageFolder = "/assets/images/crafts/" %}
-        {%- for previewimage in crafts | reverse -%}
+        {%- for previewimage in crafts | sort(true, true, "metadata.date") -%}
         {%- if loop.index0 < 1 -%}
         {% include "partials/gallery-img.html" %}
         {%- endif -%}

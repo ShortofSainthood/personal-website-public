@@ -139,6 +139,7 @@ a:focus-visible { text-decoration: none; }
 }
 #container:has(#sidebarLeft, #sidebarRight) main/*, #container.wide main*/ {
   flex: 0 1 calc(var(--main-size) + (var(--content-padding) * 2));
+  margin: 0 auto;
 }
 
 /* styles apply if there's BOTH a right AND left sidebar, or if set to .very-wide */
@@ -1294,7 +1295,7 @@ span#breadcrumbs {
   }*/
 }
 /* smartphone size */
-@media only screen and (max-width: 799px) {
+@media only screen and (max-width: /*799px*/ 699px) {
   .half,
   .third,
   .twothird,
