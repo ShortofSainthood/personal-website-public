@@ -136,7 +136,7 @@ b.break::after {
                 {% endif %}
             </li>
         {% else %}
-            <li class="index-link"><a href="{{ index-link }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a></li>
+            <li class="index-link"><a href="{{ indexLink }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a></li>
         {% endif %}
     </ol>
     {% if layout == "blog-post.njk" %}

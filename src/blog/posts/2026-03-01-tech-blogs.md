@@ -1,5 +1,5 @@
 ---
-title: "Tech Stuff That (Doesn't) Interest(s) Me"
+title: "Tech Stuff That (Doesn't) Interest Me"
 date: 2026-03-01
 categories: ["blogging", "tech", "rant"]
 desc: "Technology-related blog topics that do and don't interest me"
@@ -30,7 +30,7 @@ The whole situation makes me feel like a hypocrite, because I've talked about te
 
 ---
 
-I've sat down and really thought about it. I made a list of tech-related topics that I like reading about and ones that I don't. There is nuance and overlap of course, and now I feel like even *more* of a hypocrite because [I've written about AI before](/blog/posts/2025-11-20-illusion-of-free-choice.md).
+I've sat down and really thought about it. I made a list of tech-related topics that I like reading about and ones that I don't. There is nuance and overlap of course, and now I feel like even *more* of a hypocrite because [I've written about AI before](/blog/2025-11-20-illusion-of-free-choice/).
 
 ## Stuff That Interests Me
 
