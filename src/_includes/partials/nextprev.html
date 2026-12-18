@@ -1,5 +1,20 @@
-{% css %}
-.nextprev :is(li.prev, li.next, li.indexlink) a[href]::after {
+latest{% css %}
+
+.nextprev {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--flex-gap) * 2);
+  justify-content: center;
+}
+.prev {flex: 0 1 calc(50% - var(--flex-gap)); }
+.next {flex: 0 1 calc(50% - var(--flex-gap)); }
+.index-link {flex: 0 1 calc(50% - var(--flex-gap));}
+.nextprev a {width: 100%;}
+.prev a {text-align: left; height: 100%;}
+.next a {text-align: right; height: 100%;}
+.index-link a {text-align: center;}
+
+.nextprev :is(li.prev, li.next, li.index-link) a[href]::after {
     content: "";
     display: block;
     position: absolute;
@@ -14,7 +29,7 @@ ol.nextprev {
     list-style: none;
 }
 
-li.prev, li.next, li.indexlink {
+li.prev, li.next, li.index-link {
     background: var(--bg-secondary);
     color: var(--text);
     border: 1px solid;
@@ -39,17 +54,17 @@ li.prev, li.next {
     border: none;
 }
 
-:is(li.prev, li.next, li.indexlink):has(a:focus-visible) {
+:is(li.prev, li.next, li.index-link):has(a:focus-visible) {
     outline: var(--focus-color) var(--focus-style);
     outline-offset: .2rem;
     z-index: 100;
     position: relative;
 }
-:is(li.prev, li.next, li.indexlink):has(a:hover, a:focus-visible) {
+:is(li.prev, li.next, li.index-link):has(a:hover, a:focus-visible) {
     border-color: var(--accent-primary);
     color: var(--accent-primary);
 }
-:is(li.prev, li.next, li.indexlink) a {
+:is(li.prev, li.next, li.index-link) a {
   outline: 0;
   text-decoration: none;
   color: inherit; /*maybe change to better tell difference between read and unread links*/
@@ -64,7 +79,7 @@ li.next, li.next a {
     text-align: left;
     height: 100%;
 }
-li.indexlink {
+li.index-link {
     text-align: center;
 }
 
@@ -86,6 +101,9 @@ b.break::after {
     li.prev, li.prev a, li.next, li.next a {
         text-align: center;
     }
+    .prev, .next, .indexlink {
+        flex: 1 1 calc(100% - var(--flex-gap));
+    }
 }
 
 {% endcss %}
@@ -102,7 +120,7 @@ b.break::after {
         <a href="{{ previousThing.url }}">{{ previousThing.data.title | safe }}</a>
         </li>{%- endif -%}</div>
         {% if isGallery == "true" %}
-            <li class="indexlink">
+            <li class="index-link">
                 {% if ((pagination.pageNumber + 1)/gallerySize) | round(0, "ceil") == 1 %}
                 {% if image.title %}
                     <a href="{{ parentFolder }}/index.html#{{ image.title | slugify }}">{% lucide "images", { "size": "20", "stroke-width": "2.5" } %} <b>Back to Gallery</b></a>
@@ -118,7 +136,7 @@ b.break::after {
                 {% endif %}
             </li>
         {% else %}
-            <li class="indexlink"><a href="{{ indexLink }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a></li>
+            <li class="index-link"><a href="{{ index-link }}">{% lucide "house", { "size": "20", "stroke-width": "2.5" } %} <b>Back to {{ thingIndex | title }}</b></a></li>
         {% endif %}
     </ol>
     {% if layout == "blog-post.njk" %}

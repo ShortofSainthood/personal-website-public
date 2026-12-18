@@ -37,7 +37,7 @@
   --link-visited: var(--color-purple);
   --focus-color: var(--text);
   --focus-style: solid 0.2rem;
-  --scrollbar: var(--text) var(--bg);
+  --scrollbar: var(--text) /*var(--bg)*/ var(--bg-secondary);
   --selection: var(--accent-primary);
   --mark: var(--color-yellow);
 }
