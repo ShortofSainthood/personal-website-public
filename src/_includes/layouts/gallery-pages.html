@@ -13,7 +13,8 @@ Sorry, it's the only way I could get the "Back to gallery" link to work the why 
 {% extends "layouts/base.njk" %}
 
 {% block content %}
-<style>
+{% css %}
+/* layouts/gallery-pages.html */
 #warningsummary {
   font-weight: bold;
   font-size: 1.2rem;
@@ -97,7 +98,7 @@ aside[aria-labelledby="metadata"] {
   font-size: 90%;
 }
 
-</style>
+{% endcss %}
 
 <!--<h1>
           {% if image.title %}{{ image.title }}{% else %}Image #{{ pagination.pageNumber + 1 }}{% endif %}

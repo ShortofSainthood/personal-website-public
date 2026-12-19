@@ -2,6 +2,7 @@
   /* BACKGROUND COLORS */
   --bg: light-dark(#eff1f5, #1e1e2e);
   --bg-secondary: light-dark(#e6e9ef, #181825);
+  --bg-tertiary: light-dark(#dce0e8, #11111b);
   --bg-callout: var(--bg-secondary);
   --bg-site: light-dark(#dce0e8, #11111b);
   --bg-red: light-dark(#e3224b, #f2638b);
@@ -12,9 +13,10 @@
   --bg-purple: light-dark(#9449f4, #d2aefd);
 
   /* TEXT COLORS */
-  --text: light-dark(/*#4c4f69*/ #323547, #cdd6f4);
+  --text: light-dark(#323547, #cdd6f4);
   --accent-primary: var(--color-blue);
   --accent-secondary: var(--color-purple);
+  --accent-text: var(--color-lavender);
   --color-rosewater: light-dark(#A65644, #f5e0dc);
   --color-flamingo: light-dark(#C0422C, #f2cdcd);
   --color-pink: light-dark(#BE1C93, #f5c2e7);
@@ -37,7 +39,7 @@
   --link-visited: var(--color-purple);
   --focus-color: var(--text);
   --focus-style: solid 0.2rem;
-  --scrollbar: var(--text) /*var(--bg)*/ var(--bg-secondary);
+  --scrollbar: var(--text) var(--bg-secondary);
   --selection: var(--accent-primary);
   --mark: var(--color-yellow);
 }

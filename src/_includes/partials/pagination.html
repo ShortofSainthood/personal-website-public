@@ -1,3 +1,25 @@
+{% css %}
+/* partials/pagination.html */
+.pagination ol {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding-left: 0;
+  justify-content: center;
+  margin: 0 auto;
+}
+.pagination {
+  padding-bottom: /*10px*/ calc(var(--content-padding) / 2);
+  margin: var(--content-padding) 0;
+}
+.pagination li+li {padding-left: /*0.25em*/ calc(var(--content-padding) / 4);}
+.pagination li > span:not(.tooltip) { color: var(--accent-secondary);}
+.pagination li a, .pagination li > span:not(.tooltip) {
+  font-weight: bold;
+}
+.pagination li svg { vertical-align: -0.35em; }
+{% endcss %}
+
 <nav class="pagination alt" aria-labelledby="pagination">
   <h2 id="pagination" class="visually-hidden">Pagination</h2>
   <ol>
