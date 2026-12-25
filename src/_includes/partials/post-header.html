@@ -8,6 +8,10 @@
 div.postmetadata {
     font-size: 95%;
 }
+
+@media only screen and (max-width: /*799px*/ 699px) {
+    .post-tags { flex: 1 1 calc(100% - var(--flex-gap)) }
+}
 @media screen and (min-width: 1025px) {
     div.postmetadata {
         gap: calc(var(--flex-gap) * 2.5);

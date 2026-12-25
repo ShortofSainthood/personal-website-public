@@ -1298,11 +1298,11 @@ span#breadcrumbs {
 }
 /* smartphone size */
 @media only screen and (max-width: /*799px*/ 699px) {
-  .half,
-  .third,
-  .twothird,
-  .quarter,
-  .threequarter
+  .half, picture:has(img.half),
+  .third, picture:has(img.third),
+  .twothird, picture:has(img.twothird),
+  .quarter, picture:has(img.quarter),
+  .threequarter, picture:has(img.threequarter)
   /*.flexcontainer > .auto*/ {
     flex: 1 1 calc(100% - var(--flex-gap)); 
   }
